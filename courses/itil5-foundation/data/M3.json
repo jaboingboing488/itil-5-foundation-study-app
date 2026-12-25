@@ -259,7 +259,7 @@
     "Value chain"
    ],
    "answer": 2,
-   "why": "ITIL Value System: The overall model showing how the five components work together so the organization creates value.",
+   "why": "Governance is how an organization is directed and controlled. It is one of the five components of the ITIL Value System.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "4.1.2",
@@ -277,7 +277,7 @@
     "Value chain"
    ],
    "answer": 3,
-   "why": "ITIL Value System: The overall model showing how the five components work together so the organization creates value.",
+   "why": "The value chain is the operating model of activities an organization uses to create and deliver products and services. It is one of the five components of the ITIL Value System.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "4.1.2",
@@ -331,7 +331,7 @@
     "Seven"
    ],
    "answer": 0,
-   "why": "ITIL Value System: The overall model showing how the five components work together so the organization creates value.",
+   "why": "The ITIL Value System has five components: guiding principles, governance, value chain, management practices and continual improvement.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "4.1.2",
@@ -421,7 +421,7 @@
     "Release plan"
    ],
    "answer": 0,
-   "why": "Management practices (component): The organizational capabilities needed to do the work. They come in two groups: general management practices, and product and service management practices.",
+   "why": "The operating model describes how the organization co-creates value and runs itself. Value chain activities and management practices support it.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "4.1.1",

@@ -332,7 +332,7 @@
     "Environmental"
    ],
    "answer": 0,
-   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "why": "A change in government policy is a political factor: an external influence the organization does not control.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "2.2.1",
@@ -350,7 +350,7 @@
     "Economic"
    ],
    "answer": 3,
-   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "why": "Inflation and reduced spending are economic factors: external conditions outside the organization's control.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "2.2.1",
@@ -368,7 +368,7 @@
     "Environmental"
    ],
    "answer": 1,
-   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "why": "Shifts in customer habits and expectations are social factors.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "2.2.1",
@@ -386,7 +386,7 @@
     "Political"
    ],
    "answer": 0,
-   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "why": "New kinds of platform change what is possible to build, so this is a technological factor.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "2.2.1",
@@ -404,7 +404,7 @@
     "Technological"
    ],
    "answer": 1,
-   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "why": "A new law is a legal factor: it changes what the organization must do.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "2.2.1",
@@ -422,7 +422,7 @@
     "Technological"
    ],
    "answer": 0,
-   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "why": "Weather and carbon targets are environmental factors.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "2.2.1",
