@@ -3,12 +3,9 @@
 A free study app for the ITIL 5 Foundation exam. It gives you one next step at a time, grades every card and question itself, and moves you on only at 100% on each module quiz.
 
 **Live:** https://jaboingboing488.github.io/itil-5-foundation-study-app/
-![desktop dark module](docs/img/desktop_dark_module.png)
-![desktop light](docs/img/desktop_light.png)
-![home dark](docs/img/home_dark.png)
-![home light](docs/img/home_light.png)
-![home phone](docs/img/home_phone.png)
-![phone quiz](docs/img/phone_quiz.png)
+
+<table><tr><td align="center" valign="top"><img src="docs/img/home_light.png" width="300" alt="Front page"><br><sub>Front page</sub></td><td align="center" valign="top"><img src="docs/img/home_dark.png" width="300" alt="Front page, dark theme"><br><sub>Front page, dark theme</sub></td><td align="center" valign="top"><img src="docs/img/home_phone.png" width="300" alt="Front page on a phone"><br><sub>Front page on a phone</sub></td></tr><tr><td align="center" valign="top"><img src="docs/img/desktop_light.png" width="300" alt="Study screen"><br><sub>Study screen</sub></td><td align="center" valign="top"><img src="docs/img/desktop_dark_module.png" width="300" alt="Module screen, dark theme"><br><sub>Module screen, dark theme</sub></td><td align="center" valign="top"><img src="docs/img/phone_quiz.png" width="300" alt="Quiz on a phone"><br><sub>Quiz on a phone</sub></td></tr></table>
+
 
 ## How it works
 - **One next step.** The Today screen always shows the single thing to do: due reviews, then the lesson, the cards, the module quiz, and finally practice exams.

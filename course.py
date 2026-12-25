@@ -519,8 +519,12 @@ def export(name, dest):
     items = sum(len(m["cards"]) + len(m["questions"]) for m in mods)
     indep = sum(bool(i.get("independent")) for m in mods for i in m["cards"] + m["questions"])
     ab = c["about"]
-    live = f"**Live:** {ab['url']}\n" if ab.get("url") else ""
-    shot_md = "\n".join(f"![{p.stem.replace('_', ' ')}](docs/img/{p.name})" for p in sorted(shots.glob("*.png"))) if shots.exists() else ""
+    live = f"**Live:** {ab['url']}\n\n" if ab.get("url") else ""
+    CAP = {"home_light": "Front page", "home_dark": "Front page, dark theme", "home_phone": "Front page on a phone",
+           "desktop_light": "Study screen", "desktop_dark_module": "Module screen, dark theme", "phone_quiz": "Quiz on a phone"}
+    order = [k for k in CAP if (shots / f"{k}.png").exists()] if shots.exists() else []
+    cells = "".join(f'<td align="center" valign="top"><img src="docs/img/{k}.png" width="300" alt="{CAP[k]}"><br><sub>{CAP[k]}</sub></td>' for k in order)
+    shot_md = "<table><tr>" + cells[: cells.index("</td>", cells.index("</td>", cells.index("</td>") + 1) + 1) + 5] + "</tr><tr>" + cells[cells.index("</td>", cells.index("</td>", cells.index("</td>") + 1) + 1) + 5:] + "</tr></table>\n" if len(order) >= 4 else "".join(f'![{CAP[k]}](docs/img/{k}.png)\n' for k in order)
     (out / "README.md").write_text(README.format(
         title=c["title"], description=ab.get("description", ""), live=live, shots=(shot_md + "\n") if shot_md else "",
         pct=c["rules"]["modulePassPct"], eq=c["exam"]["questions"], em=c["exam"]["minutes"], modules=len(mods),
