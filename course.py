@@ -476,7 +476,7 @@ README = """# {title}
 - **Light and dark, phone and desktop,** keyboard and screen reader friendly, and it works offline once opened.
 
 ## What is in it
-{modules} modules, {cards} cards and {questions} questions. Every card and question shows where it comes from: a syllabus criterion, a glossary entry, or "Independent wording" ({indep} of {items} items).
+{modules} modules, {cards} cards and {questions} questions. Every card shows where it comes from: a syllabus criterion, a glossary entry, or "Independent wording" ({indep} of {items} items).
 
 ## How the content is checked
 `python course.py check {name}` runs these gates; the build stops if any fails:
