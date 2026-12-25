@@ -14,7 +14,8 @@
   "practiceDays": 6
  },
  "rules": {
-  "copyRun": 8
+  "copyRun": 8,
+  "minQuestions": 40
  },
  "about": {
   "description": "A free study app for the ITIL 5 Foundation exam. It gives you one next step at a time, grades every card and question itself, and moves you on only at 100% on each module quiz.",

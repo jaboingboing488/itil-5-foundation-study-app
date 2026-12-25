@@ -496,6 +496,366 @@
     "label": "Syllabus v5.1, criterion 4.4.3",
     "traced": true
    }
+  },
+  {
+   "id": "N404",
+   "q": "Users across the company cannot log in because the authentication server has crashed. What is this?",
+   "options": [
+    "A service request",
+    "An incident",
+    "A known error",
+    "A problem"
+   ],
+   "answer": 1,
+   "why": "An incident is an unplanned break in a service or a drop in its quality.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.3",
+    "label": "Syllabus v5.1, criterion 4.4.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "N405",
+   "q": "A manager asks IT to set up a mailbox for a new colleague using the standard, pre-approved procedure. What is this?",
+   "options": [
+    "A service request",
+    "An incident",
+    "A problem",
+    "An error"
+   ],
+   "answer": 0,
+   "why": "A service request starts a service action that has already been agreed as a normal part of delivering the service.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.7",
+    "label": "Syllabus v5.1, criterion 4.4.7",
+    "traced": true
+   }
+  },
+  {
+   "id": "N406",
+   "q": "The same server has crashed three times this month and the team starts looking for the underlying cause. What are they investigating?",
+   "options": [
+    "An event",
+    "A service request",
+    "A disaster",
+    "A problem"
+   ],
+   "answer": 3,
+   "why": "A problem is something that causes, or could cause, one or more incidents.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.8",
+    "label": "Syllabus v5.1, criterion 4.4.8",
+    "traced": true
+   }
+  },
+  {
+   "id": "N407",
+   "q": "A coding flaw makes a nightly job fail now and then and could trigger incidents. What is this flaw?",
+   "options": [
+    "A known error",
+    "A workaround",
+    "An error",
+    "A disaster"
+   ],
+   "answer": 2,
+   "why": "An error is a fault or weakness that can lead to incidents.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.8",
+    "label": "Syllabus v5.1, criterion 4.4.8",
+    "traced": true
+   }
+  },
+  {
+   "id": "N408",
+   "q": "A fire makes the main data centre unusable, so critical business functions cannot run for longer than the agreed minimum time. What is this?",
+   "options": [
+    "An incident",
+    "A disaster",
+    "A known error",
+    "An event"
+   ],
+   "answer": 1,
+   "why": "A disaster is a sudden, unplanned event with serious damage or loss, after which critical functions cannot be provided for a set minimum period.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.8",
+    "label": "Syllabus v5.1, criterion 4.4.8",
+    "traced": true
+   }
+  },
+  {
+   "id": "N409",
+   "q": "A backup job finishes and sends its routine completion notice. No one is affected. What is this notice?",
+   "options": [
+    "An event",
+    "An incident",
+    "A problem",
+    "A service request"
+   ],
+   "answer": 0,
+   "why": "An event is any change of state that matters for managing a service or other item.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.3",
+    "label": "Syllabus v5.1, criterion 4.4.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "N410",
+   "q": "Which of these should be recorded as a problem?",
+   "options": [
+    "One user locked out of their account",
+    "A request for a second monitor",
+    "A backup job completing normally",
+    "Repeated crashes whose cause is not yet known"
+   ],
+   "answer": 3,
+   "why": "A problem is a cause, or potential cause, of incidents. A single lockout is an incident and a monitor request is a service request.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.8",
+    "label": "Syllabus v5.1, criterion 4.4.8",
+    "traced": true
+   }
+  },
+  {
+   "id": "N411",
+   "q": "Which of these should be handled as a service request?",
+   "options": [
+    "The payment portal being down",
+    "Crashes with an unknown cause",
+    "Access to a shared folder using a standard approval",
+    "A disk space warning"
+   ],
+   "answer": 2,
+   "why": "Standard, pre-agreed requests for something new are service requests, not failures.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.7",
+    "label": "Syllabus v5.1, criterion 4.4.7",
+    "traced": true
+   }
+  },
+  {
+   "id": "N412",
+   "q": "Staff and customers want one point of contact to report faults and ask for help. Which practice provides it?",
+   "options": [
+    "Change enablement",
+    "Service desk",
+    "Release management",
+    "Supplier management"
+   ],
+   "answer": 1,
+   "why": "The service desk is the single point of contact between the provider and its users.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.1",
+    "label": "Syllabus v5.1, criterion 4.5.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N413",
+   "q": "An organization wants to protect the confidentiality, integrity and availability of its information. Which practice does this?",
+   "options": [
+    "Information security management",
+    "Knowledge management",
+    "Capacity and performance management",
+    "Service level management"
+   ],
+   "answer": 0,
+   "why": "Information security management protects information and the systems that hold it.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.1",
+    "label": "Syllabus v5.1, criterion 4.5.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N414",
+   "q": "A provider and a consumer need response-time targets agreed and then tracked against actual performance. Which practice does this?",
+   "options": [
+    "Problem management",
+    "Deployment management",
+    "Project management",
+    "Service level management"
+   ],
+   "answer": 3,
+   "why": "Service level management sets, agrees and tracks the targets for service quality.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.1",
+    "label": "Syllabus v5.1, criterion 4.5.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N415",
+   "q": "Support staff keep rewriting the same instructions because answers are never recorded anywhere. Which practice would fix this?",
+   "options": [
+    "Change enablement",
+    "Monitoring and event management",
+    "Knowledge management",
+    "Supplier management"
+   ],
+   "answer": 2,
+   "why": "Knowledge management captures and shares what the organization knows so it can be reused.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.1",
+    "label": "Syllabus v5.1, criterion 4.5.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N416",
+   "q": "A provider wants to be sure its external vendors perform to their contracts. Which practice does this?",
+   "options": [
+    "Service desk",
+    "Supplier management",
+    "Availability management",
+    "Release management"
+   ],
+   "answer": 1,
+   "why": "Supplier management manages suppliers and their performance so services stay reliable.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.1",
+    "label": "Syllabus v5.1, criterion 4.5.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N417",
+   "q": "A team plans how new and changed services are packaged and made available for use. Which practice is this?",
+   "options": [
+    "Release management",
+    "Incident management",
+    "Service request management",
+    "Information security management"
+   ],
+   "answer": 0,
+   "why": "Release management makes new and changed services available for use.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.1",
+    "label": "Syllabus v5.1, criterion 4.5.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N418",
+   "q": "A team moves a new version of software into the live environment. Which practice covers this activity?",
+   "options": [
+    "Service level management",
+    "Workforce and talent management",
+    "Service desk",
+    "Deployment management"
+   ],
+   "answer": 3,
+   "why": "Deployment management moves new or changed components into live environments.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.1",
+    "label": "Syllabus v5.1, criterion 4.5.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N419",
+   "q": "Service slows every time demand peaks, and the team wants to make sure there is enough capacity for agreed performance. Which practice does this?",
+   "options": [
+    "Knowledge management",
+    "Supplier management",
+    "Capacity and performance management",
+    "Service desk"
+   ],
+   "answer": 2,
+   "why": "Capacity and performance management ensures services achieve agreed performance and have enough resources.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.1",
+    "label": "Syllabus v5.1, criterion 4.5.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N420",
+   "q": "A one-off migration needs a plan, a budget and a defined end so it is delivered successfully. Which practice supports this?",
+   "options": [
+    "Problem management",
+    "Project management",
+    "Service level management",
+    "Monitoring and event management"
+   ],
+   "answer": 1,
+   "why": "Project management ensures projects are delivered successfully.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.1",
+    "label": "Syllabus v5.1, criterion 4.5.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N421",
+   "q": "A leader wants to be sure the organization has people with the right skills in the right roles. Which practice is this?",
+   "options": [
+    "Workforce and talent management",
+    "Change enablement",
+    "Availability management",
+    "Release management"
+   ],
+   "answer": 0,
+   "why": "Workforce and talent management ensures the organization has the right people with the right skills.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.1",
+    "label": "Syllabus v5.1, criterion 4.5.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N422",
+   "q": "A team sets the goal 'restore service within one hour' and tracks the average restore time each month. Which of these is the metric?",
+   "options": [
+    "Restore service within one hour",
+    "Keep customers satisfied",
+    "Reduce the number of suppliers",
+    "Average time taken to restore service"
+   ],
+   "answer": 3,
+   "why": "The goal is the success factor. The metric is the measurement used to check whether it is being met.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.6",
+    "label": "Syllabus v5.1, criterion 4.5.6",
+    "traced": true
+   }
+  },
+  {
+   "id": "N423",
+   "q": "Which of these is a general management practice?",
+   "options": [
+    "Incident management",
+    "Release management",
+    "Risk management",
+    "Change enablement"
+   ],
+   "answer": 2,
+   "why": "Risk management belongs to the general management practices. The others are product and service management practices.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.2",
+    "label": "Syllabus v5.1, criterion 4.5.2",
+    "traced": true
+   }
   }
  ]
 }

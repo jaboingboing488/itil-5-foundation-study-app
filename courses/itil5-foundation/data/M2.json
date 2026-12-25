@@ -436,6 +436,348 @@
     "label": "Official glossary: stakeholder",
     "traced": true
    }
+  },
+  {
+   "id": "N206",
+   "q": "A project team is asked to add a dashboard. Applying 'focus on value', what should it do before building anything?",
+   "options": [
+    "Estimate how many hours it will take",
+    "Find out who will use it and what decision it supports",
+    "Choose the charting library",
+    "Copy a competitor's layout"
+   ],
+   "answer": 1,
+   "why": "Focus on value means linking the work to value for stakeholders before committing effort.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2.2",
+    "label": "Syllabus v5.1, criterion 4.2.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "N207",
+   "q": "A new director wants to replace the whole ticketing process. Following 'start where you are', which step comes first?",
+   "options": [
+    "Assess what exists and keep what already works",
+    "Buy a replacement platform",
+    "Retire the current process immediately",
+    "Wait until the next financial year"
+   ],
+   "answer": 0,
+   "why": "Start where you are means assessing the current state and reusing what already works before replacing it.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2.3",
+    "label": "Syllabus v5.1, criterion 4.2.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "N208",
+   "q": "A large rollout is planned as one go-live in twelve months. Which change best follows 'progress iteratively with feedback'?",
+   "options": [
+    "Add more testers at the end",
+    "Freeze the requirements for a year",
+    "Wait until every feature is ready",
+    "Release in smaller steps and adjust after each one"
+   ],
+   "answer": 3,
+   "why": "Working in small steps with feedback lets a team learn and correct course early.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2.4",
+    "label": "Syllabus v5.1, criterion 4.2.4",
+    "traced": true
+   }
+  },
+  {
+   "id": "N209",
+   "q": "Two teams keep passing work back and forth with no shared view of the queue. Which action best fits 'collaborate and promote visibility'?",
+   "options": [
+    "Add another approval step",
+    "Ask each team to report monthly",
+    "Share one visible board and agree who owns each item",
+    "Move one team to another site"
+   ],
+   "answer": 2,
+   "why": "Collaboration and visibility mean working together openly, with everyone able to see the work.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2.5",
+    "label": "Syllabus v5.1, criterion 4.2.5",
+    "traced": true
+   }
+  },
+  {
+   "id": "N210",
+   "q": "A team plans to automate approvals but has not considered training or supplier contracts. What does 'think and work holistically' suggest?",
+   "options": [
+    "Automate first and review afterwards",
+    "Consider people, technology, suppliers and processes together",
+    "Treat training as a separate later project",
+    "Let each supplier decide on its own"
+   ],
+   "answer": 1,
+   "why": "Thinking holistically means looking at the whole system, not one part in isolation.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2.6",
+    "label": "Syllabus v5.1, criterion 4.2.6",
+    "traced": true
+   }
+  },
+  {
+   "id": "N211",
+   "q": "A 15-step checklist is skipped by most staff. Which approach follows 'keep it simple and practical'?",
+   "options": [
+    "Keep only the steps that produce a needed result",
+    "Add a step to enforce compliance",
+    "Rewrite the same steps in a longer document",
+    "Hire more auditors"
+   ],
+   "answer": 0,
+   "why": "The aim is the fewest steps that still get the result you need. Extra steps that nobody follows add effort without adding value.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2.7",
+    "label": "Syllabus v5.1, criterion 4.2.7",
+    "traced": true
+   }
+  },
+  {
+   "id": "N212",
+   "q": "A team wants to automate a manual handover that often causes mistakes. What does 'optimize and automate' advise doing first?",
+   "options": [
+    "Automate it exactly as it is",
+    "Replace the people involved",
+    "Add a second manual check",
+    "Improve the handover, then automate it"
+   ],
+   "answer": 3,
+   "why": "Optimize first and then automate, because automating a poor process only makes the problems happen faster.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2.8",
+    "label": "Syllabus v5.1, criterion 4.2.8",
+    "traced": true
+   }
+  },
+  {
+   "id": "N213",
+   "q": "A team begins a new self-service portal from the current process and releases it in small steps. Which two guiding principles are combined?",
+   "options": [
+    "Focus on value, and keep it simple and practical",
+    "Collaborate and promote visibility, and optimize and automate",
+    "Start where you are, and progress iteratively with feedback",
+    "Think and work holistically, and focus on value"
+   ],
+   "answer": 2,
+   "why": "The principles are designed to be used together, so a single piece of work often applies several.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2.9",
+    "label": "Syllabus v5.1, criterion 4.2.9",
+    "traced": true
+   }
+  },
+  {
+   "id": "N214",
+   "q": "A manager says the team should apply only the single most relevant principle and ignore the rest. What does ITIL advise?",
+   "options": [
+    "Apply them in numerical order",
+    "The principles work together and should be balanced",
+    "Use only the first principle on any project",
+    "Use them only for brand-new services"
+   ],
+   "answer": 1,
+   "why": "The guiding principles interact, and no single principle should be used on its own.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2.9",
+    "label": "Syllabus v5.1, criterion 4.2.9",
+    "traced": true
+   }
+  },
+  {
+   "id": "N215",
+   "q": "The board sets a policy that all customer data must be encrypted and names a director accountable for it. Which governance activity is this?",
+   "options": [
+    "Direct",
+    "Monitor",
+    "Evaluate",
+    "Engage stakeholders"
+   ],
+   "answer": 0,
+   "why": "Direct means setting strategy and policies and assigning responsibility.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.3.2",
+    "label": "Syllabus v5.1, criterion 4.3.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "N216",
+   "q": "Each quarter a governing body checks whether services are meeting the policies and targets it set. Which governance activity is this?",
+   "options": [
+    "Direct",
+    "Evaluate",
+    "Engage stakeholders",
+    "Monitor"
+   ],
+   "answer": 3,
+   "why": "Monitor means checking performance against policies and direction.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.3.2",
+    "label": "Syllabus v5.1, criterion 4.3.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "N217",
+   "q": "Before approving a new strategy, directors meet customers and partners to learn what they need and agree who is accountable. Which governance activity is this?",
+   "options": [
+    "Monitor",
+    "Direct",
+    "Engage stakeholders",
+    "Evaluate"
+   ],
+   "answer": 2,
+   "why": "Engaging stakeholders means finding out their needs, clarifying commitments and agreeing accountability.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.3.2",
+    "label": "Syllabus v5.1, criterion 4.3.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "N218",
+   "q": "A company has clear principles, a strong value chain and well-run practices, but nobody sets direction or is accountable for results. Which component is missing?",
+   "options": [
+    "Continual improvement",
+    "Governance",
+    "Management practices",
+    "The value chain"
+   ],
+   "answer": 1,
+   "why": "Governance provides direction, oversight and accountability for the rest of the system.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.1",
+    "label": "Syllabus v5.1, criterion 4.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N219",
+   "q": "A team restores service quickly using the incident practice, then starts an initiative to stop the same failure recurring. Which two value system components are at work?",
+   "options": [
+    "Management practices and continual improvement",
+    "Governance and guiding principles",
+    "Value chain and governance",
+    "Guiding principles and management practices"
+   ],
+   "answer": 0,
+   "why": "Practices supply the capability to do the work, and continual improvement keeps services getting better.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.1",
+    "label": "Syllabus v5.1, criterion 4.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N220",
+   "q": "Teams built a feature that nobody asked for and no stakeholder uses. Which guiding principle was ignored?",
+   "options": [
+    "Keep it simple and practical",
+    "Start where you are",
+    "Optimize and automate",
+    "Focus on value"
+   ],
+   "answer": 3,
+   "why": "Everything done should link back to value for stakeholders.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2.2",
+    "label": "Syllabus v5.1, criterion 4.2.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "N221",
+   "q": "A team scrapped a working tool without checking what it already did well. Which guiding principle was ignored?",
+   "options": [
+    "Progress iteratively with feedback",
+    "Think and work holistically",
+    "Start where you are",
+    "Focus on value"
+   ],
+   "answer": 2,
+   "why": "Starting where you are means assessing and reusing what exists before replacing it.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2.3",
+    "label": "Syllabus v5.1, criterion 4.2.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "N222",
+   "q": "A year-long release was launched in one go and users rejected it. Which guiding principle was ignored?",
+   "options": [
+    "Collaborate and promote visibility",
+    "Progress iteratively with feedback",
+    "Keep it simple and practical",
+    "Start where you are"
+   ],
+   "answer": 1,
+   "why": "Small steps with regular feedback would have shown the problem much earlier.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2.4",
+    "label": "Syllabus v5.1, criterion 4.2.4",
+    "traced": true
+   }
+  },
+  {
+   "id": "N223",
+   "q": "A team changed one process without noticing it broke three other teams' work. Which guiding principle was ignored?",
+   "options": [
+    "Think and work holistically",
+    "Optimize and automate",
+    "Focus on value",
+    "Progress iteratively with feedback"
+   ],
+   "answer": 0,
+   "why": "Working holistically means checking how a change affects the whole system.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2.6",
+    "label": "Syllabus v5.1, criterion 4.2.6",
+    "traced": true
+   }
+  },
+  {
+   "id": "N224",
+   "q": "A team keeps its work hidden until it is finished, and others only learn about problems at the last minute. Which guiding principle was ignored?",
+   "options": [
+    "Start where you are",
+    "Keep it simple and practical",
+    "Optimize and automate",
+    "Collaborate and promote visibility"
+   ],
+   "answer": 3,
+   "why": "Visibility and collaboration let others see the work early and help.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2.5",
+    "label": "Syllabus v5.1, criterion 4.2.5",
+    "traced": true
+   }
   }
  ]
 }

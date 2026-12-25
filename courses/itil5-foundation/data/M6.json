@@ -695,6 +695,150 @@
    "answer": 0,
    "why": "The project delivers the change; ITIL then runs and improves the result.",
    "independent": true
+  },
+  {
+   "id": "N601",
+   "q": "A virtual agent reschedules a failed batch job on its own and informs the team, working only within agreed limits. Which kind of AI is this?",
+   "options": [
+    "Generative AI",
+    "Agentic AI",
+    "Traditional automation only",
+    "AI maturity"
+   ],
+   "answer": 1,
+   "why": "Agentic AI acts for users, carrying out predefined tasks on its own within agreed boundaries and under oversight.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "6.1.1",
+    "label": "Syllabus v5.1, criterion 6.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N602",
+   "q": "A tool drafts a knowledge article from a pile of incident notes. Which kind of AI is this?",
+   "options": [
+    "Generative AI",
+    "Agentic AI",
+    "An operating model",
+    "A value stream map"
+   ],
+   "answer": 0,
+   "why": "Generative AI creates new content, such as text, from patterns learned from existing data.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "6.1.1",
+    "label": "Syllabus v5.1, criterion 6.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N603",
+   "q": "A board requires approved use cases, named accountability and monitoring for bias across all AI systems. What is this?",
+   "options": [
+    "AI maturity",
+    "Value stream management",
+    "Generative AI",
+    "AI governance"
+   ],
+   "answer": 3,
+   "why": "AI governance directs, controls and monitors how AI is used so it stays ethical, secure and compliant.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "6.2.1",
+    "label": "Syllabus v5.1, criterion 6.2.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N604",
+   "q": "A team wants to see where work waits between the steps of an order-to-delivery flow. Which technique should it use?",
+   "options": [
+    "Value stream management",
+    "Complexity thinking",
+    "Value stream mapping",
+    "A service level agreement"
+   ],
+   "answer": 2,
+   "why": "Value stream mapping visualizes steps, flow, dependencies and delays so bottlenecks and waste can be found.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "5.3.1",
+    "label": "Syllabus v5.1, criterion 5.3.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "N605",
+   "q": "A team has drawn a map of its current flow and now wants to keep improving that flow over time. Which activity does this?",
+   "options": [
+    "Value stream mapping",
+    "Value stream management",
+    "Incident management",
+    "Observability"
+   ],
+   "answer": 1,
+   "why": "Mapping gives a picture at a point in time. Value stream management is the ongoing improvement of the streams.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "5.3.2",
+    "label": "Syllabus v5.1, criterion 5.3.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "N606",
+   "q": "An AI tool writes the first draft of release notes from a list of changes. Which capability in the ITIL AI Capability Model is this?",
+   "options": [
+    "Creation",
+    "Curation",
+    "Clarification",
+    "Coordination"
+   ],
+   "answer": 0,
+   "why": "Creation is AI generating new outputs such as content, code or documentation.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "6.2.2",
+    "label": "Syllabus v5.1, criterion 6.2.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "N607",
+   "q": "An AI tool triggers actions across several systems in the right order when a new employee joins. Which capability is this?",
+   "options": [
+    "Cognition",
+    "Communication",
+    "Creation",
+    "Coordination"
+   ],
+   "answer": 3,
+   "why": "Coordination is AI executing, orchestrating or triggering actions across systems.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "6.2.2",
+    "label": "Syllabus v5.1, criterion 6.2.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "N608",
+   "q": "An AI tool studies months of monitoring data and flags an unusual pattern before an outage. Which capability is this?",
+   "options": [
+    "Curation",
+    "Communication",
+    "Cognition",
+    "Clarification"
+   ],
+   "answer": 2,
+   "why": "Cognition is AI finding patterns, anomalies and insights in data.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "6.2.2",
+    "label": "Syllabus v5.1, criterion 6.2.2",
+    "traced": true
+   }
   }
  ]
 }

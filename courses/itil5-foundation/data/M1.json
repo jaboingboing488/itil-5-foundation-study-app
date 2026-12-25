@@ -1079,6 +1079,78 @@
    "answer": 0,
    "why": "The vendor builds the products that services are based on.",
    "independent": true
+  },
+  {
+   "id": "N101",
+   "q": "A provider's engineer applies a security patch to a consumer's database overnight at the consumer's request. Which component of a service offering is this?",
+   "options": [
+    "Transfer of goods",
+    "Service actions",
+    "Access to resources",
+    "A service level target"
+   ],
+   "answer": 1,
+   "why": "Service actions are the activities the provider carries out for the consumer, such as patching their system.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.2.4",
+    "label": "Syllabus v5.1, criterion 1.2.4",
+    "traced": true
+   }
+  },
+  {
+   "id": "N102",
+   "q": "A provider warns that a rarely used backup site might not be ready if the main site fails. Which value concept does this describe?",
+   "options": [
+    "Risk",
+    "Cost",
+    "Output",
+    "Utility"
+   ],
+   "answer": 0,
+   "why": "Risk is something that might happen and cause damage or loss, or get in the way of reaching an objective.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.3.2",
+    "label": "Syllabus v5.1, criterion 1.3.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "N103",
+   "q": "A provider moves its data centres to renewable power and cuts paper use so the service keeps meeting environmental and social expectations. Which concept is this?",
+   "options": [
+    "Utility",
+    "Warranty",
+    "User experience",
+    "Sustainability"
+   ],
+   "answer": 3,
+   "why": "Sustainability is the assurance that a product or service keeps meeting its requirements for environmental, social and economic responsibility.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.7",
+    "label": "Syllabus v5.1, criterion 1.1.7",
+    "traced": true
+   }
+  },
+  {
+   "id": "N104",
+   "q": "A team treats a product's life as a repeating loop that runs from finding needs through to supporting users, with no fixed order. Which model is this?",
+   "options": [
+    "The ITIL Continual Improvement Model",
+    "The ITIL Value System",
+    "The ITIL Product and Service Lifecycle",
+    "The service journey"
+   ],
+   "answer": 2,
+   "why": "The lifecycle manages products and services through eight activities that are iterative and not strictly linear.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.5",
+    "label": "Syllabus v5.1, criterion 1.1.5",
+    "traced": true
+   }
   }
  ]
 }

@@ -742,6 +742,114 @@
    "answer": 0,
    "why": "They show the quality and control of what is designed and released.",
    "independent": true
+  },
+  {
+   "id": "N301",
+   "q": "A team has agreed its target and now drafts a plan with milestones and owners. Which Continual Improvement Model question are they answering?",
+   "options": [
+    "Where are we now?",
+    "How do we get there?",
+    "Did we get there?",
+    "What is the vision?"
+   ],
+   "answer": 1,
+   "why": "Planning how to reach the target is step four of the model.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.6.2",
+    "label": "Syllabus v5.1, criterion 4.6.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "N302",
+   "q": "The team starts carrying out its improvement plan, one milestone at a time. Which step of the Continual Improvement Model is this?",
+   "options": [
+    "Take action",
+    "Where do we want to be?",
+    "How do we keep the momentum going?",
+    "Where are we now?"
+   ],
+   "answer": 0,
+   "why": "Take action is the step where the plan is carried out.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.6.2",
+    "label": "Syllabus v5.1, criterion 4.6.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "N303",
+   "q": "Leaders explain why improvement matters and describe where the organization wants to be in the long run. Which step of the model is this?",
+   "options": [
+    "Where are we now?",
+    "Where do we want to be?",
+    "Did we get there?",
+    "What is the vision?"
+   ],
+   "answer": 3,
+   "why": "The model starts with the vision, so that improvements stay aligned and do not optimize only one corner.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.6.2",
+    "label": "Syllabus v5.1, criterion 4.6.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "N304",
+   "q": "An organization states that it must restore critical services within an hour to keep customer trust. In improvement terms, what is this statement?",
+   "options": [
+    "A metric",
+    "A known error",
+    "A critical success factor",
+    "An output"
+   ],
+   "answer": 2,
+   "why": "A critical success factor is a necessary precondition for the intended results. Metrics are what you measure to check it.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.6",
+    "label": "Syllabus v5.1, criterion 4.5.6",
+    "traced": true
+   }
+  },
+  {
+   "id": "N305",
+   "q": "Every change that passes the automated tests goes straight to production with no human approval. Which practice is this?",
+   "options": [
+    "Continuous integration",
+    "Continuous deployment",
+    "Continuous delivery",
+    "Release planning"
+   ],
+   "answer": 1,
+   "why": "Continuous deployment sends every passing change live automatically. In continuous delivery the release decision is still made case by case.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.5",
+    "label": "Syllabus v5.1, criterion 4.4.5",
+    "traced": true
+   }
+  },
+  {
+   "id": "N306",
+   "q": "During an outage the team can see processor graphs but cannot tell which service is failing or why. Which capability are they missing?",
+   "options": [
+    "Observability",
+    "Reliability",
+    "Release management",
+    "Continuous integration"
+   ],
+   "answer": 0,
+   "why": "Observability is understanding what is happening inside a complex system from what it outputs, such as metrics, logs and traces.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.6",
+    "label": "Syllabus v5.1, criterion 4.4.6",
+    "traced": true
+   }
   }
  ]
 }
