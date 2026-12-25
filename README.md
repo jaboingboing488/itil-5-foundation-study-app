@@ -29,6 +29,7 @@ All rights reserved. You may use the hosted app to study and share its link. Cop
 
 ## Build and test
 ```
+pip install -r requirements.txt
 python course.py build itil5-foundation
 cd tests && npm install && npm test
 ```

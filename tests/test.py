@@ -150,11 +150,18 @@ with tempfile.TemporaryDirectory() as tmp:
     (d / "course.json").write_text(json.dumps(cfg), "utf-8")
     code, out = run("export", "demo", str(pathlib.Path(tmp) / "out"))
     o = pathlib.Path(tmp) / "out"
+    exported_wf = (o / ".github" / "workflows" / "test.yml").read_text("utf-8") if (o / ".github" / "workflows" / "test.yml").exists() else ""
     ok(code == 0 and (o / "docs" / "index.html").exists() and (o / "README.md").exists() and (o / ".github" / "workflows" / "test.yml").exists(), "a public repo is exported " + ("" if code == 0 else out))
+    ok((o / "requirements.txt").exists() and "pypdf" in (o / "requirements.txt").read_text("utf-8")
+       and "requirements.txt" in exported_wf, "the export installs PDF support in CI")
     ok(not (o / "courses" / "demo" / "sources").exists() and not (o / "courses" / "demo" / "text").exists()
        and "widget numbered" not in "".join(p.read_text("utf-8", errors="ignore") for p in o.rglob("*") if p.is_file() and p.suffix in (".json", ".html", ".md")),
        "the export carries no source material")
     r = subprocess.run(["node", str(HERE / "app.js"), str(d / "dist")])
     ok(r.returncode == 0, "the built app works end to end")
+
+root = HERE.parent
+ok("pypdf" in (root / "requirements.txt").read_text("utf-8"), "PDF support is declared in requirements.txt")
+ok("requirements.txt" in (root / ".github" / "workflows" / "test.yml").read_text("utf-8"), "CI installs PDF support from requirements.txt")
 
 print(f"ALL PASSED ({N} template checks)")
