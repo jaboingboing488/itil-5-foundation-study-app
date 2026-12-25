@@ -18,7 +18,7 @@ A free study app for the ITIL 5 Foundation exam. It gives you one next step at a
 - **Light and dark, phone and desktop,** keyboard and screen reader friendly, and it works offline once opened.
 
 ## What is in it
-6 modules, 107 cards and 201 questions. Every card and question shows where it comes from: a syllabus criterion, a glossary entry, or "Independent wording" (69 of 308 items).
+6 modules, 105 cards and 180 questions. Every card and question shows where it comes from: a syllabus criterion, a glossary entry, or "Independent wording" (62 of 285 items).
 
 ## How the content is checked
 `python course.py check itil5-foundation` runs these gates; the build stops if any fails:

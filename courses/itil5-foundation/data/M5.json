@@ -660,24 +660,6 @@
    }
   },
   {
-   "id": "U054",
-   "q": "Which of these is not one of the four dimensions?",
-   "options": [
-    "Governance and strategy",
-    "Organizations and people",
-    "Information and technology",
-    "Partners and suppliers"
-   ],
-   "answer": 0,
-   "why": "The four: organizations and people; information and technology; partners and suppliers; value streams and processes.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "organizations and people",
-    "label": "Named in the syllabus (v5.1): organizations and people",
-    "traced": true
-   }
-  },
-  {
    "id": "U055",
    "q": "A company introduces an AI tool. It also needs new skills and revised workflows. Why should all four dimensions be considered together?",
    "options": [
@@ -715,78 +697,6 @@
    "answer": 0,
    "why": "Political, economic, social, technological, legal, environmental.",
    "independent": true
-  },
-  {
-   "id": "U058",
-   "q": "Which lifecycle activity moves new or changed products and services into controlled environments through release, testing and deployment?",
-   "options": [
-    "Transition",
-    "Build",
-    "Deliver",
-    "Operate"
-   ],
-   "answer": 0,
-   "why": "Transition covers release, testing and deployment.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "transition",
-    "label": "Named in the syllabus (v5.1): transition",
-    "traced": true
-   }
-  },
-  {
-   "id": "U059",
-   "q": "Which lifecycle activity identifies needs, opportunities, demand and possible value before anything is designed or changed?",
-   "options": [
-    "Discover",
-    "Design",
-    "Acquire",
-    "Support"
-   ],
-   "answer": 0,
-   "why": "Discover comes first in the list and feeds design.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "discover",
-    "label": "Named in the syllabus (v5.1): discover",
-    "traced": true
-   }
-  },
-  {
-   "id": "U060",
-   "q": "Which lifecycle activity obtains resources, components or supplier capabilities from outside?",
-   "options": [
-    "Acquire",
-    "Build",
-    "Transition",
-    "Deliver"
-   ],
-   "answer": 0,
-   "why": "Acquire sources; build creates and integrates.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "acquire",
-    "label": "Named in the syllabus (v5.1): acquire",
-    "traced": true
-   }
-  },
-  {
-   "id": "U061",
-   "q": "Which lifecycle activity responds to user needs, incidents, problems and resilience issues?",
-   "options": [
-    "Support",
-    "Operate",
-    "Deliver",
-    "Discover"
-   ],
-   "answer": 0,
-   "why": "Operate keeps it running; deliver makes it available for outcomes; support responds.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "support",
-    "label": "Named in the syllabus (v5.1): support",
-    "traced": true
-   }
   },
   {
    "id": "U062",

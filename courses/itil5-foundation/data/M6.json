@@ -541,19 +541,6 @@
    "independent": true
   },
   {
-   "id": "U068",
-   "q": "What is value stream mapping used for?",
-   "options": [
-    "Visualizing steps, flow, dependencies and delays to find bottlenecks and waste",
-    "Assigning budget to practices",
-    "Recording incidents",
-    "Measuring customer satisfaction only"
-   ],
-   "answer": 0,
-   "why": "It is a diagnostic and decision-support tool.",
-   "independent": true
-  },
-  {
    "id": "U069",
    "q": "Which is the correct order of the mapping stages?",
    "options": [
@@ -564,58 +551,6 @@
    ],
    "answer": 0,
    "why": "You must understand the current state before designing the future one.",
-   "independent": true
-  },
-  {
-   "id": "U070",
-   "q": "Which best describes generative AI (GenAI)?",
-   "options": [
-    "A kind of AI that produces new text, images, code or other content, based on patterns it learned from existing data",
-    "AI that only classifies existing records",
-    "Software that runs scheduled batch jobs",
-    "Any system that follows fixed rules"
-   ],
-   "answer": 0,
-   "why": "GenAI creates new content.",
-   "independent": true
-  },
-  {
-   "id": "U071",
-   "q": "Which best describes agentic AI?",
-   "options": [
-    "AI that acts on a user's behalf, performing predefined tasks within agreed boundaries under human oversight",
-    "AI that has no human oversight",
-    "AI that only answers questions",
-    "AI that replaces governance"
-   ],
-   "answer": 0,
-   "why": "Agentic AI acts autonomously inside boundaries and remains subject to oversight and governance.",
-   "independent": true
-  },
-  {
-   "id": "U072",
-   "q": "What does AI governance ensure?",
-   "options": [
-    "AI is directed, controlled and monitored so AI-enabled products create value while staying ethical, secure and compliant",
-    "AI replaces human decision-making",
-    "AI is used only in operations",
-    "AI is free of any risk"
-   ],
-   "answer": 0,
-   "why": "It extends governance to AI, including accountability and control of risks like bias.",
-   "independent": true
-  },
-  {
-   "id": "U073",
-   "q": "Which is NOT one of the six Cs of the ITIL AI Capability Model?",
-   "options": [
-    "Control",
-    "Creation",
-    "Cognition",
-    "Curation"
-   ],
-   "answer": 0,
-   "why": "Creation, coordination, communication, cognition, clarification, curation.",
    "independent": true
   },
   {

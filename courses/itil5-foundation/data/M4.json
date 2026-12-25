@@ -98,18 +98,6 @@
    }
   },
   {
-   "id": "M4-c09",
-   "term": "Management practice groups",
-   "meaning": "Two groups: general management practices, and product and service management practices.",
-   "group": "Practices",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "4.5.2",
-    "label": "Syllabus v5.1, criterion 4.5.2",
-    "traced": true
-   }
-  },
-  {
    "id": "M4-c10",
    "term": "Role of management practices in the value system",
    "meaning": "Management practices are the organizational capabilities that let the organization run the value chain activities. One activity can use many practices, and one practice can serve many activities.",
@@ -171,24 +159,6 @@
    "answer": 0,
    "why": "Management practices fall into two groups: general management practices, and product and service management practices.",
    "independent": true
-  },
-  {
-   "id": "S081",
-   "q": "Which is one of the two groups of management practices?",
-   "options": [
-    "General",
-    "Security",
-    "Strategic",
-    "Financial"
-   ],
-   "answer": 0,
-   "why": "Management practices fall into two groups: general management practices, and product and service management practices.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "general",
-    "label": "Named in the syllabus (v5.1): general",
-    "traced": true
-   }
   },
   {
    "id": "S082",
@@ -313,24 +283,6 @@
     "file": "syllabus.pdf",
     "ref": "4.4.8",
     "label": "Syllabus v5.1, criterion 4.4.8",
-    "traced": true
-   }
-  },
-  {
-   "id": "S089",
-   "q": "Which statement correctly separates a problem from an incident?",
-   "options": [
-    "A problem is a cause (or potential cause) of incidents; an incident is an unplanned interruption or drop in quality",
-    "A problem is an unplanned interruption; an incident is the cause of problems",
-    "They mean the same thing",
-    "A problem is always planned; an incident never is"
-   ],
-   "answer": 0,
-   "why": "Incident: An unplanned interruption to a service, or a drop in its quality.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "4.4.3",
-    "label": "Syllabus v5.1, criterion 4.4.3",
     "traced": true
    }
   },

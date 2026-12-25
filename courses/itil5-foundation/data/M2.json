@@ -293,24 +293,6 @@
    }
   },
   {
-   "id": "U021",
-   "q": "Which component provides direction, oversight and accountability?",
-   "options": [
-    "Governance",
-    "The value chain",
-    "Management practices",
-    "Continual improvement"
-   ],
-   "answer": 0,
-   "why": "Governance directs and oversees; management carries out the work.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "governance",
-    "label": "Named in the syllabus (v5.1): governance",
-    "traced": true
-   }
-  },
-  {
    "id": "U022",
    "q": "Which TWO are governance activities?\n1. Engage stakeholders\n2. Build components\n3. Monitor\n4. Acquire suppliers",
    "options": [
@@ -335,96 +317,6 @@
    "answer": 0,
    "why": "Automating a poor process only makes it faster.",
    "independent": true
-  },
-  {
-   "id": "U024",
-   "q": "A programme is split into small releases and feedback is collected from users after each one. Which principle is applied?",
-   "options": [
-    "Progress iteratively with feedback",
-    "Start where you are",
-    "Keep it simple and practical",
-    "Focus on value"
-   ],
-   "answer": 0,
-   "why": "Small steps plus feedback is the iterative principle.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "progress iteratively with feedback",
-    "label": "Named in the syllabus (v5.1): progress iteratively with feedback",
-    "traced": true
-   }
-  },
-  {
-   "id": "U025",
-   "q": "Before buying a new tool, a team reviews which existing processes and tools already work. Which principle is applied?",
-   "options": [
-    "Start where you are",
-    "Think and work holistically",
-    "Collaborate and promote visibility",
-    "Optimize and automate"
-   ],
-   "answer": 0,
-   "why": "Assess the current state and reuse what works.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "start where you are",
-    "label": "Named in the syllabus (v5.1): start where you are",
-    "traced": true
-   }
-  },
-  {
-   "id": "U026",
-   "q": "A new tool also needs new skills, supplier changes and revised workflows, so all of these are planned together. Which principle is applied?",
-   "options": [
-    "Think and work holistically",
-    "Keep it simple and practical",
-    "Progress iteratively with feedback",
-    "Focus on value"
-   ],
-   "answer": 0,
-   "why": "It links to the four dimensions: consider the whole system.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "think and work holistically",
-    "label": "Named in the syllabus (v5.1): think and work holistically",
-    "traced": true
-   }
-  },
-  {
-   "id": "U027",
-   "q": "Shared dashboards and cross-team planning illustrate which principle?",
-   "options": [
-    "Collaborate and promote visibility",
-    "Start where you are",
-    "Optimize and automate",
-    "Think and work holistically"
-   ],
-   "answer": 0,
-   "why": "Work across boundaries and share information openly.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "collaborate and promote visibility",
-    "label": "Named in the syllabus (v5.1): collaborate and promote visibility",
-    "traced": true
-   }
-  },
-  {
-   "id": "U028",
-   "q": "Which of these is not one of ITIL's seven guiding principles?",
-   "options": [
-    "Measure individual performance closely",
-    "Focus on value",
-    "Keep it simple and practical",
-    "Think and work holistically"
-   ],
-   "answer": 0,
-   "why": "The seven: focus on value; start where you are; progress iteratively with feedback; collaborate and promote visibility; think and work holistically; keep it simple and practical; optimize and automate.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "focus on value",
-    "label": "Named in the syllabus (v5.1): focus on value",
-    "traced": true
-   }
   },
   {
    "id": "U029",
@@ -464,6 +356,86 @@
    "answer": 0,
    "why": "They are universal and used together, not one at a time.",
    "independent": true
+  },
+  {
+   "id": "N201",
+   "q": "Resolving a major incident and launching a new product both use the same value chain, but through different workflows. What are those specific workflows called?",
+   "options": [
+    "Value streams",
+    "Management practices",
+    "Guiding principles",
+    "Service offerings"
+   ],
+   "answer": 0,
+   "why": "A value stream is the specific series of steps that delivers a particular product or service. One value chain can produce many value streams.",
+   "source": {
+    "file": "glossary.pdf",
+    "ref": "value stream",
+    "label": "Official glossary: value stream",
+    "traced": true
+   }
+  },
+  {
+   "id": "N202",
+   "q": "A customer asks for a new report and a regulation requires records to be kept for seven years. What are both of these examples of?",
+   "options": [
+    "Demand",
+    "Opportunity",
+    "Governance",
+    "Output"
+   ],
+   "answer": 0,
+   "why": "Demand is a need or desire for products or services, whether it comes from a request, a requirement or a compliance rule.",
+   "source": {
+    "file": "glossary.pdf",
+    "ref": "demand",
+    "label": "Official glossary: demand",
+    "traced": true
+   }
+  },
+  {
+   "id": "N203",
+   "q": "A governing body reviews the organization's strategy, portfolios and relationships because circumstances have changed. Which governance activity is this?",
+   "options": [
+    "Evaluate",
+    "Direct",
+    "Monitor",
+    "Engage stakeholders"
+   ],
+   "answer": 0,
+   "why": "Evaluate means reviewing the organization, its strategy, portfolios and relationships as circumstances change. Direct sets policy, and monitor checks performance against it.",
+   "independent": true
+  },
+  {
+   "id": "N204",
+   "q": "Demand and opportunities keep arriving, so they are not one-off events. What does this mean for value creation?",
+   "options": [
+    "It is continuous",
+    "It happens once per year",
+    "It ends when a project closes",
+    "It only applies to new services"
+   ],
+   "answer": 0,
+   "why": "Because demand and opportunities are repeating inputs, the ITIL Value System turns them into value on an ongoing basis.",
+   "independent": true
+  },
+  {
+   "id": "N205",
+   "q": "Who receives the value that the ITIL Value System produces?",
+   "options": [
+    "Stakeholders",
+    "Only the service provider",
+    "Only the governing body",
+    "Only suppliers"
+   ],
+   "answer": 0,
+   "why": "The value system exists to turn demand and opportunities into value for stakeholders.",
+   "source": {
+    "file": "glossary.pdf",
+    "ref": "stakeholder",
+    "label": "Official glossary: stakeholder",
+    "traced": true
+   }
   }
  ]
 }

@@ -62,18 +62,6 @@
    }
   },
   {
-   "id": "M1-c06",
-   "term": "Continual improvement",
-   "meaning": "A recurring activity at every level of the organization to keep meeting stakeholders' expectations.",
-   "group": "Products and services",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "1.1.4",
-    "label": "Syllabus v5.1, criterion 1.1.4",
-    "traced": true
-   }
-  },
-  {
    "id": "M1-c07",
    "term": "ITIL Product and Service Lifecycle",
    "meaning": "The model for managing products and services through eight activities: discover, design, acquire, build, transition, operate, deliver, support. They are iterative, not a straight line.",
@@ -454,60 +442,6 @@
    }
   },
   {
-   "id": "S116",
-   "q": "In which type of service relationship do provider and consumer coordinate, share information and work together to improve outcomes?",
-   "options": [
-    "Cooperative",
-    "Basic",
-    "Collaborative",
-    "Hierarchical"
-   ],
-   "answer": 0,
-   "why": "In a cooperative relationship provider and consumer coordinate and share information. Basic has little interaction; collaborative goes further, to joint planning and improvement.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "1.1.2",
-    "label": "Syllabus v5.1, criterion 1.1.2",
-    "traced": true
-   }
-  },
-  {
-   "id": "S117",
-   "q": "In which type of service relationship do provider and consumer plan together, improve together and co-create value?",
-   "options": [
-    "Collaborative",
-    "Basic",
-    "Cooperative",
-    "Premium"
-   ],
-   "answer": 0,
-   "why": "A collaborative relationship is the deepest of the three: provider and consumer plan, improve and co-create value together.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "1.1.2",
-    "label": "Syllabus v5.1, criterion 1.1.2",
-    "traced": true
-   }
-  },
-  {
-   "id": "S119",
-   "q": "Which role sets what a service must achieve and answers for the results of using it?",
-   "options": [
-    "Customer",
-    "Sponsor",
-    "User",
-    "Tester"
-   ],
-   "answer": 0,
-   "why": "Customer: The role that sets what a service must do and answers for the results of using it.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "1.4.4",
-    "label": "Syllabus v5.1, criterion 1.4.4",
-    "traced": true
-   }
-  },
-  {
    "id": "S120",
    "q": "Which role uses the services?",
    "options": [
@@ -522,24 +456,6 @@
     "file": "syllabus.pdf",
     "ref": "1.4.4",
     "label": "Syllabus v5.1, criterion 1.4.4",
-    "traced": true
-   }
-  },
-  {
-   "id": "S121",
-   "q": "Which three roles exist inside the service consumer organization?",
-   "options": [
-    "Sponsor, customer and user",
-    "Owner, operator and approver",
-    "Provider, tester and reviewer",
-    "Manager, auditor and architect"
-   ],
-   "answer": 0,
-   "why": "Service consumer: The organization responsible for procuring and using services.",
-   "source": {
-    "file": "syllabus.pdf",
-    "ref": "1.4.1",
-    "label": "Syllabus v5.1, criterion 1.4.1",
     "traced": true
    }
   },
@@ -1031,19 +947,6 @@
     "label": "Named in the official glossary: customer experience",
     "traced": true
    }
-  },
-  {
-   "id": "U013",
-   "q": "Which best describes a service level agreement (SLA)?",
-   "options": [
-    "A documented agreement between a provider and a customer naming the services and the agreed level of each",
-    "A tool that monitors service performance",
-    "A document that describes the service architecture",
-    "A legal contract between two suppliers"
-   ],
-   "answer": 0,
-   "why": "An SLA records the services and the agreed service level.",
-   "independent": true
   },
   {
    "id": "U014",

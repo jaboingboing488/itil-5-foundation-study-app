@@ -140,9 +140,8 @@ function vCard(){
 function answerCard(id){
  if(view.pick)return;var c=CARD[view.queue[0]],ok=id===c.id,s=cardState(c.id);view.pick=id;
  if(view.kind==="review"){if(ok){s.box=Math.min(GAP.length,s.box+1);s.due=addDays(today(),GAP[s.box-1])}else{s.box=1;s.due=addDays(today(),1)}view.again=false}
- else{ /* learning: right twice in a row */
-  if(ok){s.ok++;if(s.ok>=2&&!s.box){s.box=1;s.due=addDays(today(),1)}}else s.ok=0;
-  view.again=!s.box}
+ else{ /* learning: right once is learned (review brings it back tomorrow); a miss repeats until right */
+  if(ok){if(!s.box){s.box=1;s.due=addDays(today(),1)}view.again=false}else{s.ok=0;view.again=view.kind==="learn"}}
  S.card[c.id]=s;save()}
 function vCardsDone(){
  var n=nextStep();

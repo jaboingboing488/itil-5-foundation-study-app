@@ -40,7 +40,7 @@
   {
    "id": "M3-c04",
    "term": "Value chain",
-   "meaning": "The operating model of activities an organization uses to create and deliver products and services.",
+   "meaning": "The operating model made of the activities that turn demand into value. Combined in a particular order for a particular purpose, they form value streams.",
    "group": "The five components",
    "source": {
     "file": "syllabus.pdf",
@@ -474,32 +474,6 @@
    "independent": true
   },
   {
-   "id": "U034",
-   "q": "Into which two groups are management practices organized in ITIL 5?",
-   "options": [
-    "General management practices and product and service management practices",
-    "Technical and service management practices",
-    "Strategic and operational practices",
-    "Incident and change practices"
-   ],
-   "answer": 0,
-   "why": "ITIL 4 had three groups; ITIL 5 uses two.",
-   "independent": true
-  },
-  {
-   "id": "U035",
-   "q": "Which statement describes a critical success factor (CSF)?",
-   "options": [
-    "A necessary condition for success",
-    "A measurement that is monitored and reported",
-    "A written agreement with a supplier",
-    "A step in the improvement model"
-   ],
-   "answer": 0,
-   "why": "A CSF states what must be achieved. Metrics measure whether it is.",
-   "independent": true
-  },
-  {
    "id": "U036",
    "q": "Which statement describes a metric?",
    "options": [
@@ -645,19 +619,6 @@
    ],
    "answer": 0,
    "why": "An error is the flaw. A problem is the underlying cause, or possible cause, of one or more incidents.",
-   "independent": true
-  },
-  {
-   "id": "U079",
-   "q": "What is a known error?",
-   "options": [
-    "A problem that has been analysed but is not yet resolved",
-    "An incident that has been closed",
-    "A flaw that has never caused an incident",
-    "A problem with a mandatory permanent fix"
-   ],
-   "answer": 0,
-   "why": "A known error is a problem whose cause has been analysed but that is not yet resolved. A workaround may reduce its impact, but it is not part of the definition.",
    "independent": true
   },
   {
