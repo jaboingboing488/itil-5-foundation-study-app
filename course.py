@@ -490,6 +490,7 @@ All rights reserved. You may use the hosted app to study and share its link. Cop
 
 ## Build and test
 ```
+pip install -r requirements.txt
 python course.py build {name}
 cd tests && npm install && npm test
 ```
@@ -511,6 +512,7 @@ def export(name, dest):
     shutil.copytree(ROOT / "engine", out / "engine", ignore=ignore)
     shutil.copytree(ROOT / "tests", out / "tests", ignore=ignore)
     shutil.copy(ROOT / "course.py", out / "course.py")
+    shutil.copy(ROOT / "requirements.txt", out / "requirements.txt")
     (out / "courses" / name).mkdir(parents=True)
     shutil.copy(d / "course.json", out / "courses" / name / "course.json")
     (out / "courses" / name / "data").mkdir()
@@ -568,7 +570,7 @@ jobs:
         with: {{python-version: "3.12"}}
       - uses: actions/setup-node@v4
         with: {{node-version: 22}}
-      - run: pip install pypdf
+      - run: pip install -r requirements.txt
       - run: cd tests && npm install --no-audit --no-fund
       - run: python tests/test.py
       - run: python course.py build {name} --structure

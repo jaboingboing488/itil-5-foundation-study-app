@@ -9,7 +9,7 @@ jobs:
         with: {python-version: "3.12"}
       - uses: actions/setup-node@v4
         with: {node-version: 22}
-      - run: pip install pypdf
+      - run: pip install -r requirements.txt
       - run: cd tests && npm install --no-audit --no-fund
       - run: python tests/test.py
       - run: python course.py build itil5-foundation --structure
