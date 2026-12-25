@@ -1,0 +1,849 @@
+{
+ "lesson": "## The four dimensions\nA way to look at any product or service as a whole. Consider **all four together** so no single area is missed. A change in one dimension usually affects the others.\n\n| Dimension | What it covers | Example question |\n|---|---|---|\n| **Organizations and people** | Culture, leadership, skills, structure, human and AI collaboration | Do we have the skills and the right team structure? |\n| **Information and technology** | Platforms, infrastructure, automation and AI, data, information, knowledge | Do we have the tools and the data? |\n| **Partners and suppliers** | Suppliers, sourcing models, ecosystem collaboration, service relationships | Which parts do outside organizations provide? |\n| **Value streams and processes** | How work flows: workflow design, process optimization, managing complexity | Are the workflows efficient and clear? |\n\nWhy it matters: focusing only on processes or only on tools creates silos and fragmented outcomes. Example: introducing an automation platform also needs new skills, supplier changes, new policies and redesigned workflows.\n\nMemory hook: **people, technology, partners, work flow**.\n\n### What each dimension contains (extra detail, not in the syllabus)\n- **Organizations and people**: culture and leadership (vision, trust, support for innovation, empowering teams); skills and competencies; organizational structure (product-focused, cross-functional teams); human and AI collaboration.\n- **Information and technology**: technology foundations; AI and automation (human oversight stays essential); **data, information, knowledge**; technology as an enabler of value.\n- **Partners and suppliers**: service relationships; supplier relationships; **sourcing models**; ecosystem collaboration.\n- **Value streams and processes**: workflow design; process optimization; managing complexity.\n\n### Data, information, knowledge\n- **Data**: raw facts without context.\n- **Information**: data organized and given context.\n- **Knowledge**: information combined with experience and analysis, enabling decisions.\n\n### Sourcing models\nInsourcing (do it internally), outsourcing (contract it out), co-sourcing (internal and external together), cloud-based sourcing (infrastructure, platform or software as a service).\n\n### Complexity (extra detail, not in the syllabus)\n**Complexity thinking** is an approach to analysis and decisions that recognizes the levels of complexity in systems and their context. Four contexts:\n| Context | Meaning |\n|---|---|\n| **Ordered** | Cause and effect are known or knowable |\n| **Complex** | Cause and effect can only be understood afterwards |\n| **Chaotic** | A crisis that needs immediate action |\n| **Confused** | The nature of the system is not yet understood (the starting point) |\n\n## External factors: PESTLE\nFactors outside your control that shape how you design and run products and services.\n\n| Letter | Factor | Think |\n|---|---|---|\n| **P** | Political | Government policy, trade and data-sharing rules |\n| **E** | Economic | Inflation, interest rates, costs, demand |\n| **S** | Social | Customer expectations, culture, accessibility |\n| **T** | Technological | New technology and how fast it changes |\n| **L** | Legal | Laws and regulation, compliance |\n| **E** | Environmental | Sustainability, energy use |\n\nSyllabus v5.1 spells these \"Economic\" and \"Technological\".\n\n## The Product and Service Lifecycle\nThe lifecycle is the model for managing products and services through **eight activities**. It is **iterative and not strictly linear**: activities can repeat, overlap or happen in a different order, and what you learn later sends you back. Test results can lead to a redesign; operations feedback can start new discovery.\n\n| Activity | Purpose (one line) | Typical outputs |\n|---|---|---|\n| **Discover** | Identify needs, opportunities, demand and possible value before anything is designed or changed | Opportunity assessments, concepts, requirements, roadmaps |\n| **Design** | Structure the product or service so it meets needs and supports the outcomes | Architecture, specifications, UX designs, security and compliance frameworks |\n| **Acquire** | Obtain the resources, components, products, services or supplier capabilities | Contracts, acquired components, sourcing strategies |\n| **Build** | Create, configure, develop and integrate the components | Applications, environments, tested components, release packages |\n| **Transition** | Move new or changed products and services into controlled environments through release, testing and deployment | Releases, validated and deployed changes |\n| **Operate** | Keep live products and services running reliably and effectively | Monitoring, performance data, availability |\n| **Deliver** | Make products and services available so consumers can reach the agreed outcomes | Enabled outcomes, SLA performance, experience insights |\n| **Support** | Respond to user needs, incidents, problems, service requests and resilience issues | Resolved incidents, workarounds, continuity |\n\nOrder to remember: **Discover, Design, Acquire, Build, Transition, Operate, Deliver, Support** (DDABTODS).\n\nPoints worth remembering:\n- It ties to Agile, DevOps and continuous delivery: small steps and fast feedback.\n- Feedback from operate, deliver and support goes back to discover and design.\n- Improvement runs through every activity.\n\n## Mix-ups to avoid\n| Looks like | Actually |\n|---|---|\n| \"The lifecycle is a sequence\" | It is iterative, not always linear |\n| Four dimensions vs PESTLE | Dimensions are internal to the organization and its network; PESTLE is outside factors |\n| Operate vs Deliver vs Support | Operate keeps it running; Deliver makes it available for outcomes; Support responds to users, incidents, problems |\n| Acquire vs Build | Acquire obtains from outside; Build creates and integrates |",
+ "cards": [
+  {
+   "id": "M5-c01",
+   "term": "Organizations and people",
+   "meaning": "The dimension that covers culture, leadership, skills, organizational structure, and human and AI collaboration.",
+   "group": "Four dimensions",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.1.1",
+    "label": "Syllabus v5.1, criterion 2.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M5-c02",
+   "term": "Partners and suppliers",
+   "meaning": "The dimension that covers service relationships, suppliers, sourcing models and ecosystem collaboration.",
+   "group": "Four dimensions",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.1.1",
+    "label": "Syllabus v5.1, criterion 2.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M5-c03",
+   "term": "Information and technology",
+   "meaning": "The dimension that covers technology foundations, AI and automation, and data, information and knowledge.",
+   "group": "Four dimensions",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.1.1",
+    "label": "Syllabus v5.1, criterion 2.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M5-c04",
+   "term": "Value streams and processes",
+   "meaning": "The dimension that covers workflow design, process optimization and managing complexity.",
+   "group": "Four dimensions",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.1.1",
+    "label": "Syllabus v5.1, criterion 2.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M5-c05",
+   "term": "Holistic approach of the four dimensions",
+   "meaning": "Look at all four dimensions together for any product or service so no area is missed. A change in one dimension usually affects the others.",
+   "group": "Four dimensions",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.1.3",
+    "label": "Syllabus v5.1, criterion 2.1.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "M5-c06",
+   "term": "PESTLE",
+   "meaning": "The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "group": "External factors",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.2.1",
+    "label": "Syllabus v5.1, criterion 2.2.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M5-c07",
+   "term": "Discover (lifecycle activity)",
+   "meaning": "Find needs, opportunities, demand and possible value before anything is designed or changed.",
+   "group": "Eight lifecycle activities",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M5-c08",
+   "term": "Design (lifecycle activity)",
+   "meaning": "Shape the product or service so it meets stakeholder needs and supports the expected outcomes.",
+   "group": "Eight lifecycle activities",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M5-c09",
+   "term": "Acquire (lifecycle activity)",
+   "meaning": "Obtain the resources, components, products, services or supplier capabilities that are needed.",
+   "group": "Eight lifecycle activities",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M5-c10",
+   "term": "Build (lifecycle activity)",
+   "meaning": "Create, configure, develop and integrate the components.",
+   "group": "Eight lifecycle activities",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M5-c11",
+   "term": "Transition (lifecycle activity)",
+   "meaning": "Move new or changed products and services into controlled environments through release, testing and deployment.",
+   "group": "Eight lifecycle activities",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M5-c12",
+   "term": "Operate (lifecycle activity)",
+   "meaning": "Keep live products and services running reliably and effectively.",
+   "group": "Eight lifecycle activities",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M5-c13",
+   "term": "Deliver (lifecycle activity)",
+   "meaning": "Make products and services available to consumers so the agreed outcomes can happen.",
+   "group": "Eight lifecycle activities",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M5-c14",
+   "term": "Support (lifecycle activity)",
+   "meaning": "Respond to user needs, incidents, problems, service requests and resilience issues.",
+   "group": "Eight lifecycle activities",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M5-c15",
+   "term": "Lifecycle activities are not sequential or linear",
+   "meaning": "The eight activities can run in any order, in parallel and repeatedly. Work loops back as feedback arrives.",
+   "group": "Eight lifecycle activities",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.3",
+    "label": "Syllabus v5.1, criterion 3.1.3",
+    "traced": true
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "S031",
+   "q": "Which of the four dimensions deals with culture, leadership, skills and structure?",
+   "options": [
+    "Organizations and people",
+    "Partners and suppliers",
+    "Information and technology",
+    "Value streams and processes"
+   ],
+   "answer": 0,
+   "why": "Organizations and people: The dimension that covers culture, leadership, skills, organizational structure, and human and AI collaboration.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.1.1",
+    "label": "Syllabus v5.1, criterion 2.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S032",
+   "q": "Which of the four dimensions covers sourcing models, suppliers and service relationships?",
+   "options": [
+    "Partners and suppliers",
+    "Organizations and people",
+    "Value streams and processes",
+    "Information and technology"
+   ],
+   "answer": 0,
+   "why": "Partners and suppliers: The dimension that covers service relationships, suppliers, sourcing models and ecosystem collaboration.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.1.1",
+    "label": "Syllabus v5.1, criterion 2.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S033",
+   "q": "Which of the four dimensions covers data, knowledge, automation and technology foundations?",
+   "options": [
+    "Information and technology",
+    "Value streams and processes",
+    "Organizations and people",
+    "Partners and suppliers"
+   ],
+   "answer": 0,
+   "why": "Information and technology: The dimension that covers technology foundations, AI and automation, and data, information and knowledge.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.1.1",
+    "label": "Syllabus v5.1, criterion 2.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S034",
+   "q": "Which of the four dimensions covers workflow design and process optimization?",
+   "options": [
+    "Information and technology",
+    "Value streams and processes",
+    "Partners and suppliers",
+    "Organizations and people"
+   ],
+   "answer": 1,
+   "why": "Value streams and processes: The dimension that covers workflow design, process optimization and managing complexity.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.1.1",
+    "label": "Syllabus v5.1, criterion 2.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S035",
+   "q": "Which is NOT one of the ITIL Four Dimensions of Product and Service Management?",
+   "options": [
+    "Governance and risk",
+    "Partners and suppliers",
+    "Value streams and processes",
+    "Information and technology"
+   ],
+   "answer": 0,
+   "why": "The four dimensions are: organizations and people; information and technology; partners and suppliers; value streams and processes. Governance and risk is not one of them.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "partners and suppliers",
+    "label": "Named in the syllabus (v5.1): partners and suppliers",
+    "traced": true
+   }
+  },
+  {
+   "id": "S037",
+   "q": "How many dimensions are in the ITIL Four Dimensions of Product and Service Management?",
+   "options": [
+    "Four",
+    "Three",
+    "Five",
+    "Seven"
+   ],
+   "answer": 0,
+   "why": "The four dimensions are: organizations and people; information and technology; partners and suppliers; value streams and processes.",
+   "independent": true
+  },
+  {
+   "id": "S038",
+   "q": "What does PESTLE stand for in the context of the four dimensions?",
+   "options": [
+    "Political, economic, social, technological, legal, environmental",
+    "Planning, execution, strategy, tactics, leadership, evaluation",
+    "People, equipment, systems, tools, logistics, environment",
+    "Policy, ethics, security, testing, learning, evolution"
+   ],
+   "answer": 0,
+   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.2.1",
+    "label": "Syllabus v5.1, criterion 2.2.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S039",
+   "q": "PESTLE describes which kind of factors that influence the four dimensions?",
+   "options": [
+    "External factors",
+    "Internal factors only",
+    "Financial factors only",
+    "Contractual factors"
+   ],
+   "answer": 0,
+   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.2.1",
+    "label": "Syllabus v5.1, criterion 2.2.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S040",
+   "q": "A new government changes its national policy priorities for public digital services. Which PESTLE factor is this?",
+   "options": [
+    "Political",
+    "Economic",
+    "Legal",
+    "Environmental"
+   ],
+   "answer": 0,
+   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.2.1",
+    "label": "Syllabus v5.1, criterion 2.2.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S041",
+   "q": "Rising inflation forces consumers to cut what they spend on a service. Which PESTLE factor is this?",
+   "options": [
+    "Social",
+    "Political",
+    "Technological",
+    "Economic"
+   ],
+   "answer": 3,
+   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.2.1",
+    "label": "Syllabus v5.1, criterion 2.2.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S042",
+   "q": "Customers' habits shift and most now expect to help themselves on a phone. Which PESTLE factor is this?",
+   "options": [
+    "Political",
+    "Social",
+    "Economic",
+    "Environmental"
+   ],
+   "answer": 1,
+   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.2.1",
+    "label": "Syllabus v5.1, criterion 2.2.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S043",
+   "q": "A new kind of cloud platform changes what is possible to build. Which PESTLE factor is this?",
+   "options": [
+    "Technological",
+    "Social",
+    "Legal",
+    "Political"
+   ],
+   "answer": 0,
+   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.2.1",
+    "label": "Syllabus v5.1, criterion 2.2.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S044",
+   "q": "A new data protection act changes how records must be stored. Which PESTLE factor is this?",
+   "options": [
+    "Environmental",
+    "Legal",
+    "Social",
+    "Technological"
+   ],
+   "answer": 1,
+   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.2.1",
+    "label": "Syllabus v5.1, criterion 2.2.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S045",
+   "q": "Extreme weather and carbon targets affect where a data centre can run. Which PESTLE factor is this?",
+   "options": [
+    "Environmental",
+    "Political",
+    "Economic",
+    "Technological"
+   ],
+   "answer": 0,
+   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.2.1",
+    "label": "Syllabus v5.1, criterion 2.2.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S046",
+   "q": "Which lifecycle activity finds needs, opportunities and demand before anything is designed?",
+   "options": [
+    "Discover",
+    "Operate",
+    "Deliver",
+    "Design"
+   ],
+   "answer": 0,
+   "why": "Discover (lifecycle activity): Find needs, opportunities, demand and possible value before anything is designed or changed.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S047",
+   "q": "Which lifecycle activity shapes a product or service so it meets stakeholder needs?",
+   "options": [
+    "Operate",
+    "Acquire",
+    "Transition",
+    "Design"
+   ],
+   "answer": 3,
+   "why": "Design (lifecycle activity): Shape the product or service so it meets stakeholder needs and supports the expected outcomes.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S048",
+   "q": "Which lifecycle activity obtains the resources, components or supplier capabilities needed?",
+   "options": [
+    "Support",
+    "Build",
+    "Transition",
+    "Acquire"
+   ],
+   "answer": 3,
+   "why": "Acquire (lifecycle activity): Obtain the resources, components, products, services or supplier capabilities that are needed.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S049",
+   "q": "Which lifecycle activity creates, configures and integrates the components?",
+   "options": [
+    "Acquire",
+    "Build",
+    "Support",
+    "Design"
+   ],
+   "answer": 1,
+   "why": "Build (lifecycle activity): Create, configure, develop and integrate the components.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S050",
+   "q": "Which lifecycle activity moves new or changed services into controlled environments through release, testing and deployment?",
+   "options": [
+    "Deliver",
+    "Design",
+    "Transition",
+    "Discover"
+   ],
+   "answer": 2,
+   "why": "Transition (lifecycle activity): Move new or changed products and services into controlled environments through release, testing and deployment.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S051",
+   "q": "Which lifecycle activity keeps live products and services running reliably?",
+   "options": [
+    "Transition",
+    "Build",
+    "Acquire",
+    "Operate"
+   ],
+   "answer": 3,
+   "why": "Operate (lifecycle activity): Keep live products and services running reliably and effectively.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S052",
+   "q": "Which lifecycle activity makes products and services available to consumers so agreed outcomes can happen?",
+   "options": [
+    "Deliver",
+    "Acquire",
+    "Transition",
+    "Discover"
+   ],
+   "answer": 0,
+   "why": "Deliver (lifecycle activity): Make products and services available to consumers so the agreed outcomes can happen.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S053",
+   "q": "Which lifecycle activity responds to user needs, incidents and service requests?",
+   "options": [
+    "Transition",
+    "Build",
+    "Support",
+    "Design"
+   ],
+   "answer": 2,
+   "why": "Support (lifecycle activity): Respond to user needs, incidents, problems, service requests and resilience issues.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S056",
+   "q": "Which is NOT one of the eight ITIL Product and Service Lifecycle activities?",
+   "options": [
+    "Plan",
+    "Operate",
+    "Design",
+    "Acquire"
+   ],
+   "answer": 0,
+   "why": "The eight lifecycle activities are: discover, design, acquire, build, transition, operate, deliver and support. Plan is not one of them.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "operate",
+    "label": "Named in the syllabus (v5.1): operate",
+    "traced": true
+   }
+  },
+  {
+   "id": "S057",
+   "q": "How many activities are in the ITIL Product and Service Lifecycle?",
+   "options": [
+    "Eight",
+    "Six",
+    "Five",
+    "Seven"
+   ],
+   "answer": 0,
+   "why": "The eight lifecycle activities are: discover, design, acquire, build, transition, operate, deliver and support.",
+   "independent": true
+  },
+  {
+   "id": "S059",
+   "q": "Which is one of the lifecycle activities?",
+   "options": [
+    "Transition",
+    "Terminate",
+    "Negotiate",
+    "Authorize"
+   ],
+   "answer": 0,
+   "why": "Transition (lifecycle activity): Move new or changed products and services into controlled environments through release, testing and deployment.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S147",
+   "q": "Which TWO are ITIL Four Dimensions of Product and Service Management?\n1. Information and technology\n2. Governance and risk\n3. Partners and suppliers\n4. Budget and cost",
+   "options": [
+    "1 and 2",
+    "1 and 3",
+    "2 and 3",
+    "2 and 4"
+   ],
+   "answer": 1,
+   "why": "Information and technology: The dimension that covers technology foundations, AI and automation, and data, information and knowledge.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "2.1.1",
+    "label": "Syllabus v5.1, criterion 2.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S149",
+   "q": "Which TWO are ITIL Product and Service Lifecycle activities?\n1. Retire\n2. Acquire\n3. Operate\n4. Escalate",
+   "options": [
+    "1 and 2",
+    "1 and 4",
+    "2 and 3",
+    "3 and 4"
+   ],
+   "answer": 2,
+   "why": "Acquire (lifecycle activity): Obtain the resources, components, products, services or supplier capabilities that are needed.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "3.1.1",
+    "label": "Syllabus v5.1, criterion 3.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "U054",
+   "q": "Which of these is not one of the four dimensions?",
+   "options": [
+    "Governance and strategy",
+    "Organizations and people",
+    "Information and technology",
+    "Partners and suppliers"
+   ],
+   "answer": 0,
+   "why": "The four: organizations and people; information and technology; partners and suppliers; value streams and processes.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "organizations and people",
+    "label": "Named in the syllabus (v5.1): organizations and people",
+    "traced": true
+   }
+  },
+  {
+   "id": "U055",
+   "q": "A company introduces an AI tool. It also needs new skills and revised workflows. Why should all four dimensions be considered together?",
+   "options": [
+    "A change in one dimension usually affects the others",
+    "Each dimension must be changed in the same month",
+    "Only information and technology matter for AI",
+    "Governance requires all four to be audited"
+   ],
+   "answer": 0,
+   "why": "The holistic approach avoids siloed decisions.",
+   "independent": true
+  },
+  {
+   "id": "U056",
+   "q": "Which TWO are external factors in PESTLE?\n1. Legal\n2. Value streams\n3. Environmental\n4. Suppliers",
+   "options": [
+    "1 and 2",
+    "1 and 3",
+    "1 and 4",
+    "2 and 3"
+   ],
+   "answer": 1,
+   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "independent": true
+  },
+  {
+   "id": "U057",
+   "q": "What does the L in PESTLE stand for?",
+   "options": [
+    "Legal",
+    "Leadership",
+    "Lifecycle",
+    "Logistics"
+   ],
+   "answer": 0,
+   "why": "Political, economic, social, technological, legal, environmental.",
+   "independent": true
+  },
+  {
+   "id": "U058",
+   "q": "Which lifecycle activity moves new or changed products and services into controlled environments through release, testing and deployment?",
+   "options": [
+    "Transition",
+    "Build",
+    "Deliver",
+    "Operate"
+   ],
+   "answer": 0,
+   "why": "Transition covers release, testing and deployment.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "transition",
+    "label": "Named in the syllabus (v5.1): transition",
+    "traced": true
+   }
+  },
+  {
+   "id": "U059",
+   "q": "Which lifecycle activity identifies needs, opportunities, demand and possible value before anything is designed or changed?",
+   "options": [
+    "Discover",
+    "Design",
+    "Acquire",
+    "Support"
+   ],
+   "answer": 0,
+   "why": "Discover comes first in the list and feeds design.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "discover",
+    "label": "Named in the syllabus (v5.1): discover",
+    "traced": true
+   }
+  },
+  {
+   "id": "U060",
+   "q": "Which lifecycle activity obtains resources, components or supplier capabilities from outside?",
+   "options": [
+    "Acquire",
+    "Build",
+    "Transition",
+    "Deliver"
+   ],
+   "answer": 0,
+   "why": "Acquire sources; build creates and integrates.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "acquire",
+    "label": "Named in the syllabus (v5.1): acquire",
+    "traced": true
+   }
+  },
+  {
+   "id": "U061",
+   "q": "Which lifecycle activity responds to user needs, incidents, problems and resilience issues?",
+   "options": [
+    "Support",
+    "Operate",
+    "Deliver",
+    "Discover"
+   ],
+   "answer": 0,
+   "why": "Operate keeps it running; deliver makes it available for outcomes; support responds.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "support",
+    "label": "Named in the syllabus (v5.1): support",
+    "traced": true
+   }
+  },
+  {
+   "id": "U062",
+   "q": "Which statement about the lifecycle activities is correct?",
+   "options": [
+    "They are iterative and not always linear",
+    "They must run once, in order",
+    "They apply only to new products",
+    "Each activity must finish before the next starts"
+   ],
+   "answer": 0,
+   "why": "Insights from operating can send you back to discover and design.",
+   "independent": true
+  },
+  {
+   "id": "U063",
+   "q": "Which is raw facts without context?",
+   "options": [
+    "Data",
+    "Information",
+    "Knowledge",
+    "Insight"
+   ],
+   "answer": 0,
+   "why": "Data, then information (with context), then knowledge (with experience and analysis).",
+   "independent": true
+  },
+  {
+   "id": "U064",
+   "q": "In which context can cause and effect only be understood afterwards?",
+   "options": [
+    "Complex",
+    "Ordered",
+    "Chaotic",
+    "Confused"
+   ],
+   "answer": 0,
+   "why": "Ordered: known or knowable. Chaotic: crisis. Confused: not yet understood.",
+   "source": {
+    "file": "glossary.pdf",
+    "ref": "complex",
+    "label": "Named in the official glossary: complex",
+    "traced": true
+   }
+  },
+  {
+   "id": "U065",
+   "q": "An organization uses its own staff together with an external partner to deliver a service. Which sourcing model is this?",
+   "options": [
+    "Co-sourcing",
+    "Insourcing",
+    "Outsourcing",
+    "Cloud-based sourcing"
+   ],
+   "answer": 0,
+   "why": "Insourcing is internal; outsourcing is external; co-sourcing combines them.",
+   "independent": true
+  }
+ ]
+}

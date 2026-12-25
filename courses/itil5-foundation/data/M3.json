@@ -1,0 +1,786 @@
+{
+ "lesson": "## Building and releasing\n| Term | Plain words |\n|---|---|\n| **Product specification** | A documented description of the properties, requirements and characteristics of a product, service or configuration item |\n| **Product prototype** | An initial version used to demonstrate form, functionality and operation before full development or release |\n| **Release** (syllabus: \"release and testing\") | A version of a product, service or configuration item, or a collection of them, made available for use |\n| **Test** | The glossary has no entry for test itself (only test environment: a controlled environment set up to test products, services and items). Checking whether a product, service or component does what was required or expected. It can happen repeatedly through development. Testing and validation sit in the **transition** activity: functional, performance, security and user acceptance testing |\n| **Continuous integration (CI)** | Developers merge their code changes into a shared repository often, and each merge triggers automatic builds and tests |\n| **Continuous delivery (CD)** | Updates can be deployed to production at any time, though each deployment is decided case by case (often to keep a slower rate) |\n| **Continuous deployment** | Every change that passes the automated tests is deployed to production automatically, with no extra authorization. It relies on continuous delivery. Compare delivery: changes can be deployed at any time, but a deployment decision is still taken |\n\nOrder of thought: specification, then prototype, then build with CI, then test, then release, then deploy.\n\nDeployment approaches named in the chapter: automated pipelines, blue-green deployments, rolling updates, canary releases.\n\n## Reliability\n| Term | Plain words |\n|---|---|\n| **Reliability** | How well a product, service or item keeps performing its intended function over a set period or number of cycles |\n| **Site reliability engineering (SRE)** | A discipline that applies software engineering to infrastructure and operations problems, to build scalable and highly reliable systems |\n| **Observability** | Being able to understand what is happening inside a complex system by looking at what it outputs, such as metrics, logs and traces |\n\n## Operating model and value chain (link)\nThe **operating model** describes how the organization co-creates value and runs itself. Value chain activities and management practices support it. The **key success metrics of the value chain activities** are the measures linked to each activity (for example resolution time for support, deployment success rate for transition).\n\n## Mix-ups to avoid\n| Looks like | Actually |\n|---|---|\n| Event vs incident | An event is any significant change of state; an incident is an unplanned interruption or quality drop |\n| Incident vs problem | Incident = the interruption; problem = the cause (or potential cause) of incidents |\n| Continuous delivery vs continuous deployment | Delivery: can deploy at any time, decided case by case. Deployment: updates go straight into the live environment |\n| Specification vs prototype | Specification describes requirements; prototype is an early working version |\n| Error vs problem vs known error | Error: a flaw that may cause incidents. Problem: an actual or potential cause of incidents. Known error: an analysed problem not yet resolved |\n\n## Value chain and value streams\n- **Value chain**: the whole set of activities that enables value through a product or service. It turns demand and opportunities into value.\n- **Value stream**: the series of steps followed to create and deliver a product or service to a consumer. It is built by combining value chain activities in a specific order for a specific purpose.\n\nThe chain is the toolbox. A stream is one job done with it.\n\nThe V5 value chain activities are the same eight as the lifecycle: discover, design, acquire, build, transition, operate, deliver, support. Improvement is embedded in all of them. ITIL 4 used six different activities; do not study those for this exam.\n\nKey traits:\n- The activities are **not a fixed sequence**. They can run in parallel, repeat, or happen in a different order for each value stream.\n- Each activity takes inputs and produces outputs that feed the others.\n- **Feedback loops** carry what is learned in operate and support back to discover and design.\n\nValue stream examples: resolving a major incident, launching a new digital product, onboarding a customer.\n\n## The Continual Improvement Model\nA repeating set of seven questions (the wording varies a little between sources):\n| Step | Question |\n|---|---|\n| 1 | What is the vision? |\n| 2 | Where are we now? |\n| 3 | Where do we want to be? |\n| 4 | How do we get there? |\n| 5 | Take action |\n| 6 | Did we get there? (sometimes worded \"Are we getting there?\") |\n| 7 | How do we keep the momentum going? (sometimes worded \"How do we keep the improvements relevant?\") |\n\nMemory hook: vision, now, target, plan, do, check, sustain.\n\n\nRules around it:\n- Align with the vision first, so improvements do not just optimize one corner.\n- Set measurable targets (step 3).\n- Check with data (step 6), and keep going (step 7).\n- It is embedded in value streams and lifecycle activities, not a side project.\n- Culture matters: leaders encourage experimenting, teams keep an improvement backlog, lessons learned are shared.\n\n## Automation and AI in the value chain\nAutomation does repeat tasks with little human effort. AI analyses data, finds patterns, predicts problems and recommends actions (ticket classification, virtual assistants, predicting outages). Both need **governance**: reliable, explainable and in line with policy and ethics. This links to Module 6.",
+ "cards": [
+  {
+   "id": "M3-c01",
+   "term": "ITIL Value System",
+   "meaning": "The overall model showing how the five components work together so the organization creates value.",
+   "group": "The five components",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.2",
+    "label": "Syllabus v5.1, criterion 4.1.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c02",
+   "term": "Guiding principles (component)",
+   "meaning": "Recommendations that steer decisions and behaviour in any situation. There are seven.",
+   "group": "The five components",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.1",
+    "label": "Syllabus v5.1, criterion 4.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c03",
+   "term": "Governance",
+   "meaning": "The means by which an organization is directed and controlled.",
+   "group": "The five components",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.1",
+    "label": "Syllabus v5.1, criterion 4.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c04",
+   "term": "Value chain",
+   "meaning": "The operating model of activities an organization uses to create and deliver products and services.",
+   "group": "The five components",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.1",
+    "label": "Syllabus v5.1, criterion 4.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c05",
+   "term": "Management practices (component)",
+   "meaning": "The organizational capabilities needed to do the work. They come in two groups: general management practices, and product and service management practices.",
+   "group": "The five components",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.1",
+    "label": "Syllabus v5.1, criterion 4.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c06",
+   "term": "Continual improvement (component)",
+   "meaning": "Keeping services and practices improving. It is a recurring activity at every level, driven by feedback, metrics and performance data.",
+   "group": "The five components",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.1",
+    "label": "Syllabus v5.1, criterion 4.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c07",
+   "term": "Product specification",
+   "meaning": "A written description of the properties, requirements and characteristics of a product, service or item.",
+   "group": "Product and release",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.2",
+    "label": "Syllabus v5.1, criterion 4.4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c08",
+   "term": "Product prototype",
+   "meaning": "An early version used to show form, function and operation before full development or release.",
+   "group": "Product and release",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.2",
+    "label": "Syllabus v5.1, criterion 4.4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c09",
+   "term": "Release",
+   "meaning": "A version of a service or other item, or a group of them, made available for use.",
+   "group": "Product and release",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.4",
+    "label": "Syllabus v5.1, criterion 4.4.4",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c10",
+   "term": "Test",
+   "meaning": "Checking whether a product, service or component does what was required or expected. The official glossary defines only the environment where this happens.",
+   "group": "Product and release",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.4",
+    "label": "Syllabus v5.1, criterion 4.4.4",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c11",
+   "term": "Continuous integration",
+   "meaning": "Developers merge their code changes into a shared repository often, and each merge triggers automatic builds and tests.",
+   "group": "Continuous practices",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.5",
+    "label": "Syllabus v5.1, criterion 4.4.5",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c12",
+   "term": "Continuous delivery",
+   "meaning": "Updates can be deployed to production at any time, but each deployment is decided case by case.",
+   "group": "Continuous practices",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.5",
+    "label": "Syllabus v5.1, criterion 4.4.5",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c13",
+   "term": "Continuous deployment",
+   "meaning": "Every change that passes the automated tests is deployed to production automatically, with no extra authorization. It relies on continuous delivery.",
+   "group": "Continuous practices",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.5",
+    "label": "Syllabus v5.1, criterion 4.4.5",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c14",
+   "term": "Reliability",
+   "meaning": "The ability to perform the intended function consistently, for a stated time, under stated conditions.",
+   "group": "Reliability",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.6",
+    "label": "Syllabus v5.1, criterion 4.4.6",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c15",
+   "term": "Site Reliability Engineering (SRE)",
+   "meaning": "Applying software engineering to infrastructure and operations problems, to build scalable, highly reliable systems.",
+   "group": "Reliability",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.6",
+    "label": "Syllabus v5.1, criterion 4.4.6",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c16",
+   "term": "Observability",
+   "meaning": "The ability to understand what is happening inside a system from the data it produces.",
+   "group": "Reliability",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.6",
+    "label": "Syllabus v5.1, criterion 4.4.6",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c17",
+   "term": "Operating model",
+   "meaning": "How an organization creates value together with its customers and other stakeholders, and how it organizes itself to do so. It connects purpose to day-to-day work.",
+   "group": "Operating and improving",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.9",
+    "label": "Syllabus v5.1, criterion 4.4.9",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c18",
+   "term": "Key success metrics of the value chain activities",
+   "meaning": "The measures that fit each value chain activity's job, such as the quality of requirements for discover, deployment success rate for transition, and incident resolution time for support.",
+   "group": "Operating and improving",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.11",
+    "label": "Syllabus v5.1, criterion 4.4.11",
+    "traced": true
+   }
+  },
+  {
+   "id": "M3-c19",
+   "term": "ITIL Continual Improvement Model",
+   "meaning": "A repeating cycle of seven questions: the vision, where you are now, where you want to be, how to get there, take action, check that you arrived, and keep the momentum going.",
+   "group": "Operating and improving",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.6.1",
+    "label": "Syllabus v5.1, criterion 4.6.1",
+    "traced": true
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "S060",
+   "q": "Which component of the ITIL Value System gives recommendations that steer decisions in any situation?",
+   "options": [
+    "Guiding principles",
+    "Value chain",
+    "Continual improvement",
+    "Management practices"
+   ],
+   "answer": 0,
+   "why": "Guiding principles (component): Recommendations that steer decisions and behaviour in any situation. There are seven.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.1",
+    "label": "Syllabus v5.1, criterion 4.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S061",
+   "q": "Which component of the ITIL Value System is how the organization is directed and controlled?",
+   "options": [
+    "Guiding principles",
+    "Management practices",
+    "Governance",
+    "Value chain"
+   ],
+   "answer": 2,
+   "why": "ITIL Value System: The overall model showing how the five components work together so the organization creates value.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.2",
+    "label": "Syllabus v5.1, criterion 4.1.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S062",
+   "q": "Which component of the ITIL Value System is the operating model of activities that create and deliver products and services?",
+   "options": [
+    "Management practices",
+    "Continual improvement",
+    "Governance",
+    "Value chain"
+   ],
+   "answer": 3,
+   "why": "ITIL Value System: The overall model showing how the five components work together so the organization creates value.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.2",
+    "label": "Syllabus v5.1, criterion 4.1.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S063",
+   "q": "Which component of the ITIL Value System is the set of organizational capabilities needed to do the work?",
+   "options": [
+    "Guiding principles",
+    "Continual improvement",
+    "Governance",
+    "Management practices"
+   ],
+   "answer": 3,
+   "why": "Management practices (component): The organizational capabilities needed to do the work. They come in two groups: general management practices, and product and service management practices.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.1",
+    "label": "Syllabus v5.1, criterion 4.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S064",
+   "q": "Which component of the ITIL Value System is a recurring activity at every level, driven by feedback and performance data?",
+   "options": [
+    "Guiding principles",
+    "Management practices",
+    "Governance",
+    "Continual improvement"
+   ],
+   "answer": 3,
+   "why": "Continual improvement (component): Keeping services and practices improving. It is a recurring activity at every level, driven by feedback, metrics and performance data.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.1",
+    "label": "Syllabus v5.1, criterion 4.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S068",
+   "q": "How many components does the ITIL Value System have?",
+   "options": [
+    "Five",
+    "Three",
+    "Four",
+    "Seven"
+   ],
+   "answer": 0,
+   "why": "ITIL Value System: The overall model showing how the five components work together so the organization creates value.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.2",
+    "label": "Syllabus v5.1, criterion 4.1.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S091",
+   "q": "Which three terms are the continuous practices in the value chain?",
+   "options": [
+    "Continuous integration, continuous delivery and continuous deployment",
+    "Continuous planning, continuous audit and continuous billing",
+    "Continuous testing, continuous staffing and continuous costing",
+    "Continuous monitoring, continuous closure and continuous quality"
+   ],
+   "answer": 0,
+   "why": "Continuous integration: Developers merge their code changes into a shared repository often, and each merge triggers automatic builds and tests.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.5",
+    "label": "Syllabus v5.1, criterion 4.4.5",
+    "traced": true
+   }
+  },
+  {
+   "id": "S092",
+   "q": "What is Site Reliability Engineering (SRE)?",
+   "options": [
+    "Applying software engineering to infrastructure and operations problems, to build scalable, highly reliable systems",
+    "Analysing and deciding with the recognition that systems and their context have different levels of complexity",
+    "The ability to understand what is happening inside a system from the data it produces",
+    "The ability to perform the intended function consistently, for a stated time, under stated conditions"
+   ],
+   "answer": 0,
+   "why": "Site Reliability Engineering (SRE): Applying software engineering to infrastructure and operations problems, to build scalable, highly reliable systems.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.6",
+    "label": "Syllabus v5.1, criterion 4.4.6",
+    "traced": true
+   }
+  },
+  {
+   "id": "S093",
+   "q": "Which describes a product specification?",
+   "options": [
+    "A written description of the properties, requirements and characteristics of a product, service or item",
+    "A version of a service or other item, or a group of them, made available for use",
+    "An early version used to show form, function and operation before full development or release",
+    "Checking something against requirements or expectations"
+   ],
+   "answer": 0,
+   "why": "Product specification: A written description of the properties, requirements and characteristics of a product, service or item.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.2",
+    "label": "Syllabus v5.1, criterion 4.4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S094",
+   "q": "Which describes a release?",
+   "options": [
+    "A version of a service or other item, or a group of them, made available for use",
+    "An early version used to show form, function and operation before full development or release",
+    "A written description of the properties, requirements and characteristics of a product, service or item",
+    "Checking something against requirements or expectations"
+   ],
+   "answer": 0,
+   "why": "Release: A version of a service or other item, or a group of them, made available for use.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.4",
+    "label": "Syllabus v5.1, criterion 4.4.4",
+    "traced": true
+   }
+  },
+  {
+   "id": "S095",
+   "q": "Which term describes how value chain activities and management practices support the organization's purpose?",
+   "options": [
+    "Operating model",
+    "Service catalog",
+    "Risk register",
+    "Release plan"
+   ],
+   "answer": 0,
+   "why": "Management practices (component): The organizational capabilities needed to do the work. They come in two groups: general management practices, and product and service management practices.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.1",
+    "label": "Syllabus v5.1, criterion 4.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S150",
+   "q": "Which TWO are components of the ITIL Value System?\n1. Service desk\n2. Governance\n3. Continual improvement\n4. Risk register",
+   "options": [
+    "1 and 4",
+    "2 and 3",
+    "2 and 4",
+    "3 and 4"
+   ],
+   "answer": 1,
+   "why": "Continual improvement (component): Keeping services and practices improving. It is a recurring activity at every level, driven by feedback, metrics and performance data.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.1.1",
+    "label": "Syllabus v5.1, criterion 4.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "U032",
+   "q": "How does a value stream differ from the value chain?",
+   "options": [
+    "A value stream is one specific workflow built from the value chain's activities",
+    "A value stream replaces management practices",
+    "A value stream is the set of governance activities",
+    "The value stream is the generic set; the chain is one workflow"
+   ],
+   "answer": 0,
+   "why": "The chain is the generic set of activities; a stream combines them for a specific purpose.",
+   "independent": true
+  },
+  {
+   "id": "U033",
+   "q": "Are the value chain activities a fixed sequence?",
+   "options": [
+    "No: they can run in parallel, repeat and change order",
+    "Yes: always from discover through support",
+    "Yes: but only inside the value stream",
+    "No: they run only once per product"
+   ],
+   "answer": 0,
+   "why": "The activities interact through inputs, outputs and feedback loops.",
+   "independent": true
+  },
+  {
+   "id": "U034",
+   "q": "Into which two groups are management practices organized in ITIL 5?",
+   "options": [
+    "General management practices and product and service management practices",
+    "Technical and service management practices",
+    "Strategic and operational practices",
+    "Incident and change practices"
+   ],
+   "answer": 0,
+   "why": "ITIL 4 had three groups; ITIL 5 uses two.",
+   "independent": true
+  },
+  {
+   "id": "U035",
+   "q": "Which statement describes a critical success factor (CSF)?",
+   "options": [
+    "A necessary condition for success",
+    "A measurement that is monitored and reported",
+    "A written agreement with a supplier",
+    "A step in the improvement model"
+   ],
+   "answer": 0,
+   "why": "A CSF states what must be achieved. Metrics measure whether it is.",
+   "independent": true
+  },
+  {
+   "id": "U036",
+   "q": "Which statement describes a metric?",
+   "options": [
+    "A measurement or calculation that is monitored and reported",
+    "A necessary condition for success",
+    "A governance policy",
+    "A type of value stream"
+   ],
+   "answer": 0,
+   "why": "A metric is something you measure or calculate, then watch or report, so you can manage and improve. A critical success factor states what must be achieved; metrics check whether it is.",
+   "independent": true
+  },
+  {
+   "id": "U037",
+   "q": "In the ITIL Continual Improvement Model, which question comes right after the vision?",
+   "options": [
+    "Where are we now?",
+    "What is the vision?",
+    "How do we get there?",
+    "Take action"
+   ],
+   "answer": 0,
+   "why": "The cycle opens with the vision, and the next step is to establish where you are now.",
+   "independent": true
+  },
+  {
+   "id": "U038",
+   "q": "Which is NOT a step in the Continual Improvement Model?",
+   "options": [
+    "Who is responsible?",
+    "What is the vision?",
+    "Are we getting there?",
+    "Where do we want to be?"
+   ],
+   "answer": 0,
+   "why": "The seven steps are questions about vision, current state, target, plan, action, progress and sustaining.",
+   "independent": true
+  },
+  {
+   "id": "U039",
+   "q": "How many chapters does each ITIL practice guide have?",
+   "options": [
+    "Seven",
+    "Four",
+    "Five",
+    "Ten"
+   ],
+   "answer": 0,
+   "why": "General information; value streams and processes; organizations and people; information and technology; partners and suppliers; capability assessment and development; recommendations for success.",
+   "independent": true
+  },
+  {
+   "id": "U040",
+   "q": "Which TWO are product and service management practices?\n1. Incident management\n2. Strategy management\n3. Service desk\n4. Portfolio management",
+   "options": [
+    "1 and 2",
+    "1 and 3",
+    "1 and 4",
+    "2 and 3"
+   ],
+   "answer": 1,
+   "why": "Strategy and portfolio management are general management practices.",
+   "independent": true
+  },
+  {
+   "id": "U041",
+   "q": "Which statement separates an incident from a problem?",
+   "options": [
+    "An incident is an unplanned interruption; a problem is a cause or potential cause of incidents",
+    "An incident is a cause; a problem is an interruption",
+    "They are the same",
+    "An incident is planned; a problem is unplanned"
+   ],
+   "answer": 0,
+   "why": "Problem management works on causes so incidents happen less and hurt less.",
+   "independent": true
+  },
+  {
+   "id": "U042",
+   "q": "Which statement separates an event from an incident?",
+   "options": [
+    "An event is any significant change of state; an incident is an unplanned interruption or quality drop",
+    "An event is an interruption; an incident is a change of state",
+    "They are the same",
+    "An event is always an error"
+   ],
+   "answer": 0,
+   "why": "Not every event is an incident.",
+   "independent": true
+  },
+  {
+   "id": "U043",
+   "q": "What does continuous integration do?",
+   "options": [
+    "Developers merge their code changes into a shared repository often, and each merge triggers automatic builds and tests",
+    "It deploys every change to production automatically at once",
+    "It records incidents in a central log",
+    "It merges two practices into one"
+   ],
+   "answer": 0,
+   "why": "CI is about frequent merging with automated build and test.",
+   "independent": true
+  },
+  {
+   "id": "U044",
+   "q": "Which term describes an early version used to demonstrate form, function and operation before full development?",
+   "options": [
+    "Product prototype",
+    "Product specification",
+    "Release",
+    "Known error"
+   ],
+   "answer": 0,
+   "why": "A specification is the written description; a prototype is an early working version.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "product prototype",
+    "label": "Named in the syllabus (v5.1): product prototype",
+    "traced": true
+   }
+  },
+  {
+   "id": "U045",
+   "q": "Reliability is best described as:",
+   "options": [
+    "Performing the intended function for a set period of time or number of cycles",
+    "The cost of running a service",
+    "The number of incidents closed",
+    "The speed of a release"
+   ],
+   "answer": 0,
+   "why": "Reliability is about delivering the intended function consistently over time, which is why site reliability engineering (SRE) focuses on it.",
+   "independent": true
+  },
+  {
+   "id": "U078",
+   "q": "Which term names a flaw or weakness that may lead to incidents?",
+   "options": [
+    "Error",
+    "Known error",
+    "Event",
+    "Release"
+   ],
+   "answer": 0,
+   "why": "An error is the flaw. A problem is the underlying cause, or possible cause, of one or more incidents.",
+   "independent": true
+  },
+  {
+   "id": "U079",
+   "q": "What is a known error?",
+   "options": [
+    "A problem that has been analysed but is not yet resolved",
+    "An incident that has been closed",
+    "A flaw that has never caused an incident",
+    "A problem with a mandatory permanent fix"
+   ],
+   "answer": 0,
+   "why": "A known error is a problem whose cause has been analysed but that is not yet resolved. A workaround may reduce its impact, but it is not part of the definition.",
+   "independent": true
+  },
+  {
+   "id": "U080",
+   "q": "An engineer says the same fault will keep causing outages until it is fixed, and the cause is understood but the fix is not yet applied. Which term fits?",
+   "options": [
+    "Known error",
+    "Event",
+    "Release",
+    "Disaster"
+   ],
+   "answer": 0,
+   "why": "A known error is an analysed problem that remains unresolved.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "release",
+    "label": "Named in the syllabus (v5.1): release",
+    "traced": true
+   }
+  },
+  {
+   "id": "U081",
+   "q": "What is a disaster in ITIL terms?",
+   "options": [
+    "A sudden, unplanned event that causes great damage or serious loss, so critical business functions can't be provided for a predetermined minimum period",
+    "Any incident that lasts longer than one day",
+    "A change that was not authorized",
+    "A failed release"
+   ],
+   "answer": 0,
+   "why": "A disaster is defined by its severity and by the loss of critical business functions.",
+   "independent": true
+  },
+  {
+   "id": "U082",
+   "q": "What is observability?",
+   "options": [
+    "Understanding the inner state of a complex system from what it outputs, such as metrics, logs and traces",
+    "A dashboard showing uptime",
+    "A service level target",
+    "A type of governance report"
+   ],
+   "answer": 0,
+   "why": "It is about understanding a system from its outputs, not just displaying a dashboard.",
+   "independent": true
+  },
+  {
+   "id": "U083",
+   "q": "What does a test do?",
+   "options": [
+    "Checking an aspect of a product, service or component against what was required or expected",
+    "Moving a component into the live environment",
+    "Describing the properties of a product",
+    "Authorizing a change"
+   ],
+   "answer": 0,
+   "why": "Testing can happen repeatedly through development and transition.",
+   "independent": true
+  },
+  {
+   "id": "U084",
+   "q": "What is the difference between continuous delivery and continuous deployment?",
+   "options": [
+    "Delivery lets updates be deployed at any time but a deployment decision is still taken; deployment releases every change that passes automated tests automatically",
+    "Delivery is for hardware; deployment is for software",
+    "Delivery has no testing; deployment has testing",
+    "They are the same practice"
+   ],
+   "answer": 0,
+   "why": "Continuous deployment removes the extra authorization and relies on continuous delivery.",
+   "independent": true
+  },
+  {
+   "id": "U085",
+   "q": "In the Continual Improvement Model, which question checks results against targets?",
+   "options": [
+    "Did we get there?",
+    "Who approved the change?",
+    "Take action",
+    "What is the vision?"
+   ],
+   "answer": 0,
+   "why": "Step 6 checks results against targets.",
+   "independent": true
+  },
+  {
+   "id": "U086",
+   "q": "Which question is the last step of the Continual Improvement Model?",
+   "options": [
+    "How do we keep the momentum going?",
+    "Where are we now?",
+    "Close the project",
+    "Who is accountable?"
+   ],
+   "answer": 0,
+   "why": "The last step keeps the improvement going, and the model then loops back to the first step.",
+   "independent": true
+  },
+  {
+   "id": "U093",
+   "q": "Which kind of measure best suits the Support activity?",
+   "options": [
+    "Incident resolution time",
+    "Development productivity",
+    "Release frequency",
+    "Requirements quality"
+   ],
+   "answer": 0,
+   "why": "Operate, deliver and support are judged by stability and service performance.",
+   "independent": true
+  },
+  {
+   "id": "U094",
+   "q": "Release frequency and deployment success rate are typical measures for which activities?",
+   "options": [
+    "Design and transition",
+    "Discover",
+    "Acquire and build",
+    "Support"
+   ],
+   "answer": 0,
+   "why": "They show the quality and control of what is designed and released.",
+   "independent": true
+  }
+ ]
+}

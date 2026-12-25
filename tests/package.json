@@ -1,0 +1,1 @@
+{"name":"study-app-template-tests","private":true,"scripts":{"test":"python test.py"},"dependencies":{"playwright-core":"^1.65.1"}}

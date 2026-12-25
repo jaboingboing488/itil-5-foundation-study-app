@@ -1,0 +1,549 @@
+{
+ "lesson": "## Management practices\nA **management practice** is an organizational capability for doing a type of work. It combines processes, roles, tools, knowledge and skills, so it is broader than a process. Practices let the organization actually run the value chain activities.\n\nExamples of how practices support activities:\n| Activity | Practices that support it |\n|---|---|\n| Discover | relationship management, service desk, service request management |\n| Design | service design, architecture management |\n| Acquire / Build | supplier management, software development, resource management |\n| Transition | change enablement, release management |\n| Operate / Deliver | monitoring and event management, service level management, capacity and availability management |\n| Support | incident management, problem management |\n\nOne activity can use many practices, and one practice can serve many activities.\n\n## The two practice groups\nV5 groups practices into **two groups**: general management practices and product and service management practices. (ITIL 4 had three groups; do not mix them.)\n\n**General management practices (extra detail, not in the syllabus):** strategy management, portfolio management, risk management, workforce and talent management, architecture management, knowledge management, organizational change management, continual improvement, measurement and reporting, project management, relationship management, supplier management.\n\n**Product and service management practices (extra detail, not in the syllabus):** incident, problem, change enablement, service request, service level, monitoring and event, service desk, service configuration, release, deployment, infrastructure and platform, software development and management, availability, business analysis, capacity and performance, information security, IT asset, service catalogue, service continuity, service design, service financial, service validation and testing.\n\nThe full name lists are extra detail and not required. For the exam, be sure of the two group names and what a practice is.\n\n## Practice guides\nEach practice has a **practice guide** with a consistent structure: purpose, key concepts, activities, roles, performance considerations. Benefits: consistent, practical and adaptable guidance; better measurement; alignment with business goals; flexible adoption to fit context and maturity.\n\nThree practice purposes to know now:\n- **Incident management**: limit the harm caused by incidents by getting normal service back as fast as possible.\n- **Problem management**: cut how often incidents happen and how much they hurt, by finding their actual and possible causes and managing workarounds and known errors.\n- **Change enablement**: make sure risks are assessed, authorize changes, and manage a change schedule to maximize successful changes.\n\n## Metrics and critical success factors\n| Term | What it is | Question it answers |\n|---|---|---|\n| **Critical success factor (CSF)** | A necessary condition for success | What must we achieve to succeed? |\n| **Metric** | Something you measure or calculate, then watch or report, so you can manage and improve | Are we achieving it? |\n\nCSF first, then metrics to check it. Example: CSF for incident management is restoring service quickly with minimal user impact. Metric is average resolution time.\n\nRelated terms:\n- **Practice success factor (PSF)**: defines what success looks like for a practice.\n- Metrics are linked to value chain activities, for example resolution time for support or deployment success rate for transition. Value stream metrics include lead time, cycle time and throughput.\n- **Outcome-based measurement** matters more in V5. Uptime alone is not enough; also measure productivity, satisfaction and adoption.\n\n### Key success metrics of the value chain activities\nEach value chain activity is judged by measures that fit its job. Learn the pattern, not exact numbers.\n| Activity | What its metrics look at | Examples |\n|---|---|---|\n| **Discover** | How well needs, stakeholder feedback and opportunities are identified | Quality of requirements captured, stakeholder feedback, opportunities recognized |\n| **Design** and **Transition** | Quality and control of what is designed and released | Release frequency, deployment success rate, defect detection |\n| **Acquire** and **Build** | Productivity and reliability of creating components | Development productivity, integration reliability, delivery against timelines |\n| **Operate**, **Deliver** and **Support** | Stability and service performance | Incident resolution time, service availability, operational stability |\n| **Improvement** (embedded in all) | Whether improvements are made and work | Number of improvement initiatives and their effect on performance |\n\nNote the flow versus outcome split: flow metrics (lead time, cycle time, throughput) show how efficiently work moves, and outcome and experience measures (satisfaction, adoption) show whether it produced value. The syllabus asks you to understand these measures (4.4.11). The Official Book tabulates them per activity.\n\n## Incidents, events, requests and problems\n| Term | Plain words |\n|---|---|\n| **Event** | Any change of state that matters for managing a service or other configuration item |\n| **Incident** | An unplanned break in a service, or a drop in its quality |\n| **Service request** | A request from a user, or someone acting for them, that starts a service action already agreed as a normal part of delivering the service |\n| **Problem** | Something that causes, or could cause, one or more **incidents**. (Problem management aims to cut how often incidents happen and how much they hurt, by finding their actual and possible causes and managing workarounds and known errors) |\n| **Known error** | A problem whose cause has been analysed but that is not yet resolved. (A workaround can reduce impact but is not part of the definition) |\n| **Error** | A fault or weakness that can lead to incidents |\n| **Disaster** | A sudden, unplanned event with serious damage or loss, after which the organization cannot run its critical business functions for a set minimum time. (Disaster recovery plans cover recovering and returning to the pre-disaster condition) |\n\nHow they relate:\n- **Monitoring and event management** observes changes of state (events).\n- An unplanned **incident** is handled by **incident management**: restore normal service quickly.\n- **Problem management** works on the causes, so incidents happen less often and hurt less.\n- **Resilience** means redundancy, failover, backup and recovery.\n\nError, problem and known error are **not three mandatory stages**. They are related terms. For the exam, the syllabus asks you to define them at level 1. The syllabus (4.4.10) also asks you to distinguish a problem, an error and a known error. The Master Glossary defines error, known error, problem and disaster, so those rows are official wording.",
+ "cards": [
+  {
+   "id": "M4-c01",
+   "term": "Incident",
+   "meaning": "An unplanned interruption to a service, or a drop in its quality.",
+   "group": "Things that happen",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.3",
+    "label": "Syllabus v5.1, criterion 4.4.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "M4-c02",
+   "term": "Event",
+   "meaning": "Any change of state that matters for managing a service or other item.",
+   "group": "Things that happen",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.3",
+    "label": "Syllabus v5.1, criterion 4.4.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "M4-c03",
+   "term": "Service request",
+   "meaning": "A request from a user, or their authorized representative, that starts a service action agreed as a normal part of service delivery.",
+   "group": "Things that happen",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.7",
+    "label": "Syllabus v5.1, criterion 4.4.7",
+    "traced": true
+   }
+  },
+  {
+   "id": "M4-c04",
+   "term": "Disaster",
+   "meaning": "A sudden, unplanned event that causes great damage or serious loss, so critical business functions can't be provided for a predetermined minimum period.",
+   "group": "Things that happen",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.8",
+    "label": "Syllabus v5.1, criterion 4.4.8",
+    "traced": true
+   }
+  },
+  {
+   "id": "M4-c05",
+   "term": "Problem",
+   "meaning": "Something that causes, or could cause, one or more incidents.",
+   "group": "Problems and errors",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.8",
+    "label": "Syllabus v5.1, criterion 4.4.8",
+    "traced": true
+   }
+  },
+  {
+   "id": "M4-c06",
+   "term": "Error",
+   "meaning": "A fault or weakness that can lead to incidents.",
+   "group": "Problems and errors",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.8",
+    "label": "Syllabus v5.1, criterion 4.4.8",
+    "traced": true
+   }
+  },
+  {
+   "id": "M4-c07",
+   "term": "Known error",
+   "meaning": "A problem whose cause has been analysed but that is not yet resolved.",
+   "group": "Problems and errors",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.8",
+    "label": "Syllabus v5.1, criterion 4.4.8",
+    "traced": true
+   }
+  },
+  {
+   "id": "M4-c08",
+   "term": "Management practice",
+   "meaning": "An organizational capability for a defined purpose. The guide's Appendix B gives a purpose for each practice, for example incident management and change enablement.",
+   "group": "Practices",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.1",
+    "label": "Syllabus v5.1, criterion 4.5.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M4-c09",
+   "term": "Management practice groups",
+   "meaning": "Two groups: general management practices, and product and service management practices.",
+   "group": "Practices",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.2",
+    "label": "Syllabus v5.1, criterion 4.5.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M4-c10",
+   "term": "Role of management practices in the value system",
+   "meaning": "Management practices are the organizational capabilities that let the organization run the value chain activities. One activity can use many practices, and one practice can serve many activities.",
+   "group": "Practices",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.3",
+    "label": "Syllabus v5.1, criterion 4.5.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "M4-c11",
+   "term": "ITIL Practice Guides",
+   "meaning": "Guidance for each management practice, with the same structure every time. The benefits are consistent, practical and adaptable guidance, better measurement, alignment with business goals and flexible adoption.",
+   "group": "Practices",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.4",
+    "label": "Syllabus v5.1, criterion 4.5.4",
+    "traced": true
+   }
+  },
+  {
+   "id": "M4-c12",
+   "term": "Metric",
+   "meaning": "Something you measure or calculate, then watch or report, so that you can manage and improve.",
+   "group": "Measuring",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.6",
+    "label": "Syllabus v5.1, criterion 4.5.6",
+    "traced": true
+   }
+  },
+  {
+   "id": "M4-c13",
+   "term": "Critical success factor (CSF)",
+   "meaning": "A necessary precondition for achieving the intended results.",
+   "group": "Measuring",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.6",
+    "label": "Syllabus v5.1, criterion 4.5.6",
+    "traced": true
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "S080",
+   "q": "Into which two groups are management practices divided?",
+   "options": [
+    "General practices and product and service management practices",
+    "Technical practices and security practices",
+    "Strategic practices and operational practices",
+    "Internal practices and external practices"
+   ],
+   "answer": 0,
+   "why": "Management practices fall into two groups: general management practices, and product and service management practices.",
+   "independent": true
+  },
+  {
+   "id": "S081",
+   "q": "Which is one of the two groups of management practices?",
+   "options": [
+    "General",
+    "Security",
+    "Strategic",
+    "Financial"
+   ],
+   "answer": 0,
+   "why": "Management practices fall into two groups: general management practices, and product and service management practices.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "general",
+    "label": "Named in the syllabus (v5.1): general",
+    "traced": true
+   }
+  },
+  {
+   "id": "S082",
+   "q": "Which describes an incident?",
+   "options": [
+    "An unplanned interruption to a service, or a drop in its quality",
+    "Any change of state that matters for managing a service or other item",
+    "Something that causes, or could cause, one or more incidents",
+    "A fault or weakness that can lead to incidents"
+   ],
+   "answer": 0,
+   "why": "Incident: An unplanned interruption to a service, or a drop in its quality.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.3",
+    "label": "Syllabus v5.1, criterion 4.4.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "S083",
+   "q": "Which describes an event?",
+   "options": [
+    "Any change of state that matters for managing a service or other item",
+    "An unplanned interruption to a service, or a drop in its quality",
+    "Something that causes, or could cause, one or more incidents",
+    "A problem whose cause has been analysed but that is not yet resolved"
+   ],
+   "answer": 0,
+   "why": "Event: Any change of state that matters for managing a service or other item.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.3",
+    "label": "Syllabus v5.1, criterion 4.4.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "S084",
+   "q": "Which describes a service request?",
+   "options": [
+    "A request from a user that starts a service action agreed as a normal part of service delivery",
+    "An unplanned interruption to a service, or a drop in its quality",
+    "Any change of state that matters for managing a service or other item",
+    "A fault or weakness that can lead to incidents"
+   ],
+   "answer": 0,
+   "why": "Service request: A request from a user, or their authorized representative, that starts a service action agreed as a normal part of service delivery.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.7",
+    "label": "Syllabus v5.1, criterion 4.4.7",
+    "traced": true
+   }
+  },
+  {
+   "id": "S085",
+   "q": "Which describes a disaster?",
+   "options": [
+    "A sudden, unplanned event with serious damage or loss, after which critical business functions cannot run for a set minimum time",
+    "An unplanned interruption to a service, or a drop in its quality",
+    "A fault or weakness that can lead to incidents",
+    "Any change of state that matters for managing a service or other item"
+   ],
+   "answer": 0,
+   "why": "Disaster: A sudden, unplanned event that causes great damage or serious loss, so critical business functions can't be provided for a predetermined minimum period.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.8",
+    "label": "Syllabus v5.1, criterion 4.4.8",
+    "traced": true
+   }
+  },
+  {
+   "id": "S086",
+   "q": "Which describes a problem?",
+   "options": [
+    "Something that causes, or could cause, one or more incidents",
+    "An unplanned interruption to a service, or a drop in its quality",
+    "A problem whose cause has been analysed but that is not yet resolved",
+    "Any change of state that matters for managing a service or other item"
+   ],
+   "answer": 0,
+   "why": "Problem: Something that causes, or could cause, one or more incidents.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.8",
+    "label": "Syllabus v5.1, criterion 4.4.8",
+    "traced": true
+   }
+  },
+  {
+   "id": "S087",
+   "q": "Which describes an error?",
+   "options": [
+    "A fault or weakness that can lead to incidents",
+    "Something that causes, or could cause, one or more incidents",
+    "An unplanned interruption to a service, or a drop in its quality",
+    "Any change of state that matters for managing a service or other item"
+   ],
+   "answer": 0,
+   "why": "Error: A fault or weakness that can lead to incidents.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.8",
+    "label": "Syllabus v5.1, criterion 4.4.8",
+    "traced": true
+   }
+  },
+  {
+   "id": "S088",
+   "q": "Which describes a known error?",
+   "options": [
+    "A problem whose cause has been analysed but that is not yet resolved",
+    "Something that causes, or could cause, one or more incidents",
+    "A fault or weakness that can lead to incidents",
+    "An unplanned interruption to a service, or a drop in its quality"
+   ],
+   "answer": 0,
+   "why": "Known error: A problem whose cause has been analysed but that is not yet resolved.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.8",
+    "label": "Syllabus v5.1, criterion 4.4.8",
+    "traced": true
+   }
+  },
+  {
+   "id": "S089",
+   "q": "Which statement correctly separates a problem from an incident?",
+   "options": [
+    "A problem is a cause (or potential cause) of incidents; an incident is an unplanned interruption or drop in quality",
+    "A problem is an unplanned interruption; an incident is the cause of problems",
+    "They mean the same thing",
+    "A problem is always planned; an incident never is"
+   ],
+   "answer": 0,
+   "why": "Incident: An unplanned interruption to a service, or a drop in its quality.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.3",
+    "label": "Syllabus v5.1, criterion 4.4.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "S090",
+   "q": "Which describes a critical success factor (CSF)?",
+   "options": [
+    "A necessary precondition for achieving the intended results",
+    "A set of metrics describing the expected or achieved quality of a service",
+    "Something you measure or calculate, then watch or report, so you can manage and improve",
+    "A written agreement between a provider and a consumer about which services are needed and how good they must be"
+   ],
+   "answer": 0,
+   "why": "Critical success factor (CSF): A necessary precondition for achieving the intended results.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.5.6",
+    "label": "Syllabus v5.1, criterion 4.5.6",
+    "traced": true
+   }
+  },
+  {
+   "id": "U046",
+   "q": "Which practice aims to limit the harm caused by incidents by getting normal service back as fast as possible?",
+   "options": [
+    "Incident management",
+    "Problem management",
+    "Change enablement",
+    "Service request management"
+   ],
+   "answer": 0,
+   "why": "Incident management restores service; problem management works on causes.",
+   "source": {
+    "file": "glossary.pdf",
+    "ref": "incident management",
+    "label": "Named in the official glossary: incident management",
+    "traced": true
+   }
+  },
+  {
+   "id": "U047",
+   "q": "Which practice works to reduce how often incidents happen and how much they hurt, by finding causes and managing workarounds and known errors?",
+   "options": [
+    "Problem management",
+    "Incident management",
+    "Availability management",
+    "Monitoring and event management"
+   ],
+   "answer": 0,
+   "why": "Problem management targets causes.",
+   "source": {
+    "file": "glossary.pdf",
+    "ref": "problem management",
+    "label": "Named in the official glossary: problem management",
+    "traced": true
+   }
+  },
+  {
+   "id": "U048",
+   "q": "Which practice assesses risks, authorizes changes and manages a change schedule to maximize successful changes?",
+   "options": [
+    "Change enablement",
+    "Release management",
+    "Deployment management",
+    "Knowledge management"
+   ],
+   "answer": 0,
+   "why": "Change enablement controls the risk of changes.",
+   "source": {
+    "file": "glossary.pdf",
+    "ref": "change enablement",
+    "label": "Named in the official glossary: change enablement",
+    "traced": true
+   }
+  },
+  {
+   "id": "U049",
+   "q": "Which practice systematically observes services and components and records and reports selected changes of state as events?",
+   "options": [
+    "Monitoring and event management",
+    "Incident management",
+    "Capacity and performance management",
+    "Measurement and reporting"
+   ],
+   "answer": 0,
+   "why": "Events are significant changes of state.",
+   "source": {
+    "file": "glossary.pdf",
+    "ref": "monitoring and event management",
+    "label": "Named in the official glossary: monitoring and event management",
+    "traced": true
+   }
+  },
+  {
+   "id": "U050",
+   "q": "Which practice ensures that services deliver agreed levels of availability?",
+   "options": [
+    "Availability management",
+    "Capacity and performance management",
+    "Service continuity management",
+    "Problem management"
+   ],
+   "answer": 0,
+   "why": "Availability management focuses on agreed availability levels.",
+   "source": {
+    "file": "glossary.pdf",
+    "ref": "availability management",
+    "label": "Named in the official glossary: availability management",
+    "traced": true
+   }
+  },
+  {
+   "id": "U051",
+   "q": "Which practice manages the human aspects of change so that changes in the organization are implemented smoothly and benefits last?",
+   "options": [
+    "Organizational change management",
+    "Change enablement",
+    "Project management",
+    "Knowledge management"
+   ],
+   "answer": 0,
+   "why": "Organizational change management addresses people, not technical risk.",
+   "source": {
+    "file": "glossary.pdf",
+    "ref": "organizational change management",
+    "label": "Named in the official glossary: organizational change management",
+    "traced": true
+   }
+  },
+  {
+   "id": "U052",
+   "q": "Which statement describes a management practice?",
+   "options": [
+    "An organizational capability for a type of work, combining processes, roles, tools and skills",
+    "A single fixed process with no roles",
+    "A report format for governance",
+    "A supplier contract"
+   ],
+   "answer": 0,
+   "why": "A practice is broader than a process.",
+   "independent": true
+  },
+  {
+   "id": "U053",
+   "q": "Which activity most directly depends on the incident management and problem management practices?",
+   "options": [
+    "Support",
+    "Discover",
+    "Design",
+    "Acquire"
+   ],
+   "answer": 0,
+   "why": "Support responds to user needs, incidents and problems.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "support",
+    "label": "Named in the syllabus (v5.1): support",
+    "traced": true
+   }
+  },
+  {
+   "id": "N401",
+   "q": "A team has worked out why a shared print queue keeps stalling, but the permanent repair is not ready yet. What is the stalling called at this stage?",
+   "options": [
+    "A known error",
+    "A service request",
+    "An event",
+    "A release"
+   ],
+   "answer": 0,
+   "why": "A known error is a problem that has been analysed but not yet resolved.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.10",
+    "label": "Syllabus v5.1, criterion 4.4.10",
+    "traced": true
+   }
+  },
+  {
+   "id": "N402",
+   "q": "While a full fix is still being prepared, the team gives users a quick way around the fault so they can keep working. What is this?",
+   "options": [
+    "A workaround",
+    "A service level agreement",
+    "A critical success factor",
+    "A product prototype"
+   ],
+   "answer": 0,
+   "why": "A workaround reduces or removes the impact of an incident or problem when a full resolution is not yet available.",
+   "source": {
+    "file": "glossary.pdf",
+    "ref": "workaround",
+    "label": "Official glossary: workaround",
+    "traced": true
+   }
+  },
+  {
+   "id": "N403",
+   "q": "A monitoring tool records that a storage volume has reached 80% of its capacity. Nobody has reported any disruption. What is this best described as?",
+   "options": [
+    "An event",
+    "An incident",
+    "A disaster",
+    "A problem"
+   ],
+   "answer": 0,
+   "why": "An event is a change of state that matters for managing a service or other item. An incident would need an interruption or a drop in quality.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.4.3",
+    "label": "Syllabus v5.1, criterion 4.4.3",
+    "traced": true
+   }
+  }
+ ]
+}

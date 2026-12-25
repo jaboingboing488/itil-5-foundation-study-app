@@ -1,0 +1,15 @@
+name: test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: cd tests && npm install --no-audit --no-fund
+      - run: python tests/test.py
+      - run: python course.py build itil5-foundation --structure
+      - run: diff courses/itil5-foundation/dist/index.html docs/index.html

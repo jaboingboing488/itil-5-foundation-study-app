@@ -1,0 +1,65 @@
+{
+ "id": "itil5-foundation",
+ "title": "ITIL 5 Foundation Study App",
+ "exam": {
+  "date": "",
+  "questions": 40,
+  "minutes": 60,
+  "pass": 26,
+  "target": 32
+ },
+ "study": {
+  "start": "2026-12-24",
+  "spareDays": 4,
+  "practiceDays": 6
+ },
+ "rules": {
+  "copyRun": 8
+ },
+ "about": {
+  "description": "A free study app for the ITIL 5 Foundation exam. It gives you one next step at a time, grades every card and question itself, and moves you on only at 100% on each module quiz.",
+  "notice": "This is an independent study aid. It is not affiliated with, endorsed by or sponsored by PeopleCert or the owners of the ITIL name. ITIL is a registered trademark of its owner. The lessons, definitions and questions are written in original wording from the published syllabus and glossary and are not a substitute for them. Check the current syllabus before you sit the exam.",
+  "public": true,
+  "url": "https://jaboingboing488.github.io/itil-5-foundation-study-app/"
+ },
+ "modules": [
+  {
+   "id": "I0",
+   "title": "Start here: what ITIL is and how the exam works",
+   "intro": true
+  },
+  {
+   "id": "M1",
+   "title": "Key terms"
+  },
+  {
+   "id": "M2",
+   "title": "Guiding principles"
+  },
+  {
+   "id": "M3",
+   "title": "Value system: governance, value chain, continual improvement"
+  },
+  {
+   "id": "M4",
+   "title": "Management practices"
+  },
+  {
+   "id": "M5",
+   "title": "Four dimensions, PESTLE, lifecycle"
+  },
+  {
+   "id": "M6",
+   "title": "Value streams, AI, other frameworks"
+  }
+ ],
+ "allowTerms": [
+  "What is the vision",
+  "Where are we now",
+  "Where do we want to be",
+  "How do we get there",
+  "Take action",
+  "Did we get there",
+  "How do we keep the momentum going"
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "lesson": "## What the ITIL Value System does\nThe **ITIL Value System** is the overall model for how an organization turns **demand and opportunities** into **value**.\n- **Demand**: a need or desire for products or services (a request, a requirement, a compliance rule).\n- **Opportunity**: a chance to improve or innovate before anyone has asked (new technology, a pattern in service data).\n- **Value**: what comes out the other end for stakeholders.\n\nDemand and opportunities are repeating inputs, not one-off events, so value creation is continuous.\n\n## The five components\n| Component | One-line role |\n|---|---|\n| **Guiding principles** | Recommendations that steer decisions and behaviour in any situation |\n| **Governance** | Direction, oversight and accountability |\n| **Value chain** | The operating model of activities that turn demand into value |\n| **Management practices** | The organizational capabilities needed to do the work |\n| **Continual improvement** | Keeping services and practices improving |\n\nThey work as one system. Principles shape decisions, governance sets direction, the value chain organizes the activities, practices supply the capability, and improvement keeps it all moving.\n\nRemember it as: **P**rinciples, **G**overnance, **V**alue chain, **P**ractices, **C**ontinual improvement.\n\n## Governance\n**Governance** is the way an organization is steered and kept in check. Governance directs; management carries out.\n\nThe governing body does four things:\n| Activity | Meaning |\n|---|---|\n| **Engage stakeholders** | Find out needs, clarify commitments, agree accountability |\n| **Evaluate** | Review the organization, its strategy, portfolios and relationships as circumstances change |\n| **Direct** | Assign responsibility, set strategy and policies |\n| **Monitor** | Check performance against policies and direction |\n\nIn V5, governance also covers responsible technology use: data protection, security and ethical use of AI. (The syllabus only lists governance as a component.)\n\n## The value chain\nThe **value chain** is the set of activities that enables value through a product or service. Activities are combined into **value streams**: the specific workflows that deliver a particular product or service. The same value chain can produce different value streams. Resolving a major incident and launching a new product use the chain differently.\n\nIn V5 the value chain ties closely to the eight lifecycle activities (see Module 5).\n\n## Management practices\nA **management practice** is an organizational capability for doing a type of work: incident management, change enablement, service desk, supplier management, information security.\n- Two groups: **product and service management practices** and **general management practices**.\n\n## Continual improvement\nImprovement is a recurring activity at every level so the organization keeps meeting stakeholders' expectations. It uses feedback, metrics and performance data. It runs through the lifecycle activities, value streams and practices instead of being a separate project. The ITIL Continual Improvement Model is the method (covered in Module 3).\n\n## The seven guiding principles\nLearn all seven, in this order.\n\n| # | Principle | In plain words | Work example |\n|---|---|---|---|\n| 1 | **Focus on value** | Everything should link to value for stakeholders | Ask who uses the report and what decision it supports |\n| 2 | **Start where you are** | Assess what exists before replacing it; reuse what works | Check which existing ticket categories work before redesigning all of them |\n| 3 | **Progress iteratively with feedback** | Small steps, gather feedback, adjust | Pilot a change with one team first |\n| 4 | **Collaborate and promote visibility** | Work across teams and share information openly | A shared dashboard instead of private spreadsheets |\n| 5 | **Think and work holistically** | Consider the whole system: the four dimensions | A new tool also needs skills, suppliers and workflow changes |\n| 6 | **Keep it simple and practical** | Remove unnecessary steps; avoid over-engineering | Cut approval steps that add delay but no control |\n| 7 | **Optimize and automate** | Improve the process first, then automate it | Fix the request flow before building the automation |\n\nPoints worth remembering:\n- The principles are **universal**. They apply to any organization and any situation.\n- Use them **together**, not one at a time or in sequence.\n- **Optimize before you automate.** Automating a bad process just makes it faster.\n- Principle 5 links to the **four dimensions**: organizations and people, information and technology, partners and suppliers, value streams and processes.\n- Principle 3 links to Agile and DevOps ways of working.\n\n## Mix-ups to avoid\n| Looks like | Actually |\n|---|---|\n| \"Collaborate\" alone | It is \"collaborate **and promote visibility**\" |\n| \"Progress iteratively\" alone | It is \"progress iteratively **with feedback**\" |\n| \"Optimize\" and \"automate\" order | Optimize first, then automate |\n| Governance vs management | Governance directs and oversees; management does the work |\n| Value chain vs value stream | The chain is the generic set of activities; a stream is one specific workflow built from them |",
+ "cards": [
+  {
+   "id": "M2-c01",
+   "term": "Focus on value",
+   "meaning": "Everything the organization does should link back to value for stakeholders.",
+   "group": "The seven principles",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2",
+    "label": "Syllabus v5.1, criterion 4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M2-c02",
+   "term": "Start where you are",
+   "meaning": "Assess what already exists before replacing it, and reuse what works.",
+   "group": "The seven principles",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2",
+    "label": "Syllabus v5.1, criterion 4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M2-c03",
+   "term": "Progress iteratively with feedback",
+   "meaning": "Work in small steps, gather feedback after each one, and adjust.",
+   "group": "The seven principles",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2",
+    "label": "Syllabus v5.1, criterion 4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M2-c04",
+   "term": "Collaborate and promote visibility",
+   "meaning": "Work across teams and share information openly.",
+   "group": "The seven principles",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2",
+    "label": "Syllabus v5.1, criterion 4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M2-c05",
+   "term": "Think and work holistically",
+   "meaning": "Consider the whole system, including all four dimensions, not one part alone.",
+   "group": "The seven principles",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2",
+    "label": "Syllabus v5.1, criterion 4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M2-c06",
+   "term": "Keep it simple and practical",
+   "meaning": "Remove unnecessary steps and avoid over-engineering.",
+   "group": "The seven principles",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2",
+    "label": "Syllabus v5.1, criterion 4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M2-c07",
+   "term": "Optimize and automate",
+   "meaning": "Improve the process first, then automate it. Automating a bad process only makes it faster.",
+   "group": "The seven principles",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2",
+    "label": "Syllabus v5.1, criterion 4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M2-c08",
+   "term": "Interaction of the guiding principles",
+   "meaning": "The seven principles apply to any organization and situation. Use them together, not one at a time or in sequence.",
+   "group": "Using them together",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2.9",
+    "label": "Syllabus v5.1, criterion 4.2.9",
+    "traced": true
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "S069",
+   "q": "A team drops a report that no stakeholder finds useful. Which guiding principle is this?",
+   "options": [
+    "Focus on value",
+    "Collaborate and promote visibility",
+    "Think and work holistically",
+    "Optimize and automate"
+   ],
+   "answer": 0,
+   "why": "Focus on value: Everything the organization does should link back to value for stakeholders.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2",
+    "label": "Syllabus v5.1, criterion 4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S070",
+   "q": "Before replacing a tool, a team checks what it already does well and reuses that. Which guiding principle is this?",
+   "options": [
+    "Start where you are",
+    "Think and work holistically",
+    "Collaborate and promote visibility",
+    "Progress iteratively with feedback"
+   ],
+   "answer": 0,
+   "why": "Start where you are: Assess what already exists before replacing it, and reuse what works.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2",
+    "label": "Syllabus v5.1, criterion 4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S071",
+   "q": "A team releases in small steps and adjusts after hearing from users each time. Which guiding principle is this?",
+   "options": [
+    "Think and work holistically",
+    "Focus on value",
+    "Progress iteratively with feedback",
+    "Start where you are"
+   ],
+   "answer": 2,
+   "why": "Progress iteratively with feedback: Work in small steps, gather feedback after each one, and adjust.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2",
+    "label": "Syllabus v5.1, criterion 4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S072",
+   "q": "Teams share one open board so everyone can see the work and help. Which guiding principle is this?",
+   "options": [
+    "Start where you are",
+    "Optimize and automate",
+    "Think and work holistically",
+    "Collaborate and promote visibility"
+   ],
+   "answer": 3,
+   "why": "Collaborate and promote visibility: Work across teams and share information openly.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2",
+    "label": "Syllabus v5.1, criterion 4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S073",
+   "q": "Before changing one process, a team looks at its effect on the whole system. Which guiding principle is this?",
+   "options": [
+    "Collaborate and promote visibility",
+    "Focus on value",
+    "Start where you are",
+    "Think and work holistically"
+   ],
+   "answer": 3,
+   "why": "Think and work holistically: Consider the whole system, including all four dimensions, not one part alone.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2",
+    "label": "Syllabus v5.1, criterion 4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S074",
+   "q": "A team removes two approval steps that add nothing. Which guiding principle is this?",
+   "options": [
+    "Collaborate and promote visibility",
+    "Keep it simple and practical",
+    "Think and work holistically",
+    "Progress iteratively with feedback"
+   ],
+   "answer": 1,
+   "why": "Keep it simple and practical: Remove unnecessary steps and avoid over-engineering.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2",
+    "label": "Syllabus v5.1, criterion 4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S075",
+   "q": "A team fixes a clumsy process first, then lets software run it. Which guiding principle is this?",
+   "options": [
+    "Collaborate and promote visibility",
+    "Think and work holistically",
+    "Progress iteratively with feedback",
+    "Optimize and automate"
+   ],
+   "answer": 3,
+   "why": "Optimize and automate: Improve the process first, then automate it. Automating a bad process only makes it faster.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2",
+    "label": "Syllabus v5.1, criterion 4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S076",
+   "q": "Which is NOT one of the ITIL Guiding Principles?",
+   "options": [
+    "Fix it fast",
+    "Collaborate and promote visibility",
+    "Think and work holistically",
+    "Start where you are"
+   ],
+   "answer": 0,
+   "why": "The seven guiding principles are: focus on value; start where you are; progress iteratively with feedback; collaborate and promote visibility; think and work holistically; keep it simple and practical; optimize and automate. \"Fix it fast\" is not one of them.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "collaborate and promote visibility",
+    "label": "Named in the syllabus (v5.1): collaborate and promote visibility",
+    "traced": true
+   }
+  },
+  {
+   "id": "S079",
+   "q": "How many ITIL guiding principles are there?",
+   "options": [
+    "Seven",
+    "Five",
+    "Nine",
+    "Four"
+   ],
+   "answer": 0,
+   "why": "The seven guiding principles are: focus on value; start where you are; progress iteratively with feedback; collaborate and promote visibility; think and work holistically; keep it simple and practical; optimize and automate.",
+   "independent": true
+  },
+  {
+   "id": "S148",
+   "q": "Which TWO are ITIL Guiding Principles?\n1. Fix it fast\n2. Focus on value\n3. Document everything\n4. Optimize and automate",
+   "options": [
+    "1 and 4",
+    "2 and 3",
+    "2 and 4",
+    "3 and 4"
+   ],
+   "answer": 2,
+   "why": "Optimize and automate: Improve the process first, then automate it. Automating a bad process only makes it faster.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "4.2",
+    "label": "Syllabus v5.1, criterion 4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "U020",
+   "q": "Which is NOT a component of the ITIL Value System?",
+   "options": [
+    "Service desk",
+    "Governance",
+    "Guiding principles",
+    "Continual improvement"
+   ],
+   "answer": 0,
+   "why": "The five components: guiding principles, governance, value chain, management practices, continual improvement.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "governance",
+    "label": "Named in the syllabus (v5.1): governance",
+    "traced": true
+   }
+  },
+  {
+   "id": "U021",
+   "q": "Which component provides direction, oversight and accountability?",
+   "options": [
+    "Governance",
+    "The value chain",
+    "Management practices",
+    "Continual improvement"
+   ],
+   "answer": 0,
+   "why": "Governance directs and oversees; management carries out the work.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "governance",
+    "label": "Named in the syllabus (v5.1): governance",
+    "traced": true
+   }
+  },
+  {
+   "id": "U022",
+   "q": "Which TWO are governance activities?\n1. Engage stakeholders\n2. Build components\n3. Monitor\n4. Acquire suppliers",
+   "options": [
+    "1 and 2",
+    "1 and 3",
+    "1 and 4",
+    "2 and 3"
+   ],
+   "answer": 1,
+   "why": "The four governance activities: engage stakeholders, evaluate, direct, monitor.",
+   "independent": true
+  },
+  {
+   "id": "U023",
+   "q": "What does the guiding principle 'optimize and automate' say about order?",
+   "options": [
+    "Improve the process first, then automate it",
+    "Automate first so problems become visible",
+    "Automate only new processes",
+    "Automation replaces optimization"
+   ],
+   "answer": 0,
+   "why": "Automating a poor process only makes it faster.",
+   "independent": true
+  },
+  {
+   "id": "U024",
+   "q": "A programme is split into small releases and feedback is collected from users after each one. Which principle is applied?",
+   "options": [
+    "Progress iteratively with feedback",
+    "Start where you are",
+    "Keep it simple and practical",
+    "Focus on value"
+   ],
+   "answer": 0,
+   "why": "Small steps plus feedback is the iterative principle.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "progress iteratively with feedback",
+    "label": "Named in the syllabus (v5.1): progress iteratively with feedback",
+    "traced": true
+   }
+  },
+  {
+   "id": "U025",
+   "q": "Before buying a new tool, a team reviews which existing processes and tools already work. Which principle is applied?",
+   "options": [
+    "Start where you are",
+    "Think and work holistically",
+    "Collaborate and promote visibility",
+    "Optimize and automate"
+   ],
+   "answer": 0,
+   "why": "Assess the current state and reuse what works.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "start where you are",
+    "label": "Named in the syllabus (v5.1): start where you are",
+    "traced": true
+   }
+  },
+  {
+   "id": "U026",
+   "q": "A new tool also needs new skills, supplier changes and revised workflows, so all of these are planned together. Which principle is applied?",
+   "options": [
+    "Think and work holistically",
+    "Keep it simple and practical",
+    "Progress iteratively with feedback",
+    "Focus on value"
+   ],
+   "answer": 0,
+   "why": "It links to the four dimensions: consider the whole system.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "think and work holistically",
+    "label": "Named in the syllabus (v5.1): think and work holistically",
+    "traced": true
+   }
+  },
+  {
+   "id": "U027",
+   "q": "Shared dashboards and cross-team planning illustrate which principle?",
+   "options": [
+    "Collaborate and promote visibility",
+    "Start where you are",
+    "Optimize and automate",
+    "Think and work holistically"
+   ],
+   "answer": 0,
+   "why": "Work across boundaries and share information openly.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "collaborate and promote visibility",
+    "label": "Named in the syllabus (v5.1): collaborate and promote visibility",
+    "traced": true
+   }
+  },
+  {
+   "id": "U028",
+   "q": "Which of these is not one of ITIL's seven guiding principles?",
+   "options": [
+    "Measure individual performance closely",
+    "Focus on value",
+    "Keep it simple and practical",
+    "Think and work holistically"
+   ],
+   "answer": 0,
+   "why": "The seven: focus on value; start where you are; progress iteratively with feedback; collaborate and promote visibility; think and work holistically; keep it simple and practical; optimize and automate.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "focus on value",
+    "label": "Named in the syllabus (v5.1): focus on value",
+    "traced": true
+   }
+  },
+  {
+   "id": "U029",
+   "q": "An organization notices that predictive analytics could improve reliability, though nobody has asked for it. What is this?",
+   "options": [
+    "An opportunity",
+    "A demand",
+    "A service request",
+    "An outcome"
+   ],
+   "answer": 0,
+   "why": "Opportunities are possible improvements before any formal demand exists. Demand is an expressed need.",
+   "independent": true
+  },
+  {
+   "id": "U030",
+   "q": "What is the relationship between governance and management?",
+   "options": [
+    "Governance directs and oversees; management carries out the work",
+    "Governance carries out the work; management directs it",
+    "They are the same activity",
+    "Management sets policy; governance operates the service"
+   ],
+   "answer": 0,
+   "why": "Governance sets direction and accountability; management executes.",
+   "independent": true
+  },
+  {
+   "id": "U031",
+   "q": "The ITIL guiding principles are universal recommendations that apply to ______.",
+   "options": [
+    "any organization and any situation",
+    "only IT departments",
+    "only large enterprises",
+    "only service providers"
+   ],
+   "answer": 0,
+   "why": "They are universal and used together, not one at a time.",
+   "independent": true
+  }
+ ]
+}

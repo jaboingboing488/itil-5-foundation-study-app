@@ -1,0 +1,1181 @@
+{
+ "lesson": "## The big idea\nOrganizations use products and services to get **value**. Value is how beneficial, useful and important something is to the person judging it, so it depends on who is judging. It is not made by the provider alone. The provider and the consumer **co-create** it: the provider supplies the capability, the consumer uses it well in their own setting.\n\nExample from work: a ticketing tool gives value only when people file and resolve tickets in it.\n\n## Product, service, and their digital versions\n| Term | Plain words |\n|---|---|\n| Product | A set of an organization's resources arranged to offer value to a consumer |\n| Service | A way to enable value by helping consumers reach the outcomes they want, without the consumer having to manage the specific **costs and risks** |\n| Digital product | A product built on digital technology and design |\n| Digital service | A service that depends wholly or mostly on digital products |\n\nChain to remember: technology resources, then digital products, then service offerings, then digital services, then customer outcomes. A mobile banking app is the product. Making payments through it is the service.\n\n**Digital product and service management (DPSM)** is the capability of managing both together across their whole life: idea, build, run, improve.\n\n## What a service offering contains\nA **service offering** is a formal write-up of one or more services for a target group of consumers. It is made of three things:\n- **Goods**: things handed over to the consumer, who then owns and manages them (a laptop, a licence)\n- **Access to resources**: the consumer uses something the provider keeps owning and running (cloud storage, a hosted platform)\n- **Service actions**: work the provider does, or provider and consumer do together (monitoring, support, upgrades)\n\nThe syllabus (v5.1) lists only service offering, service actions, transfer of goods and access to resources, so learn those.\n\n## Output vs outcome\n- **Output**: a deliverable that an activity or service produces. It can be tangible or intangible. It is what you made.\n- **Outcome**: the result a stakeholder gets because of one or more outputs. It is what changed for them.\n\nOnline banking: outputs are login, balance display, payments working. Outcomes are the customer managing money more easily and making better decisions.\n\nHow to tell them apart in a question: if it counts something the provider produced (incidents closed, releases shipped, uptime), it is an output. If it describes a benefit for the consumer (faster decisions, higher productivity), it is an outcome.\n\n## Cost and risk\n- **Cost**: money spent on an activity or resource.\n- **Risk**: something that might happen and cause damage or loss, or get in the way of reaching an objective.\n\nA service moves some of both to the provider. The consumer still carries some: subscription fees, training, how the data is used. Clear agreements say who carries what. This is often called shared responsibility: for example the provider secures the platform and the consumer manages who has access.\n\n## Utility and warranty (and sustainability)\n| | Question it answers | Short form | Covers |\n|---|---|---|---|\n| **Utility** | What does it do? | Fit for purpose | The functionality that meets a need |\n| **Warranty** | How well does it perform? | Fit for use | Availability, capacity, continuity, security |\n\nA service needs both. A payment system with all the features (utility) and frequent outages (no warranty) delivers no value.\n\n**Sustainability** is assurance that the product or service keeps meeting its requirements for looking after the environment, social progress and economic growth. In V5 it sits next to utility and warranty as something to balance.\n\n## UX and CX\n- **User experience (UX)**: how a user experiences the interaction with the product or service (usability, accessibility, responsiveness).\n- **Customer experience (CX)**: the customer's overall perception across every touchpoint: portal, support, communication, reliability.\n\nUX is part of CX, and bad UX can drag CX down even when the service works.\n\n## People and roles\n- **Organization**: a person or group with its own functions, responsibilities, authorities and relationships, working toward its objectives\n- **Service provider**: the organization responsible for delivering services and supporting them\n- **Service consumer**: the organization that procures and uses services\n- **Digital product vendor**: the organization that creates and continually improves digital products and related service offerings\n\nInside the consumer organization:\n| Role | Does |\n|---|---|\n| **Customer** | Defines the requirements and is responsible for the outcomes |\n| **User** | Uses the service |\n| **Sponsor** | Authorizes the budget |\n\n### The role of each organization in a service relationship\n| Organization | Its role |\n|---|---|\n| **Service provider** | Responsible for delivering services and supporting them: designs, builds, operates and maintains the products and resources that make the service possible, keeps it reliable and secure, monitors performance, and provides support. It can be internal (an IT department serving the business) or external (a third-party supplier) |\n| **Service consumer** | The organization that procures and uses the services to reach its own outcomes. It is a collective term: the customer, the user and the sponsor all sit inside the consumer organization |\n| **Digital product vendor** | Creates and continually improves digital products and related service offerings that others build services on |\n\nOne person or team can hold several roles, and an organization can be a provider to one party and a consumer of another. Example: an executive is the sponsor, a department manager the customer, and the employees the users.\n\n## Types of service relationship\nLearn these three for the exam:\n| Type | Interaction level |\n|---|---|\n| **Basic** | Limited: the provider delivers, the consumer uses it, little joint activity |\n| **Cooperative** | They coordinate and share information, and work together to improve outcomes |\n| **Collaborative** | Deeper: they jointly plan, improve and co-create value |\n\nThe chapter text uses \"types\" for other things (internal, external, platform, provisioning, consumption). Do not mix those up with these three.\n\n## Service journey (extra detail, not in the syllabus)\nThe **service journey** is all the activities and interactions of the organizations in a service relationship, as each fulfils its role. Some study guides split it into seven stages (explore, engage, offer, agree, onboard, co-create, reflect) that can overlap and loop. The syllabus (v5.1) only asks you to define the service journey, so do not memorize the stages for the exam.\n\n## Service quality, service level and SLA\n- **Service quality**: how well a service's characteristics satisfy stated and implied needs\n- **Service level**: a set of metrics for the expected or achieved quality\n- **SLA**: a documented agreement between provider and customer naming the services and the agreed level of each. Typical content: availability target, performance, support response time, resolution time, security requirements.",
+ "cards": [
+  {
+   "id": "M1-c01",
+   "term": "Digital product and service management",
+   "meaning": "The set of organizational capabilities that lets customers get value from digital products and services.",
+   "group": "Products and services",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.1",
+    "label": "Syllabus v5.1, criterion 1.1.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c02",
+   "term": "Product",
+   "meaning": "What an organization builds from its resources so that a consumer can get value from it.",
+   "group": "Products and services",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.2",
+    "label": "Syllabus v5.1, criterion 1.1.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c03",
+   "term": "Service",
+   "meaning": "A way to enable value co-creation by helping consumers reach the outcomes they want without managing the specific costs and risks themselves.",
+   "group": "Products and services",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.2",
+    "label": "Syllabus v5.1, criterion 1.1.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c04",
+   "term": "Digital product",
+   "meaning": "A product built from resources that rely on digital technology and design.",
+   "group": "Products and services",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.3",
+    "label": "Syllabus v5.1, criterion 1.1.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c05",
+   "term": "Digital service",
+   "meaning": "A service that fully or mostly relies on digital products.",
+   "group": "Products and services",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.3",
+    "label": "Syllabus v5.1, criterion 1.1.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c06",
+   "term": "Continual improvement",
+   "meaning": "A recurring activity at every level of the organization to keep meeting stakeholders' expectations.",
+   "group": "Products and services",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.4",
+    "label": "Syllabus v5.1, criterion 1.1.4",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c07",
+   "term": "ITIL Product and Service Lifecycle",
+   "meaning": "The model for managing products and services through eight activities: discover, design, acquire, build, transition, operate, deliver, support. They are iterative, not a straight line.",
+   "group": "Products and services",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.5",
+    "label": "Syllabus v5.1, criterion 1.1.5",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c08",
+   "term": "Good",
+   "meaning": "Tangible resources passed from provider to consumer, with ownership and the related rights and responsibilities.",
+   "group": "Qualities of a service",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.6",
+    "label": "Syllabus v5.1, criterion 1.1.6",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c09",
+   "term": "Utility",
+   "meaning": "What the product or service does: the functionality that meets a need (fit for purpose).",
+   "group": "Qualities of a service",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.7",
+    "label": "Syllabus v5.1, criterion 1.1.7",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c10",
+   "term": "Warranty",
+   "meaning": "The assurance that it will meet agreed requirements, such as availability, capacity, security and continuity (fit for use).",
+   "group": "Qualities of a service",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.7",
+    "label": "Syllabus v5.1, criterion 1.1.7",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c11",
+   "term": "User experience",
+   "meaning": "The functional and emotional interactions with the service and provider, as perceived by a user.",
+   "group": "Qualities of a service",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.7",
+    "label": "Syllabus v5.1, criterion 1.1.7",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c12",
+   "term": "Sustainability",
+   "meaning": "Assurance that a product or service keeps meeting its requirements for environmental, social and economic wellbeing.",
+   "group": "Qualities of a service",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.7",
+    "label": "Syllabus v5.1, criterion 1.1.7",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c13",
+   "term": "Service offering",
+   "meaning": "A formal write-up of one or more services, shaped around a particular group of consumers.",
+   "group": "Service offerings",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.2.1",
+    "label": "Syllabus v5.1, criterion 1.2.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c14",
+   "term": "Service actions",
+   "meaning": "Actions performed by the provider, or by provider and consumer together.",
+   "group": "Service offerings",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.2.2",
+    "label": "Syllabus v5.1, criterion 1.2.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c15",
+   "term": "Transfer of goods",
+   "meaning": "One part of a service offering: goods are handed over to the consumer, who then owns and manages them (a laptop, a licence).",
+   "group": "Service offerings",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.2.2",
+    "label": "Syllabus v5.1, criterion 1.2.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c16",
+   "term": "Access to resources",
+   "meaning": "One part of a service offering: the consumer uses something the provider keeps owning and running (cloud storage, a hosted platform).",
+   "group": "Service offerings",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.2.2",
+    "label": "Syllabus v5.1, criterion 1.2.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c17",
+   "term": "Value",
+   "meaning": "How beneficial, useful and important something is, as judged by the person looking at it.",
+   "group": "Value, cost and results",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.3.1",
+    "label": "Syllabus v5.1, criterion 1.3.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c18",
+   "term": "Value co-creation",
+   "meaning": "Value created jointly by providers, consumers and other stakeholders through products and services.",
+   "group": "Value, cost and results",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.3.1",
+    "label": "Syllabus v5.1, criterion 1.3.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c19",
+   "term": "Cost",
+   "meaning": "The money that an activity or resource uses up, which falls to the consumer.",
+   "group": "Value, cost and results",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.3.2",
+    "label": "Syllabus v5.1, criterion 1.3.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c20",
+   "term": "Risk",
+   "meaning": "Something that might happen and cause damage or loss, or get in the way of reaching an objective.",
+   "group": "Value, cost and results",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.3.2",
+    "label": "Syllabus v5.1, criterion 1.3.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c21",
+   "term": "Output",
+   "meaning": "Something an activity delivers, whether you can touch it or not. It is what gets produced.",
+   "group": "Value, cost and results",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.3.3",
+    "label": "Syllabus v5.1, criterion 1.3.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c22",
+   "term": "Outcome",
+   "meaning": "A result for a stakeholder that one or more outputs help achieve. What the output makes happen.",
+   "group": "Value, cost and results",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.3.3",
+    "label": "Syllabus v5.1, criterion 1.3.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c23",
+   "term": "Organization",
+   "meaning": "A person or group with its own functions, responsibilities, authorities and relationships, working toward its objectives.",
+   "group": "Organizations",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.1",
+    "label": "Syllabus v5.1, criterion 1.4.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c24",
+   "term": "Service provider",
+   "meaning": "The organization responsible for delivering services and supporting them.",
+   "group": "Organizations",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.1",
+    "label": "Syllabus v5.1, criterion 1.4.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c25",
+   "term": "Service consumer",
+   "meaning": "The organization responsible for procuring and using services.",
+   "group": "Organizations",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.1",
+    "label": "Syllabus v5.1, criterion 1.4.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c26",
+   "term": "Digital product vendor",
+   "meaning": "An organization responsible for creating and continually improving digital products and their related service offerings.",
+   "group": "Organizations",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.1",
+    "label": "Syllabus v5.1, criterion 1.4.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c27",
+   "term": "Basic service relationship",
+   "meaning": "Limited interaction: the provider delivers, the consumer uses it, with little joint activity.",
+   "group": "Relationships and journey",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.2",
+    "label": "Syllabus v5.1, criterion 1.4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c28",
+   "term": "Cooperative service relationship",
+   "meaning": "Provider and consumer coordinate, share information and work together to improve the outcomes.",
+   "group": "Relationships and journey",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.2",
+    "label": "Syllabus v5.1, criterion 1.4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c29",
+   "term": "Collaborative service relationship",
+   "meaning": "A deeper partnership where provider and consumer plan together, improve together and co-create value.",
+   "group": "Relationships and journey",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.2",
+    "label": "Syllabus v5.1, criterion 1.4.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c30",
+   "term": "Service journey",
+   "meaning": "All the activities and interactions of the organizations in a service relationship, as each fulfils its role.",
+   "group": "Relationships and journey",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.3",
+    "label": "Syllabus v5.1, criterion 1.4.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c31",
+   "term": "Sponsor",
+   "meaning": "Authorizes the budget for service consumption.",
+   "group": "Consumer roles",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.4",
+    "label": "Syllabus v5.1, criterion 1.4.4",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c32",
+   "term": "Customer",
+   "meaning": "The role that sets what a service must do and answers for the results of using it.",
+   "group": "Consumer roles",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.4",
+    "label": "Syllabus v5.1, criterion 1.4.4",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c33",
+   "term": "User",
+   "meaning": "Uses the services.",
+   "group": "Consumer roles",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.4",
+    "label": "Syllabus v5.1, criterion 1.4.4",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c34",
+   "term": "Service quality",
+   "meaning": "How well the characteristics of a service satisfy stated and implied needs.",
+   "group": "Service levels",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.5",
+    "label": "Syllabus v5.1, criterion 1.4.5",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c35",
+   "term": "Service level",
+   "meaning": "A set of metrics describing the expected or achieved quality of a service.",
+   "group": "Service levels",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.5",
+    "label": "Syllabus v5.1, criterion 1.4.5",
+    "traced": true
+   }
+  },
+  {
+   "id": "M1-c36",
+   "term": "Service Level Agreement (SLA)",
+   "meaning": "A written agreement between a provider and a consumer about which services are needed and how good they must be.",
+   "group": "Service levels",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.6",
+    "label": "Syllabus v5.1, criterion 1.4.6",
+    "traced": true
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "S115",
+   "q": "Which type of service relationship has limited interaction, with little joint activity?",
+   "options": [
+    "Basic",
+    "Cooperative",
+    "Collaborative",
+    "Adversarial"
+   ],
+   "answer": 0,
+   "why": "Service: A way to enable value co-creation by helping consumers reach the outcomes they want without managing the specific costs and risks themselves.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.2",
+    "label": "Syllabus v5.1, criterion 1.1.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S116",
+   "q": "In which type of service relationship do provider and consumer coordinate, share information and work together to improve outcomes?",
+   "options": [
+    "Cooperative",
+    "Basic",
+    "Collaborative",
+    "Hierarchical"
+   ],
+   "answer": 0,
+   "why": "Service: A way to enable value co-creation by helping consumers reach the outcomes they want without managing the specific costs and risks themselves.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.2",
+    "label": "Syllabus v5.1, criterion 1.1.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S117",
+   "q": "In which type of service relationship do provider and consumer plan together, improve together and co-create value?",
+   "options": [
+    "Collaborative",
+    "Basic",
+    "Cooperative",
+    "Premium"
+   ],
+   "answer": 0,
+   "why": "Service: A way to enable value co-creation by helping consumers reach the outcomes they want without managing the specific costs and risks themselves.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.2",
+    "label": "Syllabus v5.1, criterion 1.1.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S119",
+   "q": "Which role sets what a service must achieve and answers for the results of using it?",
+   "options": [
+    "Customer",
+    "Sponsor",
+    "User",
+    "Tester"
+   ],
+   "answer": 0,
+   "why": "Customer: The role that sets what a service must do and answers for the results of using it.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.4",
+    "label": "Syllabus v5.1, criterion 1.4.4",
+    "traced": true
+   }
+  },
+  {
+   "id": "S120",
+   "q": "Which role uses the services?",
+   "options": [
+    "User",
+    "Sponsor",
+    "Customer",
+    "Operator"
+   ],
+   "answer": 0,
+   "why": "User: Uses the services.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.4",
+    "label": "Syllabus v5.1, criterion 1.4.4",
+    "traced": true
+   }
+  },
+  {
+   "id": "S121",
+   "q": "Which three roles exist inside the service consumer organization?",
+   "options": [
+    "Sponsor, customer and user",
+    "Owner, operator and approver",
+    "Provider, tester and reviewer",
+    "Manager, auditor and architect"
+   ],
+   "answer": 0,
+   "why": "Service consumer: The organization responsible for procuring and using services.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.1",
+    "label": "Syllabus v5.1, criterion 1.4.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S122",
+   "q": "Which organization is responsible for delivering services and supporting them?",
+   "options": [
+    "Service provider",
+    "Sponsor",
+    "Service consumer",
+    "Digital product vendor"
+   ],
+   "answer": 0,
+   "why": "Service provider: The organization responsible for delivering services and supporting them.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.1",
+    "label": "Syllabus v5.1, criterion 1.4.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S124",
+   "q": "Which statement correctly separates output from outcome?",
+   "options": [
+    "An output is what gets produced; an outcome is the result for a stakeholder that outputs help achieve",
+    "An output is always tangible; an outcome is always a document",
+    "An output is the result for a stakeholder; an outcome is what gets produced",
+    "They mean the same thing"
+   ],
+   "answer": 0,
+   "why": "Outcome: A result for a stakeholder that one or more outputs help achieve. What the output makes happen.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.3.3",
+    "label": "Syllabus v5.1, criterion 1.3.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "S125",
+   "q": "Which describes risk?",
+   "options": [
+    "Something that might happen and cause damage or loss, or get in the way of reaching an objective",
+    "How beneficial, useful and important something is, as judged by the person looking at it",
+    "The money that an activity or resource uses up, which falls to the consumer",
+    "A result for a stakeholder that one or more outputs help achieve. What the output makes happen"
+   ],
+   "answer": 0,
+   "why": "Risk: Something that might happen and cause damage or loss, or get in the way of reaching an objective.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.3.2",
+    "label": "Syllabus v5.1, criterion 1.3.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S126",
+   "q": "Which describes an outcome?",
+   "options": [
+    "A result for a stakeholder that one or more outputs help achieve. What the output makes happen",
+    "How beneficial, useful and important something is, as judged by the person looking at it",
+    "The money that an activity or resource uses up, which falls to the consumer",
+    "Something an activity delivers, whether you can touch it or not. It is what gets produced"
+   ],
+   "answer": 0,
+   "why": "Outcome: A result for a stakeholder that one or more outputs help achieve. What the output makes happen.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.3.3",
+    "label": "Syllabus v5.1, criterion 1.3.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "S127",
+   "q": "Which of these is the formal agreement between a provider and a consumer that sets out the services needed and the level of service expected?",
+   "options": [
+    "Service Level Agreement (SLA)",
+    "Experience level agreement",
+    "Underpinning contract",
+    "Operational level agreement"
+   ],
+   "answer": 0,
+   "why": "Service Level Agreement (SLA): A written agreement between a provider and a consumer about which services are needed and how good they must be.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.6",
+    "label": "Syllabus v5.1, criterion 1.4.6",
+    "traced": true
+   }
+  },
+  {
+   "id": "S151",
+   "q": "Which TWO are roles in the service consumer organization?\n1. Sponsor\n2. Auditor\n3. Architect\n4. User",
+   "options": [
+    "1 and 3",
+    "1 and 4",
+    "2 and 3",
+    "3 and 4"
+   ],
+   "answer": 1,
+   "why": "Service consumer: The organization responsible for procuring and using services.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.1",
+    "label": "Syllabus v5.1, criterion 1.4.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S156",
+   "q": "Which describes utility?",
+   "options": [
+    "The assurance that it will meet agreed needs such as availability, capacity, security and continuity (fit for use)",
+    "A set of metrics describing the expected or achieved quality of a service",
+    "What the product or service does: the function that meets a need (fit for purpose)",
+    "How well the features of a service satisfy stated and implied needs"
+   ],
+   "answer": 2,
+   "why": "Product: What an organization builds from its resources so that a consumer can get value from it.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.2",
+    "label": "Syllabus v5.1, criterion 1.1.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S157",
+   "q": "Which describes warranty?",
+   "options": [
+    "A formal write-up of one or more services, shaped around a particular group of consumers",
+    "What the product or service does: the functionality that meets a need (fit for purpose)",
+    "Assurance that a product or service keeps meeting its requirements for environmental, social and economic wellbeing",
+    "The assurance that it will meet agreed requirements, such as availability, capacity, security and continuity (fit for use)"
+   ],
+   "answer": 3,
+   "why": "Warranty: The assurance that it will meet agreed requirements, such as availability, capacity, security and continuity (fit for use).",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.7",
+    "label": "Syllabus v5.1, criterion 1.1.7",
+    "traced": true
+   }
+  },
+  {
+   "id": "S158",
+   "q": "What is value co-creation?",
+   "options": [
+    "A formal write-up of one or more services, shaped around a particular group of consumers",
+    "Value created jointly by providers, consumers and other stakeholders through products and services",
+    "A set of metrics describing the expected or achieved quality of a service",
+    "How beneficial, useful and important something is, as judged by the person looking at it"
+   ],
+   "answer": 1,
+   "why": "Value co-creation: Value created jointly by providers, consumers and other stakeholders through products and services.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.3.1",
+    "label": "Syllabus v5.1, criterion 1.3.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S159",
+   "q": "What is a service level?",
+   "options": [
+    "The assurance that it will meet agreed requirements, such as availability, capacity, security and continuity (fit for use)",
+    "How well the characteristics of a service satisfy stated and implied needs",
+    "A written agreement between a provider and a consumer about which services are needed and how good they must be",
+    "A set of metrics describing the expected or achieved quality of a service"
+   ],
+   "answer": 3,
+   "why": "Service level: A set of metrics describing the expected or achieved quality of a service.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.5",
+    "label": "Syllabus v5.1, criterion 1.4.5",
+    "traced": true
+   }
+  },
+  {
+   "id": "S160",
+   "q": "What is a Service Level Agreement (SLA)?",
+   "options": [
+    "A written agreement between a provider and a consumer about which services are needed and how good they must be",
+    "A formal write-up of one or more services, shaped around a particular group of consumers",
+    "How well the characteristics of a service satisfy stated and implied needs",
+    "A set of metrics describing the expected or achieved quality of a service"
+   ],
+   "answer": 0,
+   "why": "Service Level Agreement (SLA): A written agreement between a provider and a consumer about which services are needed and how good they must be.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.4.6",
+    "label": "Syllabus v5.1, criterion 1.4.6",
+    "traced": true
+   }
+  },
+  {
+   "id": "S162",
+   "q": "What is a service offering?",
+   "options": [
+    "Value created jointly by providers, consumers and other stakeholders through products and services",
+    "A written agreement between a provider and a consumer about which services are needed and how good they must be",
+    "An organization that creates and keeps improving digital products and the offerings built on them",
+    "A formal write-up of one or more services, shaped around a particular group of consumers"
+   ],
+   "answer": 3,
+   "why": "Service offering: A formal write-up of one or more services, shaped around a particular group of consumers.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.2.1",
+    "label": "Syllabus v5.1, criterion 1.2.1",
+    "traced": true
+   }
+  },
+  {
+   "id": "S163",
+   "q": "Which is an outcome rather than an output?",
+   "options": [
+    "A report published",
+    "300 tickets closed this month",
+    "A new release shipped",
+    "Users make decisions faster"
+   ],
+   "answer": 3,
+   "why": "Outcome: A result for a stakeholder that one or more outputs help achieve. What the output makes happen.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.3.3",
+    "label": "Syllabus v5.1, criterion 1.3.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "S164",
+   "q": "What is sustainability in ITIL?",
+   "options": [
+    "How well the characteristics of a service satisfy stated and implied needs",
+    "Assurance that a product or service keeps meeting its requirements for environmental, social and economic wellbeing",
+    "How beneficial, useful and important something is, as judged by the person looking at it",
+    "What the product or service does: the functionality that meets a need (fit for purpose)"
+   ],
+   "answer": 1,
+   "why": "Sustainability: Assurance that a product or service keeps meeting its requirements for environmental, social and economic wellbeing.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.1.7",
+    "label": "Syllabus v5.1, criterion 1.1.7",
+    "traced": true
+   }
+  },
+  {
+   "id": "S165",
+   "q": "Which describes cost?",
+   "options": [
+    "How beneficial, useful and important something is, as judged by the person looking at it",
+    "Something that might happen and cause damage or loss, or get in the way of reaching an objective",
+    "Something an activity delivers, whether you can touch it or not. It is what gets produced",
+    "The money that an activity or resource uses up, which falls to the consumer"
+   ],
+   "answer": 3,
+   "why": "Cost: The money that an activity or resource uses up, which falls to the consumer.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.3.2",
+    "label": "Syllabus v5.1, criterion 1.3.2",
+    "traced": true
+   }
+  },
+  {
+   "id": "S166",
+   "q": "Which describes output?",
+   "options": [
+    "A result for a stakeholder that one or more outputs help achieve. What the output makes happen",
+    "Something an activity delivers, whether you can touch it or not. It is what gets produced",
+    "Something that might happen and cause damage or loss, or get in the way of reaching an objective",
+    "How beneficial, useful and important something is, as judged by the person looking at it"
+   ],
+   "answer": 1,
+   "why": "Output: Something an activity delivers, whether you can touch it or not. It is what gets produced.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "1.3.3",
+    "label": "Syllabus v5.1, criterion 1.3.3",
+    "traced": true
+   }
+  },
+  {
+   "id": "U001",
+   "q": "A team reports 300 tickets closed this month. The sponsor says the real question is whether users are disrupted less. What distinction is the sponsor drawing?",
+   "options": [
+    "Output (what was produced) versus outcome (the result for the consumer)",
+    "Utility (what it does) versus warranty (how it performs)",
+    "Cost (money spent) versus risk (possible harm)",
+    "Customer (defines requirements) versus user (uses the service)"
+   ],
+   "answer": 0,
+   "why": "Tickets closed is an output. Fewer disruptions for users is an outcome.",
+   "independent": true
+  },
+  {
+   "id": "U002",
+   "q": "A service helps consumers reach the outcomes they want without having to manage particular ______ themselves.",
+   "options": [
+    "costs and risks",
+    "tools and licences",
+    "suppliers and contracts",
+    "skills and roles"
+   ],
+   "answer": 0,
+   "why": "That is the idea of value co-creation: the provider carries specific costs and risks so the consumer does not have to.",
+   "source": {
+    "file": "glossary.pdf",
+    "ref": "costs and risks",
+    "label": "Named in the official glossary: costs and risks",
+    "traced": true
+   }
+  },
+  {
+   "id": "U003",
+   "q": "A hosted tool has every feature a team needs but is unavailable most weeks. Which aspect of the service is weak?",
+   "options": [
+    "Warranty",
+    "Utility",
+    "Output",
+    "Sustainability"
+   ],
+   "answer": 0,
+   "why": "Features are utility. Availability, capacity, continuity and security are warranty.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "warranty",
+    "label": "Named in the syllabus (v5.1): warranty",
+    "traced": true
+   }
+  },
+  {
+   "id": "U004",
+   "q": "Which question does utility answer?",
+   "options": [
+    "What does the service do?",
+    "How reliably does it run?",
+    "Who pays for it?",
+    "Who approved it?"
+   ],
+   "answer": 0,
+   "why": "Utility is fit for purpose: the functionality. Warranty answers how it performs.",
+   "independent": true
+  },
+  {
+   "id": "U005",
+   "q": "Which role authorizes the budget for service consumption?",
+   "options": [
+    "Sponsor",
+    "Customer",
+    "User",
+    "Service provider"
+   ],
+   "answer": 0,
+   "why": "Sponsor authorizes the budget. The customer defines requirements and owns outcomes; the user uses the service.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "sponsor",
+    "label": "Named in the syllabus (v5.1): sponsor",
+    "traced": true
+   }
+  },
+  {
+   "id": "U006",
+   "q": "Which role decides what a service must do and is accountable for the results of consuming it?",
+   "options": [
+    "Customer",
+    "Sponsor",
+    "User",
+    "Digital product vendor"
+   ],
+   "answer": 0,
+   "why": "The customer role defines requirements and takes responsibility for outcomes.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "customer",
+    "label": "Named in the syllabus (v5.1): customer",
+    "traced": true
+   }
+  },
+  {
+   "id": "U007",
+   "q": "Which is NOT one of the three components of a service offering?",
+   "options": [
+    "Service level targets",
+    "Goods",
+    "Access to resources",
+    "Service actions"
+   ],
+   "answer": 0,
+   "why": "A service offering consists of goods, access to resources and service actions.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "access to resources",
+    "label": "Named in the syllabus (v5.1): access to resources",
+    "traced": true
+   }
+  },
+  {
+   "id": "U008",
+   "q": "A provider owns and runs a platform and consumers log in to use it. Which component of a service offering does this describe?",
+   "options": [
+    "Access to resources",
+    "Goods",
+    "Service actions",
+    "A service level agreement"
+   ],
+   "answer": 0,
+   "why": "In access to resources the consumer uses resources that stay under the provider's control.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "access to resources",
+    "label": "Named in the syllabus (v5.1): access to resources",
+    "traced": true
+   }
+  },
+  {
+   "id": "U009",
+   "q": "A consumer is handed a laptop and from then on manages it. Which component of a service offering is this?",
+   "options": [
+    "Goods",
+    "Access to resources",
+    "Service actions",
+    "Service interactions"
+   ],
+   "answer": 0,
+   "why": "With goods, ownership passes to the consumer, who looks after them from then on.",
+   "independent": true
+  },
+  {
+   "id": "U010",
+   "q": "A provider and a consumer jointly plan, improve and co-create value. Which type of service relationship is this?",
+   "options": [
+    "Collaborative",
+    "Basic",
+    "Cooperative",
+    "Transactional"
+   ],
+   "answer": 0,
+   "why": "Collaborative is the deepest of the three: joint planning, improving and co-creating value.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "collaborative",
+    "label": "Named in the syllabus (v5.1): collaborative",
+    "traced": true
+   }
+  },
+  {
+   "id": "U011",
+   "q": "Provider and consumer coordinate and share information to improve outcomes, but stay separate parties working on their own plans. Which type of service relationship is this?",
+   "options": [
+    "Cooperative",
+    "Basic",
+    "Collaborative",
+    "Internal"
+   ],
+   "answer": 0,
+   "why": "Cooperative sits between basic (limited interaction) and collaborative (joint planning).",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "cooperative",
+    "label": "Named in the syllabus (v5.1): cooperative",
+    "traced": true
+   }
+  },
+  {
+   "id": "U012",
+   "q": "A cloud platform is easy to use, but support is slow and communication is unclear. Which concept is mainly damaged?",
+   "options": [
+    "Customer experience",
+    "Utility",
+    "Output",
+    "Warranty"
+   ],
+   "answer": 0,
+   "why": "CX is the overall perception across every touchpoint, including support and communication.",
+   "source": {
+    "file": "glossary.pdf",
+    "ref": "customer experience",
+    "label": "Named in the official glossary: customer experience",
+    "traced": true
+   }
+  },
+  {
+   "id": "U013",
+   "q": "Which best describes a service level agreement (SLA)?",
+   "options": [
+    "A documented agreement between a provider and a customer naming the services and the agreed level of each",
+    "A tool that monitors service performance",
+    "A document that describes the service architecture",
+    "A legal contract between two suppliers"
+   ],
+   "answer": 0,
+   "why": "An SLA records the services and the agreed service level.",
+   "independent": true
+  },
+  {
+   "id": "U014",
+   "q": "Utility is often summarised as fit for purpose; warranty is often summarised as fit for ______.",
+   "options": [
+    "use",
+    "design",
+    "delivery",
+    "value"
+   ],
+   "answer": 0,
+   "why": "Utility: What the product or service does: the functionality that meets a need (fit for purpose).",
+   "independent": true
+  },
+  {
+   "id": "U015",
+   "q": "Which TWO are covered by warranty?\n1. Availability\n2. The feature set\n3. Security\n4. The user interface layout",
+   "options": [
+    "1 and 2",
+    "1 and 3",
+    "1 and 4",
+    "2 and 3"
+   ],
+   "answer": 1,
+   "why": "Warranty covers availability, capacity, continuity and security. Features and layout relate to utility and UX.",
+   "independent": true
+  },
+  {
+   "id": "U016",
+   "q": "In ITIL, value is best described as:",
+   "options": [
+    "How beneficial, useful and important something is, as judged by the person looking at it",
+    "The financial return on a service",
+    "The functionality a service offers",
+    "The amount a consumer pays for a service"
+   ],
+   "answer": 0,
+   "why": "Value is perceived, so it depends on who is judging.",
+   "source": {
+    "file": "glossary.pdf",
+    "ref": "the perceived benefits usefulness and importance of something",
+    "label": "Named in the official glossary: the perceived benefits usefulness and importance of something",
+    "traced": true
+   }
+  },
+  {
+   "id": "U017",
+   "q": "A mobile banking app is a digital product. Making payments through it is best described as:",
+   "options": [
+    "A digital service",
+    "An output only",
+    "A service level",
+    "A governance activity"
+   ],
+   "answer": 0,
+   "why": "A digital service fully or largely relies on digital products.",
+   "independent": true
+  },
+  {
+   "id": "U018",
+   "q": "Which is NOT a role inside the service consumer organization?",
+   "options": [
+    "Service provider",
+    "Customer",
+    "User",
+    "Sponsor"
+   ],
+   "answer": 0,
+   "why": "Customer, user and sponsor are the roles. Service provider is the other organization.",
+   "source": {
+    "file": "syllabus.pdf",
+    "ref": "customer",
+    "label": "Named in the syllabus (v5.1): customer",
+    "traced": true
+   }
+  },
+  {
+   "id": "U019",
+   "q": "How does a service journey differ from a process flow?",
+   "options": [
+    "A service journey shows how the stakeholder experiences the service; a process flow shows how the provider does the work internally",
+    "A service journey is internal; a process flow is external",
+    "They are the same thing",
+    "A service journey covers only the support stage"
+   ],
+   "answer": 0,
+   "why": "A journey reveals delays and hand-offs the customer notices, even if the internal process looks efficient.",
+   "independent": true
+  },
+  {
+   "id": "U090",
+   "q": "Which organization designs, builds, operates and supports a service for consumers?",
+   "options": [
+    "The service provider",
+    "The service consumer",
+    "The sponsor",
+    "The digital product vendor only"
+   ],
+   "answer": 0,
+   "why": "The provider is responsible for delivering and supporting services. It can be internal or external.",
+   "source": {
+    "file": "glossary.pdf",
+    "ref": "the service provider",
+    "label": "Named in the official glossary: the service provider",
+    "traced": true
+   }
+  },
+  {
+   "id": "U091",
+   "q": "Which statement about the service consumer is correct?",
+   "options": [
+    "It is a collective term: customers, users and sponsors sit inside the consumer organization",
+    "It is another name for the service provider",
+    "It only means the people who pay",
+    "It excludes anyone who uses the service"
+   ],
+   "answer": 0,
+   "why": "The consumer organization contains the customer, user and sponsor roles.",
+   "independent": true
+  },
+  {
+   "id": "U092",
+   "q": "What does a digital product vendor do?",
+   "options": [
+    "Creates and continually improves digital products and related service offerings",
+    "Authorizes the budget for service consumption",
+    "Defines the requirements for a service",
+    "Uses the service day to day"
+   ],
+   "answer": 0,
+   "why": "The vendor builds the products that services are based on.",
+   "independent": true
+  }
+ ]
+}

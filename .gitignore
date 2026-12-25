@@ -1,0 +1,6 @@
+tests/node_modules/
+__pycache__/
+courses/*/dist/
+courses/*/pack/
+courses/*/sources/
+courses/*/text/

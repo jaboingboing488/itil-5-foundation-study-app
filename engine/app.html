@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)"><meta name="color-scheme" content="light dark">__ROBOTS____DESC__
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>__TITLE__</title>
+__STYLE__</head><body><div class="shell"><aside id="side" aria-label="Course"></aside><main id="app"></main></div>
+<nav id="nav" aria-label="Sections"></nav>
+<script>
+"use strict";
+var SEED=__SEED__;
+var KEY="study."+SEED.id,GAP=[1,3,7,14,30];
+var $=function(s){return document.querySelector(s)};
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function pad(n){return("0"+n).slice(-2)}
+function dstr(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())}
+function today(){return dstr(new Date())}
+function dayNum(s){var p=s.split("-");return Date.UTC(+p[0],+p[1]-1,+p[2])/864e5}
+function addDays(s,n){var p=s.split("-");return dstr(new Date(+p[0],+p[1]-1,+p[2]+n))}
+function nice(s){var p=s.split("-");return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"})}
+
+var ALL=SEED.modules,MODS=ALL.filter(function(m){return !m.intro}),INTRO=ALL.filter(function(m){return m.intro}),CARD={},QN={},MOD={};
+ALL.forEach(function(m){MOD[m.id]=m;m.cards.forEach(function(c){c.m=m.id;CARD[c.id]=c});m.questions.forEach(function(q){q.m=m.id;QN[q.id]=q})});
+MODS.forEach(function(m,i){m.n=i+1});
+
+/* ---------- saved progress ---------- */
+function fresh(){return{v:1,read:{},card:{},seen:{},passed:{},best:{},exams:[],quiz:null}}
+function clean(o){var s=fresh();if(o&&o.v===1){for(var k in s)if(o[k]!=null)s[k]=o[k]}return s}
+var S=fresh();
+try{var raw=localStorage.getItem(KEY);if(raw){try{S=clean(JSON.parse(raw))}catch(e){localStorage.setItem(KEY+".damaged",raw)}}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+
+/* ---------- where you are ---------- */
+function cardState(id){return S.card[id]||{ok:0,box:0,due:""}}
+function learned(id){return cardState(id).box>0}
+function cardsDone(m){return m.cards.filter(function(c){return learned(c.id)}).length}
+function dueCards(){var t=today(),out=[];for(var id in S.card){var s=S.card[id];if(CARD[id]&&s.box>0&&s.due<=t)out.push(CARD[id])}return out}
+function passedCount(){return MODS.filter(function(m){return S.passed[m.id]}).length}
+function currentMod(){return MODS.filter(function(m){return !S.passed[m.id]})[0]||null}
+function quizSize(m){return Math.min(20,Math.max(5,Math.ceil(m.questions.length/2)))}
+function readyRun(){var n=0;for(var i=S.exams.length-1;i>=0&&S.exams[i].score>=SEED.exam.target;i--)n++;return Math.min(3,n)}
+/* the one next thing */
+function nextStep(){
+ if(S.quiz)return{act:"resume",title:"Finish what you started",text:S.quiz.title+", question "+(S.quiz.i+1)+" of "+S.quiz.items.length,btn:"Continue"};
+ var due=dueCards();
+ if(due.length)return{act:"review",title:"Review "+due.length+" card"+(due.length>1?"s":""),text:"From what you already learned. Do this first.",btn:"Start review"};
+ var it=INTRO.filter(function(x){return !S.read[x.id]})[0];
+ if(it)return{act:"lesson",arg:it.id,title:"Read the introduction",text:it.title,btn:"Open"};
+ var m=currentMod();
+ if(m){
+  var head="Module "+m.n+": "+m.title;
+  if(!S.read[m.id])return{act:"lesson",arg:m.id,title:"Read the lesson",text:head,btn:"Open lesson"};
+  if(cardsDone(m)<m.cards.length)return{act:"cards",arg:m.id,title:"Learn the cards",text:head+". "+cardsDone(m)+" of "+m.cards.length+" learned.",btn:"Start cards"};
+  return{act:"quiz",arg:m.id,title:"Pass the module quiz",text:head+". "+quizSize(m)+" questions, "+SEED.rules.modulePassPct+"% to pass.",btn:"Start quiz"}}
+ if(readyRun()<3)return{act:"exam",title:"Take a practice exam",text:SEED.exam.questions+" questions, "+SEED.exam.minutes+" minutes. "+readyRun()+" of 3 in a row at "+SEED.exam.target+" or more.",btn:"Start exam"};
+ return{act:"",title:"Ready",text:"3 practice exams in a row at "+SEED.exam.target+" or more. Sit the exam.",btn:""}}
+/* ---------- screens ---------- */
+var tab="today",view=null,armed=false,msg="",timer=null;
+var ICON={today:'<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>',modules:'<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',backup:'<path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/>'};
+var TABS=[["today","Today"],["modules","Modules"],["backup","Backup"]];
+function bar(p){return '<div class="bar" aria-hidden="true"><i style="width:'+Math.round(Math.max(0,Math.min(100,p)))+'%"></i></div>'}
+function btn(a,v,text,cls){return '<button class="'+(cls||"w")+'" data-a="'+a+'" data-v="'+esc(v||"")+'">'+esc(text)+'</button>'}
+function ring(done,total,size){var r=34,c=2*Math.PI*r,off=c*(1-(total?done/total:0));return '<svg class="ring" width="'+size+'" height="'+size+'" viewBox="0 0 80 80" role="img" aria-label="'+done+' of '+total+' modules passed"><circle class="a" cx="40" cy="40" r="'+r+'"/><circle class="b" cx="40" cy="40" r="'+r+'" transform="rotate(-90 40 40)" stroke-dasharray="'+c.toFixed(1)+'" stroke-dashoffset="'+off.toFixed(1)+'"/></svg>'}
+function md(src){
+ var out=[],list="",tbl=false,th=false;function close(){if(list){out.push("</"+list+">");list=""}}
+ function inl(s){return esc(s).replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/`([^`]+)`/g,"<code>$1</code>")}
+ String(src).split(/\r?\n/).forEach(function(l){var m;
+  if(/^\s*\|.*\|\s*$/.test(l)){var cells=l.trim().replace(/^\||\|$/g,"").split("|").map(function(x){return x.trim()});
+   if(cells.every(function(x){return /^:?-{2,}:?$/.test(x)}))return;
+   close();if(!tbl){tbl=true;th=true;out.push('<div class="tw"><table>')}
+   out.push("<tr>"+cells.map(function(x){return(th?"<th>":"<td>")+inl(x)+(th?"</th>":"</td>")}).join("")+"</tr>");th=false;return}
+  if(tbl){tbl=false;out.push("</table></div>")}
+  if((m=l.match(/^>\s?(.*)/))){close();out.push("<blockquote>"+inl(m[1])+"</blockquote>");return}
+  if((m=l.match(/^(#{1,4})\s+(.*)/))){close();out.push('<h3 class="lh">'+inl(m[2])+"</h3>")}
+  else if((m=l.match(/^\s*([-*]|\d+\.)\s+(.*)/))){var k=/\d/.test(m[1])?"ol":"ul";if(list!==k){close();list=k;out.push("<"+k+">")}out.push("<li>"+inl(m[2])+"</li>")}
+  else if(!l.trim())close();else{close();out.push("<p>"+inl(l)+"</p>")}});
+ close();if(tbl)out.push("</table></div>");return out.join("")}
+function dot(m){return '<span class="dot'+(S.passed[m.id]?' done':m===currentMod()?' on':'')+'" aria-hidden="true">'+(S.passed[m.id]?"&#10003;":m.n)+'</span>'}
+function stateWord(m){return S.passed[m.id]?"Passed":m===currentMod()?"Current":"Not passed"}
+function vToday(){
+ var n=nextStep(),done=passedCount();
+ var h='<p class="eyebrow">'+esc(SEED.title)+'</p><h1>Today</h1><p class="sub">One thing to do next.</p><div class="card hero"><h2>Do this now</h2><div class="big">'+esc(n.title)+'</div><p class="mut">'+esc(n.text)+'</p>'+(n.btn?btn(n.act,n.arg,n.btn):"")+'</div>';
+ h+='<div class="card"><div class="row"><div style="flex:1"><h2>Weekly check</h2><div class="row"><span>Modules passed</span><b>'+done+' of '+MODS.length+'</b></div>';
+ if(S.exams.length)h+='<p class="mut">Practice exams: '+S.exams.slice(-5).map(function(e){return e.score+"/"+e.of}).join(", ")+'</p>';
+ return h+'</div>'+ring(done,MODS.length,72)+'</div></div>'+pace()}
+function pace(){
+ if(!SEED.exam.date)return"";
+ var left=dayNum(SEED.exam.date)-dayNum(today()),h='<div class="card"><h2>Schedule</h2><div class="row"><span>Exam '+esc(nice(SEED.exam.date))+'</span><span class="pill">'+(left>=0?left+" days":"date passed")+'</span></div>';
+ var m=currentMod(),p=m&&SEED.plan.filter(function(x){return x.id===m.id})[0];
+ if(p){var late=dayNum(today())-dayNum(p.end);
+  if(late<=0)h+='<p class="mut">On plan: finish Module '+m.n+' by '+esc(nice(p.end))+'.</p>';
+  else if(late<=SEED.study.spareDays)h+='<p class="note">'+late+' day'+(late>1?"s":"")+' behind. Spare days cover it: '+(SEED.study.spareDays-late)+' left.</p>';
+  else h+='<p class="note"><b>'+late+' days behind.</b> That is more than the '+SEED.study.spareDays+' spare days. Move the exam date.</p>'}
+ return h+'</div>'}
+function vModules(){
+ var h='<p class="eyebrow">'+esc(SEED.title)+'</p><h1>Modules</h1><p class="sub">Pass each module quiz at '+SEED.rules.modulePassPct+'% to unlock the practice exams.</p><div class="list">';
+ INTRO.forEach(function(m){h+='<button class="cell" data-a="lesson" data-v="'+m.id+'"><span class="dot'+(S.read[m.id]?" done":"")+'" aria-hidden="true">'+(S.read[m.id]?"&#10003;":"i")+'</span><span class="txt"><span class="ttl">'+esc(m.title)+'</span><span class="det">Introduction · '+(S.read[m.id]?"Read":"Not read")+'</span></span></button>'});
+ MODS.forEach(function(m){h+='<button class="cell" data-a="module" data-v="'+m.id+'">'+dot(m)+'<span class="txt"><span class="ttl">'+esc(m.title)+'</span><span class="det">'+stateWord(m)+' · cards '+cardsDone(m)+' of '+m.cards.length+'</span></span></button>'});
+ return h+'</div><div class="list"><button class="cell" data-a="exams" data-v=""><span class="txt"><span class="ttl">Practice exams</span><span class="det">'+SEED.exam.questions+' questions, '+SEED.exam.minutes+' minutes</span></span></button></div>'}
+function stepCell(a,m,n,title,det,state,next){return '<button class="cell" data-a="'+a+'" data-v="'+m.id+'"><span class="dot'+(state?' done':next?' on':'')+'" aria-hidden="true">'+(state?"&#10003;":n)+'</span><span class="txt"><span class="ttl">'+title+(next?' <span class="pill on">Next</span>':"")+'</span><span class="det">'+det+'</span></span></button>'}
+function vModule(){
+ var m=MOD[view.id],cur=m===currentMod(),rd=!!S.read[m.id],cd=cardsDone(m)===m.cards.length,qp=!!S.passed[m.id];
+ var nextKey=!cur?"":!rd?"lesson":!cd?"cards":!qp?"quiz":"";
+ return '<button class="back" data-a="tab" data-v="modules">&#8249; Modules</button><p class="eyebrow">Module '+m.n+' · '+stateWord(m)+'</p><h1>'+esc(m.title)+'</h1><p class="sub">Three steps, in this order.</p><div class="list">'
+  +stepCell("lesson",m,1,"Read the lesson","About "+Math.max(2,Math.round(m.lesson.split(/\s+/).length/200))+" minutes",rd,nextKey==="lesson")
+  +stepCell("cards",m,2,"Learn the cards",cardsDone(m)+" of "+m.cards.length+" learned",cd,nextKey==="cards")
+  +stepCell("quiz",m,3,"Pass the module quiz",quizSize(m)+" questions, "+SEED.rules.modulePassPct+"% to pass"+(S.best[m.id]!=null?". Best so far "+S.best[m.id]+"%":""),qp,nextKey==="quiz")+'</div>'}
+function vExams(){
+ var h='<button class="back" data-a="tab" data-v="modules">&#8249; Modules</button><p class="eyebrow">'+esc(SEED.title)+'</p><h1>Practice exams</h1><p class="sub">'+SEED.exam.questions+' questions in '+SEED.exam.minutes+' minutes. Pass mark '+SEED.exam.pass+'. Ready after 3 in a row at '+SEED.exam.target+' or more.</p><div class="card">'+ring(readyRun(),3,72).replace("modules passed","exams in a row")+btn("exam","","Start a practice exam")+'</div>';
+ if(S.exams.length)h+='<div class="list">'+S.exams.slice().reverse().slice(0,10).map(function(e){return '<div class="cell plain"><span class="txt"><span class="ttl">'+e.score+' / '+e.of+'</span><span class="det">'+esc(nice(e.date))+'</span></span><span class="pill'+(e.score>=SEED.exam.target?' done':'')+'">'+(e.score>=SEED.exam.target?"At target":e.score>=SEED.exam.pass?"Pass":"Below pass")+'</span></div>'}).join("")+'</div>';
+ return h}
+function vBackup(){
+ return '<p class="eyebrow">'+esc(SEED.title)+'</p><h1>Backup</h1><p class="sub">Your progress is saved in this browser only.</p><div class="card"><h2>Save your progress</h2><textarea id="bk" rows="4" readonly aria-label="Backup text">'+esc(JSON.stringify(S))+'</textarea>'+btn("copy","","Copy backup")+'</div><div class="card"><h2>Restore</h2><textarea id="imp" rows="4" placeholder="Paste a backup" aria-label="Paste a backup"></textarea>'+btn("restore","",armed?"Tap again to replace progress":"Restore","g w")+'<p class="mut" role="status">'+esc(msg)+'</p></div>'+(SEED.about&&SEED.about.notice?'<div class="card"><h2>About</h2><p class="mut">'+esc(SEED.about.notice)+'</p></div>':"")}
+function vLesson(){
+ var m=MOD[view.id];
+ if(m.intro)return '<button class="back" data-a="tab" data-v="today">&#8249; Today</button><p class="eyebrow">Introduction</p><h1>'+esc(m.title)+'</h1><div class="card lesson">'+md(m.lesson)+'</div>'+btn("read",m.id,"Done reading")
+ return '<button class="back" data-a="module" data-v="'+m.id+'">&#8249; Module '+m.n+'</button><p class="eyebrow">Module '+m.n+' · Lesson</p><h1>'+esc(m.title)+'</h1><div class="card lesson">'+md(m.lesson)+'</div>'+btn("read",m.id,"Done reading. Learn the cards")}
+function renderSide(){
+ var h='<p class="side-t">'+esc(SEED.title)+'</p><div class="side-s">'+ring(passedCount(),MODS.length,36)+'<span>'+passedCount()+' of '+MODS.length+' modules passed</span></div>';
+ var at=(view&&(view.id||view.mod))||(S.quiz&&S.quiz.mod)||"";
+ h+='<button class="si'+(tab==="today"&&!view?" on":"")+'" data-a="tab" data-v="today"><span class="dot" aria-hidden="true">&#8962;</span>Today</button>';
+ INTRO.forEach(function(m){h+='<button class="si'+((view&&view.name==="lesson"&&view.id===m.id)?" on":"")+'" data-a="lesson" data-v="'+m.id+'"><span class="dot'+(S.read[m.id]?" done":"")+'" aria-hidden="true">'+(S.read[m.id]?"&#10003;":"i")+'</span><span>'+esc(m.title)+'</span></button>'});
+ MODS.forEach(function(m){h+='<button class="si'+((tab==="modules"&&at===m.id)?" on":"")+'" data-a="module" data-v="'+m.id+'">'+dot(m)+'<span>'+esc(m.title)+'</span></button>'});
+ h+='<button class="si gap'+(tab==="exams"?" on":"")+'" data-a="exams" data-v=""><span class="dot" aria-hidden="true">&#9201;</span>Practice exams</button><span class="sp"></span><button class="si'+(tab==="backup"?" on":"")+'" data-a="tab" data-v="backup"><span class="dot" aria-hidden="true">&#8681;</span>Backup</button>';
+ $("#side").innerHTML=h}
+/* cards: pick the term for a meaning; graded by the app */
+function cardRound(ids,kind,mod){
+ view={name:"card",kind:kind,mod:mod,queue:shuffle(ids),pick:null,opts:null};dealCard()}
+function dealCard(){
+ var c=CARD[view.queue[0]];if(!c){view={name:"cardsDone",kind:view.kind,mod:view.mod};return}
+ var pool=shuffle(MOD[c.m].cards.filter(function(x){return x.id!==c.id})).slice(0,3);
+ view.opts=shuffle(pool.concat([c])).map(function(x){return x.id});view.pick=null}
+function vCard(){
+ var c=CARD[view.queue[0]];
+ var h='<button class="back" data-a="stop" data-v="">&#8249; Stop</button><p class="eyebrow">'+(view.mod?"Module "+MOD[view.mod].n+" · ":"")+(view.kind==="review"?"Review":"Cards")+' · '+view.queue.length+' to go</p><h1>Which term means this?</h1><div class="card"><div class="big">'+esc(c.meaning)+'</div>';
+ view.opts.forEach(function(id,i){var cls="opt",mk="ABCD".charAt(i);if(view.pick){if(id===c.id){cls+=" right";mk="&#10003;"}else if(id===view.pick){cls+=" wrong";mk="&#10005;"}}
+  h+='<button class="'+cls+'" data-a="cpick" data-v="'+esc(id)+'"><span class="mark" aria-hidden="true">'+mk+'</span><span>'+esc(CARD[id].term)+'</span></button>'});
+ return h+'</div>'+(view.pick?(c.label?'<p class="mut">Source: '+esc(c.label)+'</p>':"")+btn("cnext","","Next"):"")}
+function answerCard(id){
+ if(view.pick)return;var c=CARD[view.queue[0]],ok=id===c.id,s=cardState(c.id);view.pick=id;
+ if(view.kind==="review"){if(ok){s.box=Math.min(GAP.length,s.box+1);s.due=addDays(today(),GAP[s.box-1])}else{s.box=1;s.due=addDays(today(),1)}view.again=false}
+ else{ /* learning: right twice in a row */
+  if(ok){s.ok++;if(s.ok>=2&&!s.box){s.box=1;s.due=addDays(today(),1)}}else s.ok=0;
+  view.again=!s.box}
+ S.card[c.id]=s;save()}
+function vCardsDone(){
+ var n=nextStep();
+ return '<p class="eyebrow">Round complete</p><h1>Done</h1><div class="card hero"><h2>Next</h2><div class="big">'+esc(n.title)+'</div><p class="mut">'+esc(n.text)+'</p>'+(n.btn?btn(n.act,n.arg,n.btn):"")+'</div>'}
+/* quizzes and practice exams */
+function pickQuestions(pool,n){ /* never seen first, then last missed, then the rest */
+ var rank=function(q){var s=S.seen[q.id];return s===undefined?0:s===false?1:2};
+ return shuffle(pool).sort(function(a,b){return rank(a)-rank(b)}).slice(0,n)}
+function examSet(){ /* spread across modules by size of their question banks */
+ var all=Object.keys(QN).length,want=Math.min(SEED.exam.questions,all),out=[],rest=[];
+ MODS.forEach(function(m){var take=Math.floor(want*m.questions.length/all),p=pickQuestions(m.questions,m.questions.length);out=out.concat(p.slice(0,take));rest=rest.concat(p.slice(take))});
+ return shuffle(out.concat(shuffle(rest).slice(0,want-out.length)))}
+function startQuiz(qs,mode,mod,title){
+ S.quiz={mode:mode,mod:mod,title:title,i:0,deadline:mode==="exam"?Date.now()+SEED.exam.minutes*6e4:0,
+  items:qs.map(function(q){return{id:q.id,order:shuffle([0,1,2,3]),pick:null}})};view={name:"quiz"};save()}
+function vQuiz(){
+ var z=S.quiz,it=z.items[z.i],q=QN[it.id],exam=z.mode==="exam";
+ var h='<p class="eyebrow">'+esc(z.title)+' · Question '+(z.i+1)+' of '+z.items.length+(exam?' · <span id="clock"></span>':"")+'</p>'+bar(100*z.i/z.items.length)+'<h1 style="font-size:26px;margin-top:18px">'+esc(q.q)+'</h1><div>';
+ it.order.forEach(function(o,i){var cls="opt",mk="ABCD".charAt(i);
+  if(it.pick!==null){if(exam){if(o===it.pick){cls+=" sel";mk="&#9679;"}}else if(o===q.answer){cls+=" right";mk="&#10003;"}else if(o===it.pick){cls+=" wrong";mk="&#10005;"}}
+  h+='<button class="'+cls+'" data-a="qpick" data-v="'+o+'"><span class="mark" aria-hidden="true">'+mk+'</span><span>'+esc(q.options[o])+'</span></button>'});
+ h+='</div><div role="status">'+(!exam&&it.pick!==null?'<div class="note">'+esc(q.why)+(q.label?'<div class="mut" style="margin-top:6px">Source: '+esc(q.label)+'</div>':"")+'</div>':"")+'</div>';
+ if(it.pick!==null||exam)h+=btn("qnext","",z.i+1<z.items.length?(it.pick===null?"Skip":"Next"):"Finish");
+ if(exam&&z.i>0)h+=btn("qback","","Back","g w");
+ return h+btn("qleave","",armed?"Tap again to leave. This attempt is dropped.":"Leave","g w")}
+function finish(){
+ var z=S.quiz,score=0,missed=[];
+ z.items.forEach(function(it){var q=QN[it.id],ok=it.pick===q.answer;S.seen[q.id]=ok;if(ok)score++;else missed.push({id:q.id,pick:it.pick})});
+ var of=z.items.length,pct=Math.floor(100*score/of),passed;
+ if(z.mode==="module"){passed=pct>=SEED.rules.modulePassPct;S.best[z.mod]=Math.max(S.best[z.mod]||0,pct);if(passed)S.passed[z.mod]=today()}
+ else{passed=score>=SEED.exam.pass;S.exams.push({date:today(),score:score,of:of})}
+ view={name:"result",title:z.title,score:score,of:of,passed:passed,missed:missed,mode:z.mode,mod:z.mod};S.quiz=null;save()}
+function vResult(){
+ var r=view,n=nextStep();
+ var h='<p class="eyebrow">Result</p><h1>'+esc(r.title)+'</h1><div class="card"><div class="t">'+r.score+' / '+r.of+'</div><p style="text-align:center"><span class="pill '+(r.passed?"done":"")+'">'+(r.passed?"Passed":"Not passed")+'</span></p></div>';
+ h+='<div class="card hero"><h2>Next</h2><div class="big">'+esc(r.passed||r.mode!=="module"?n.title:"Study the misses, then take it again")+'</div>'+(r.passed||r.mode!=="module"?'<p class="mut">'+esc(n.text)+'</p>'+(n.btn?btn(n.act,n.arg,n.btn):""):btn("quiz",r.mod,"Take it again"))+'</div>';
+ r.missed.forEach(function(x){var q=QN[x.id];h+='<div class="card"><b>'+esc(q.q)+'</b>'+(x.pick===null?'<p class="mut">Not answered</p>':'<p class="mut">You chose: '+esc(q.options[x.pick])+'</p>')+'<p>Answer: '+esc(q.options[q.answer])+'</p><div class="note">'+esc(q.why)+'</div><p class="mut">Module '+MOD[q.m].n+(q.label?" · Source: "+esc(q.label):"")+'</p></div>'});
+ return h}
+function tick(){
+ if(!S.quiz||!S.quiz.deadline)return;var left=Math.round((S.quiz.deadline-Date.now())/1000);
+ if(left<=0){finish();render();return}
+ var e=$("#clock");if(e)e.textContent=pad(Math.floor(left/60))+":"+pad(left%60)+" left"}
+var lastKey=null;
+function routeKey(){if(view){if(view.name==="module"||view.name==="lesson")return view.name+"/"+view.id;return"play"}return tab}
+function route(){var k=routeKey();if(k===lastKey)return;var first=lastKey===null;lastKey=k;try{history[first?"replaceState":"pushState"]({k:k},"","#/"+k)}catch(e){}}
+window.addEventListener("popstate",function(){
+ var k=(location.hash||"").replace(/^#\//,""),p=k.split("/");armed=false;
+ if(p[0]==="module"&&MOD[p[1]]){tab="modules";view={name:"module",id:p[1]}}
+ else if(p[0]==="lesson"&&MOD[p[1]]){tab=MOD[p[1]].intro?"today":"modules";view={name:"lesson",id:p[1]}}
+ else if(p[0]==="play"&&S.quiz)view={name:"quiz"};
+ else{view=null;tab=({today:1,modules:1,backup:1,exams:1})[p[0]]?p[0]:"today"}
+ lastKey=routeKey();render();window.scrollTo(0,0)});
+function render(){
+ clearInterval(timer);
+ var nt=tab==="exams"?"modules":tab;
+ $("#nav").innerHTML=TABS.map(function(t){return '<button data-a="tab" data-v="'+t[0]+'"'+(nt===t[0]?' class="on" aria-current="page"':"")+'><svg viewBox="0 0 24 24" aria-hidden="true">'+ICON[t[0]]+'</svg><span>'+t[1]+'</span></button>'}).join("");
+ renderSide();
+ var v={lesson:vLesson,card:vCard,cardsDone:vCardsDone,quiz:vQuiz,result:vResult,module:vModule};
+ $("#app").innerHTML=view?v[view.name]():({today:vToday,modules:vModules,backup:vBackup,exams:vExams})[tab]();
+ if(view&&view.name==="quiz"){timer=setInterval(tick,1000);tick()}
+ route()}
+
+/* ---------- actions ---------- */
+function act(a,v){
+ var was=armed;armed=false;
+ if(a==="tab"){tab=v;view=null;msg=""}
+ else if(a==="module"){tab="modules";view={name:"module",id:v}}
+ else if(a==="exams"){tab="exams";view=null}
+ else if(a==="lesson")view={name:"lesson",id:v};
+ else if(a==="read"){S.read[v]=today();save();if(MOD[v].intro){tab="today";view=null;render();window.scrollTo(0,0);return}act("cards",v);return}
+ else if(a==="cards"){var m=MOD[v],todo=m.cards.filter(function(c){return !learned(c.id)});cardRound((todo.length?todo:m.cards).map(function(c){return c.id}),todo.length?"learn":"practice",v)}
+ else if(a==="review")cardRound(dueCards().map(function(c){return c.id}),"review","");
+ else if(a==="cpick")answerCard(v);
+ else if(a==="cnext"){if(!view.pick)return;var id=view.queue.shift();if(view.again)view.queue.splice(Math.min(3,view.queue.length),0,id);view.again=false;dealCard()}
+ else if(a==="stop")view=view&&view.mod?{name:"module",id:view.mod}:null;
+ else if(a==="quiz"){if(S.quiz){view={name:"quiz"}}else{var q=MOD[v];startQuiz(pickQuestions(q.questions,quizSize(q)),"module",v,"Module "+q.n+" quiz")}}
+ else if(a==="exam"){if(S.quiz){view={name:"quiz"}}else startQuiz(examSet(),"exam","","Practice exam")}
+ else if(a==="resume")view={name:"quiz"};
+ else if(a==="qpick"){var it=S.quiz.items[S.quiz.i];if(S.quiz.mode==="exam"||it.pick===null){it.pick=+v;save()}}
+ else if(a==="qnext"){if(S.quiz.i+1<S.quiz.items.length){S.quiz.i++;save()}else finish()}
+ else if(a==="qback"){if(S.quiz.i>0){S.quiz.i--;save()}}
+ else if(a==="qleave"){if(was){S.quiz=null;view=null;save()}else armed=true}
+ else if(a==="copy"){var t=$("#bk");t.select();try{document.execCommand("copy")}catch(e){}if(navigator.clipboard)navigator.clipboard.writeText(t.value).catch(function(){});return}
+ else if(a==="restore"){var raw=$("#imp").value.trim(),o=null;try{o=JSON.parse(raw)}catch(e){}
+  if(!o||o.v!==1||!o.card){msg="That is not a backup from this app.";render();return}
+  if(!was){armed=true;msg="";render();$("#imp").value=raw;return}
+  S=clean(o);save();msg="Restored."}
+ render();window.scrollTo(0,0)}
+document.addEventListener("click",function(e){var b=e.target.closest("[data-a]");if(b)act(b.getAttribute("data-a"),b.getAttribute("data-v"))});
+render();
+if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(function(){});
+if("serviceWorker" in navigator&&location.protocol.indexOf("http")===0)navigator.serviceWorker.register("sw.js").catch(function(){});
+</script></body></html>
