@@ -1,5 +1,5 @@
 {
- "lesson": "## Management practices\nA **management practice** is an organizational capability for doing a type of work. It combines processes, roles, tools, knowledge and skills, so it is broader than a process. Practices let the organization actually run the value chain activities.\n\nExamples of how practices support activities:\n| Activity | Practices that support it |\n|---|---|\n| Discover | relationship management, service desk, service request management |\n| Design | service design, architecture management |\n| Acquire / Build | supplier management, software development, resource management |\n| Transition | change enablement, release management |\n| Operate / Deliver | monitoring and event management, service level management, capacity and availability management |\n| Support | incident management, problem management |\n\nOne activity can use many practices, and one practice can serve many activities.\n\n## The two practice groups\nV5 groups practices into **two groups**: general management practices and product and service management practices. (ITIL 4 had three groups; do not mix them.)\n\n**General management practices (extra detail, not in the syllabus):** strategy management, portfolio management, risk management, workforce and talent management, architecture management, knowledge management, organizational change management, continual improvement, measurement and reporting, project management, relationship management, supplier management.\n\n**Product and service management practices (extra detail, not in the syllabus):** incident, problem, change enablement, service request, service level, monitoring and event, service desk, service configuration, release, deployment, infrastructure and platform, software development and management, availability, business analysis, capacity and performance, information security, IT asset, service catalogue, service continuity, service design, service financial, service validation and testing.\n\nThe full name lists are extra detail and not required. For the exam, be sure of the two group names and what a practice is.\n\n## Practice guides\nEach practice has a **practice guide** with a consistent structure: purpose, key concepts, activities, roles, performance considerations. Benefits: consistent, practical and adaptable guidance; better measurement; alignment with business goals; flexible adoption to fit context and maturity.\n\nThree practice purposes to know now:\n- **Incident management**: limit the harm caused by incidents by getting normal service back as fast as possible.\n- **Problem management**: cut how often incidents happen and how much they hurt, by finding their actual and possible causes and managing workarounds and known errors.\n- **Change enablement**: make sure risks are assessed, authorize changes, and manage a change schedule to maximize successful changes.\n\n## Metrics and critical success factors\n| Term | What it is | Question it answers |\n|---|---|---|\n| **Critical success factor (CSF)** | A necessary condition for success | What must we achieve to succeed? |\n| **Metric** | Something you measure or calculate, then watch or report, so you can manage and improve | Are we achieving it? |\n\nCSF first, then metrics to check it. Example: CSF for incident management is restoring service quickly with minimal user impact. Metric is average resolution time.\n\nRelated terms:\n- **Practice success factor (PSF)**: defines what success looks like for a practice.\n- Metrics are linked to value chain activities, for example resolution time for support or deployment success rate for transition. Value stream metrics include lead time, cycle time and throughput.\n- **Outcome-based measurement** matters more in V5. Uptime alone is not enough; also measure productivity, satisfaction and adoption.\n\n### Key success metrics of the value chain activities\nEach value chain activity is judged by measures that fit its job. Learn the pattern, not exact numbers.\n| Activity | What its metrics look at | Examples |\n|---|---|---|\n| **Discover** | How well needs, stakeholder feedback and opportunities are identified | Quality of requirements captured, stakeholder feedback, opportunities recognized |\n| **Design** and **Transition** | Quality and control of what is designed and released | Release frequency, deployment success rate, defect detection |\n| **Acquire** and **Build** | Productivity and reliability of creating components | Development productivity, integration reliability, delivery against timelines |\n| **Operate**, **Deliver** and **Support** | Stability and service performance | Incident resolution time, service availability, operational stability |\n| **Improvement** (embedded in all) | Whether improvements are made and work | Number of improvement initiatives and their effect on performance |\n\nNote the flow versus outcome split: flow metrics (lead time, cycle time, throughput) show how efficiently work moves, and outcome and experience measures (satisfaction, adoption) show whether it produced value. The syllabus asks you to understand these measures (4.4.11).\n\n## Incidents, events, requests and problems\n| Term | Plain words |\n|---|---|\n| **Event** | Any change of state that matters for managing a service or other configuration item |\n| **Incident** | An unplanned break in a service, or a drop in its quality |\n| **Service request** | A request from a user, or someone acting for them, that starts a service action already agreed as a normal part of delivering the service |\n| **Problem** | Something that causes, or could cause, one or more **incidents**. (Problem management aims to cut how often incidents happen and how much they hurt, by finding their actual and possible causes and managing workarounds and known errors) |\n| **Known error** | A problem whose cause has been analysed but that is not yet resolved. (A workaround can reduce impact but is not part of the definition) |\n| **Error** | A fault or weakness that can lead to incidents |\n| **Disaster** | A sudden, unplanned event with serious damage or loss, after which the organization cannot run its critical business functions for a set minimum time. (Disaster recovery plans cover recovering and returning to the pre-disaster condition) |\n\nHow they relate:\n- **Monitoring and event management** observes changes of state (events).\n- An unplanned **incident** is handled by **incident management**: restore normal service quickly.\n- **Problem management** works on the causes, so incidents happen less often and hurt less.\n- **Resilience** means redundancy, failover, backup and recovery.\n\nError, problem and known error are **not three mandatory stages**. They are related terms. For the exam, the syllabus asks you to define them at level 1. The syllabus (4.4.10) also asks you to distinguish a problem, an error and a known error. The Master Glossary defines error, known error, problem and disaster, so those rows are official wording.",
+ "lesson": "## Management practices\nA **management practice** is an organizational capability for doing a type of work. It combines processes, roles, tools, knowledge and skills, so it is broader than a process. Practices let the organization actually run the value chain activities.\n\nExamples of how practices support activities:\n| Activity | Practices that support it |\n|---|---|\n| Discover | relationship management, service desk, service request management |\n| Design | service design, architecture management |\n| Acquire / Build | supplier management, software development, resource management |\n| Transition | change enablement, release management |\n| Operate / Deliver | monitoring and event management, service level management, capacity and availability management |\n| Support | incident management, problem management |\n\nOne activity can use many practices, and one practice can serve many activities.\n\n## The two practice groups\nV5 groups practices into **two groups**: general management practices and product and service management practices. (ITIL 4 had three groups; do not mix them.)\n\n**General management practices (extra detail, not in the syllabus):** strategy management, portfolio management, risk management, workforce and talent management, architecture management, knowledge management, organizational change management, continual improvement, measurement and reporting, project management, relationship management, supplier management.\n\n**Product and service management practices (extra detail, not in the syllabus):** incident, problem, change enablement, service request, service level, monitoring and event, service desk, service configuration, release, deployment, infrastructure and platform, software development and management, availability, business analysis, capacity and performance, information security, IT asset, service catalog, service continuity, service design, service financial, service validation and testing.\n\nThe full name lists are extra detail and not required. For the exam, be sure of the two group names and what a practice is.\n\n## Practice guides\nEach practice has a **practice guide** with a consistent structure: purpose, key concepts, activities, roles, performance considerations. Benefits: consistent, practical and adaptable guidance; better measurement; alignment with business goals; flexible adoption to fit context and maturity.\n\nThree practice purposes to know now:\n- **Incident management**: limit the harm caused by incidents by getting normal service back as fast as possible.\n- **Problem management**: cut how often incidents happen and how much they hurt, by finding their actual and possible causes and managing workarounds and known errors.\n- **Change enablement**: assess risks, authorize changes and manage a change schedule so that more changes succeed.\n\n## Metrics and critical success factors\n| Term | What it is | Question it answers |\n|---|---|---|\n| **Critical success factor (CSF)** | A necessary condition for success | What must we achieve to succeed? |\n| **Metric** | Something you measure or calculate, then watch or report, so you can manage and improve | Are we achieving it? |\n\nCSF first, then metrics to check it. Example: CSF for incident management is restoring service quickly with minimal user impact. Metric is average resolution time.\n\nRelated terms:\n- **Practice success factor (PSF)**: defines what success looks like for a practice.\n- Metrics are linked to value chain activities, for example resolution time for support or deployment success rate for transition. Value stream metrics include lead time, cycle time and throughput.\n- **Outcome-based measurement** matters more in V5. Uptime alone is not enough; also measure productivity, satisfaction and adoption.\n\n### Key success metrics of the value chain activities\nEach value chain activity is judged by measures that fit its job. Learn the pattern, not exact numbers.\n| Activity | What its metrics look at | Examples |\n|---|---|---|\n| **Discover** | How well needs, stakeholder feedback and opportunities are identified | Quality of requirements captured, stakeholder feedback, opportunities recognized |\n| **Design** and **Transition** | Quality and control of what is designed and released | Release frequency, deployment success rate, defect detection |\n| **Acquire** and **Build** | Productivity and reliability of creating components | Development productivity, integration reliability, delivery against timelines |\n| **Operate**, **Deliver** and **Support** | Stability and service performance | Incident resolution time, service availability, operational stability |\n| **Improvement** (embedded in all) | Whether improvements are made and work | Number of improvement initiatives and their effect on performance |\n\nNote the flow versus outcome split: flow metrics (lead time, cycle time, throughput) show how efficiently work moves, and outcome and experience measures (satisfaction, adoption) show whether it produced value. The syllabus asks you to understand these measures (4.4.11).\n\n## Incidents, events, requests and problems\n| Term | Plain words |\n|---|---|\n| **Event** | Any change of state that matters for managing a service or other configuration item |\n| **Incident** | An unplanned break in a service, or a drop in its quality |\n| **Service request** | A request from a user, or someone acting for them, that starts a service action already agreed as a normal part of delivering the service |\n| **Problem** | Something that causes, or could cause, one or more **incidents**. (Problem management aims to cut how often incidents happen and how much they hurt, by finding their actual and possible causes and managing workarounds and known errors) |\n| **Known error** | A problem whose cause has been analyzed but that is not yet resolved. (A workaround can reduce impact but is not part of the definition) |\n| **Error** | A fault or weakness that can lead to incidents |\n| **Disaster** | A sudden, unplanned event with serious damage or loss, after which the organization cannot run its critical business functions for a set minimum time. (Disaster recovery plans cover recovering and returning to the pre-disaster condition) |\n\nHow they relate:\n- **Monitoring and event management** observes changes of state (events).\n- An unplanned **incident** is handled by **incident management**: restore normal service quickly.\n- **Problem management** works on the causes, so incidents happen less often and hurt less.\n- **Resilience** means redundancy, failover, backup and recovery.\n\nError, problem and known error are **not three mandatory stages**. They are related terms. The syllabus asks you to define them (level 1) and to tell a problem, an error and a known error apart (level 2, criterion 4.4.10).",
  "cards": [
   {
    "id": "M4-c01",
@@ -40,7 +40,7 @@
   {
    "id": "M4-c04",
    "term": "Disaster",
-   "meaning": "A sudden, unplanned event that causes great damage or serious loss, so critical business functions can't be provided for a predetermined minimum period.",
+   "meaning": "A sudden, unplanned event that causes great damage or serious loss, so critical business functions cannot be provided for a predetermined minimum period.",
    "group": "Things that happen",
    "source": {
     "file": "syllabus.pdf",
@@ -76,7 +76,7 @@
   {
    "id": "M4-c07",
    "term": "Known error",
-   "meaning": "A problem whose cause has been analysed but that is not yet resolved.",
+   "meaning": "A problem whose cause has been analyzed but that is not yet resolved.",
    "group": "Problems and errors",
    "source": {
     "file": "syllabus.pdf",
@@ -88,7 +88,7 @@
   {
    "id": "M4-c08",
    "term": "Management practice",
-   "meaning": "An organizational capability for a defined purpose. The guide's Appendix B gives a purpose for each practice, for example incident management and change enablement.",
+   "meaning": "An organizational capability set up for a defined purpose, such as restoring service (incident management) or controlling changes (change enablement).",
    "group": "Practices",
    "source": {
     "file": "syllabus.pdf",
@@ -185,7 +185,7 @@
     "Any change of state that matters for managing a service or other item",
     "An unplanned interruption to a service, or a drop in its quality",
     "Something that causes, or could cause, one or more incidents",
-    "A problem whose cause has been analysed but that is not yet resolved"
+    "A problem whose cause has been analyzed but that is not yet resolved"
    ],
    "answer": 0,
    "why": "Event: Any change of state that matters for managing a service or other item.",
@@ -224,7 +224,7 @@
     "Any change of state that matters for managing a service or other item"
    ],
    "answer": 0,
-   "why": "Disaster: A sudden, unplanned event that causes great damage or serious loss, so critical business functions can't be provided for a predetermined minimum period.",
+   "why": "Disaster: A sudden, unplanned event that causes great damage or serious loss, so critical business functions cannot be provided for a predetermined minimum period.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "4.4.8",
@@ -238,7 +238,7 @@
    "options": [
     "Something that causes, or could cause, one or more incidents",
     "An unplanned interruption to a service, or a drop in its quality",
-    "A problem whose cause has been analysed but that is not yet resolved",
+    "A problem whose cause has been analyzed but that is not yet resolved",
     "Any change of state that matters for managing a service or other item"
    ],
    "answer": 0,
@@ -272,13 +272,13 @@
    "id": "S088",
    "q": "Which describes a known error?",
    "options": [
-    "A problem whose cause has been analysed but that is not yet resolved",
+    "A problem whose cause has been analyzed but that is not yet resolved",
     "Something that causes, or could cause, one or more incidents",
     "A fault or weakness that can lead to incidents",
     "An unplanned interruption to a service, or a drop in its quality"
    ],
    "answer": 0,
-   "why": "Known error: A problem whose cause has been analysed but that is not yet resolved.",
+   "why": "Known error: A problem whose cause has been analyzed but that is not yet resolved.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "4.4.8",
@@ -445,7 +445,7 @@
   },
   {
    "id": "N401",
-   "q": "A team has worked out why a shared print queue keeps stalling, but the permanent repair is not ready yet. What is the stalling called at this stage?",
+   "q": "A team has worked out why a shared print queue keeps stalling, but the permanent repair is not ready yet. What is the analyzed problem called at this stage?",
    "options": [
     "A known error",
     "A service request",
@@ -453,7 +453,7 @@
     "A release"
    ],
    "answer": 0,
-   "why": "A known error is a problem that has been analysed but not yet resolved.",
+   "why": "A known error is a problem that has been analyzed but not yet resolved.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "4.4.10",
@@ -571,7 +571,7 @@
   },
   {
    "id": "N408",
-   "q": "A fire makes the main data centre unusable, so critical business functions cannot run for longer than the agreed minimum time. What is this?",
+   "q": "A fire makes the main data center unusable, so critical business functions cannot run for longer than the agreed minimum time. What is this?",
    "options": [
     "An incident",
     "A disaster",

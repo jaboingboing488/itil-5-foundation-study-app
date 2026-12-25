@@ -23,8 +23,9 @@
   "public": true,
   "url": "https://jaboingboing488.github.io/itil-5-foundation-study-app/",
   "brand": "ITIL 5 Foundation",
-  "headline": "Pass ITIL 5 Foundation with a clear plan.",
-  "repo": "https://github.com/jaboingboing488/itil-5-foundation-study-app"
+  "headline": "Prepare for ITIL 5 Foundation with a clear plan.",
+  "repo": "https://github.com/jaboingboing488/itil-5-foundation-study-app",
+  "shortName": "ITIL 5 Study"
  },
  "modules": [
   {

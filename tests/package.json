@@ -1,1 +1,11 @@
-{"name":"study-app-template-tests","private":true,"scripts":{"test":"python test.py"},"dependencies":{"playwright-core":"^1.65.1"}}
+{
+  "name": "study-app-template-tests",
+  "private": true,
+  "scripts": {
+    "test": "python test.py"
+  },
+  "dependencies": {
+    "axe-core": "^4.10.0",
+    "playwright-core": "^1.65.1"
+  }
+}

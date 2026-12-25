@@ -1,5 +1,5 @@
 {
- "lesson": "## The big idea\nOrganizations use products and services to get **value**. Value is how beneficial, useful and important something is to the person judging it, so it depends on who is judging. It is not made by the provider alone. The provider and the consumer **co-create** it: the provider supplies the capability, the consumer uses it well in their own setting.\n\nExample from work: a ticketing tool gives value only when people file and resolve tickets in it.\n\n## Product, service, and their digital versions\n| Term | Plain words |\n|---|---|\n| Product | A set of an organization's resources arranged to offer value to a consumer |\n| Service | A way to enable value by helping consumers reach the outcomes they want, without the consumer having to manage the specific **costs and risks** |\n| Digital product | A product built on digital technology and design |\n| Digital service | A service that depends wholly or mostly on digital products |\n\nChain to remember: technology resources, then digital products, then service offerings, then digital services, then customer outcomes. A mobile banking app is the product. Making payments through it is the service.\n\n**Digital product and service management (DPSM)** is the capability of managing both together across their whole life: idea, build, run, improve.\n\n## What a service offering contains\nA **service offering** is a formal write-up of one or more services for a target group of consumers. It is made of three things:\n- **Goods**: things handed over to the consumer, who then owns and manages them (a laptop, a licence)\n- **Access to resources**: the consumer uses something the provider keeps owning and running (cloud storage, a hosted platform)\n- **Service actions**: work the provider does, or provider and consumer do together (monitoring, support, upgrades)\n\nThe syllabus (v5.1) lists only service offering, service actions, transfer of goods and access to resources, so learn those.\n\n## Output vs outcome\n- **Output**: a deliverable that an activity or service produces. It can be tangible or intangible. It is what you made.\n- **Outcome**: the result a stakeholder gets because of one or more outputs. It is what changed for them.\n\nOnline banking: outputs are login, balance display, payments working. Outcomes are the customer managing money more easily and making better decisions.\n\nHow to tell them apart in a question: if it counts something the provider produced (incidents closed, releases shipped, uptime), it is an output. If it describes a benefit for the consumer (faster decisions, higher productivity), it is an outcome.\n\n## Cost and risk\n- **Cost**: money spent on an activity or resource.\n- **Risk**: something that might happen and cause damage or loss, or get in the way of reaching an objective.\n\nA service moves some of both to the provider. The consumer still carries some: subscription fees, training, how the data is used. Clear agreements say who carries what. This is often called shared responsibility: for example the provider secures the platform and the consumer manages who has access.\n\n## Utility and warranty (and sustainability)\n| | Question it answers | Short form | Covers |\n|---|---|---|---|\n| **Utility** | What does it do? | Fit for purpose | The functionality that meets a need |\n| **Warranty** | How well does it perform? | Fit for use | Availability, capacity, continuity, security |\n\nA service needs both. A payment system with all the features (utility) and frequent outages (no warranty) delivers no value.\n\n**Sustainability** is assurance that the product or service keeps meeting its requirements for looking after the environment, social progress and economic growth. In V5 it sits next to utility and warranty as something to balance.\n\n## UX and CX\n- **User experience (UX)**: how a user experiences the interaction with the product or service (usability, accessibility, responsiveness).\n- **Customer experience (CX)**: the customer's overall perception across every touchpoint: portal, support, communication, reliability.\n\nUX is part of CX, and bad UX can drag CX down even when the service works.\n\n## People and roles\n- **Organization**: a person or group with its own functions, responsibilities, authorities and relationships, working toward its objectives\n- **Service provider**: the organization responsible for delivering services and supporting them\n- **Service consumer**: the organization that procures and uses services\n- **Digital product vendor**: the organization that creates and continually improves digital products and related service offerings\n\nInside the consumer organization:\n| Role | Does |\n|---|---|\n| **Customer** | Defines the requirements and is responsible for the outcomes |\n| **User** | Uses the service |\n| **Sponsor** | Authorizes the budget |\n\n### The role of each organization in a service relationship\n| Organization | Its role |\n|---|---|\n| **Service provider** | Responsible for delivering services and supporting them: designs, builds, operates and maintains the products and resources that make the service possible, keeps it reliable and secure, monitors performance, and provides support. It can be internal (an IT department serving the business) or external (a third-party supplier) |\n| **Service consumer** | The organization that procures and uses the services to reach its own outcomes. It is a collective term: the customer, the user and the sponsor all sit inside the consumer organization |\n| **Digital product vendor** | Creates and continually improves digital products and related service offerings that others build services on |\n\nOne person or team can hold several roles, and an organization can be a provider to one party and a consumer of another. Example: an executive is the sponsor, a department manager the customer, and the employees the users.\n\n## Types of service relationship\nLearn these three for the exam:\n| Type | Interaction level |\n|---|---|\n| **Basic** | Limited: the provider delivers, the consumer uses it, little joint activity |\n| **Cooperative** | They coordinate and share information, and work together to improve outcomes |\n| **Collaborative** | Deeper: they jointly plan, improve and co-create value |\n\nThe chapter text uses \"types\" for other things (internal, external, platform, provisioning, consumption). Do not mix those up with these three.\n\n## Service journey (extra detail, not in the syllabus)\nThe **service journey** is all the activities and interactions of the organizations in a service relationship, as each fulfils its role. Some study guides split it into seven stages (explore, engage, offer, agree, onboard, co-create, reflect) that can overlap and loop. The syllabus (v5.1) only asks you to define the service journey, so do not memorize the stages for the exam.\n\n## Service quality, service level and SLA\n- **Service quality**: how well a service's characteristics satisfy stated and implied needs\n- **Service level**: a set of metrics for the expected or achieved quality\n- **SLA**: a documented agreement between provider and customer naming the services and the agreed level of each. Typical content: availability target, performance, support response time, resolution time, security requirements.",
+ "lesson": "## The big idea\nOrganizations use products and services to get **value**. Value is how beneficial, useful and important something is to the person judging it, so it depends on who is judging. It is not made by the provider alone. The provider and the consumer **co-create** it: the provider supplies the capability, the consumer uses it well in their own setting.\n\nExample from work: a ticketing tool gives value only when people file and resolve tickets in it.\n\n## Product, service, and their digital versions\n| Term | Plain words |\n|---|---|\n| Product | A set of an organization's resources arranged to offer value to a consumer |\n| Service | A way to enable value by helping consumers reach the outcomes they want, without the consumer having to manage the specific **costs and risks** |\n| Digital product | A product built on digital technology and design |\n| Digital service | A service that depends wholly or mostly on digital products |\n\nChain to remember: technology resources, then digital products, then service offerings, then digital services, then customer outcomes. A mobile banking app is the product. Making payments through it is the service.\n\n**Digital product and service management (DPSM)** is the capability of managing both together across their whole life: idea, build, run, improve.\n\n## What a service offering contains\nA **service offering** is a formal write-up of one or more services for a target group of consumers. It is made of three things:\n- **Goods**: things handed over to the consumer, who then owns and manages them (a laptop, a license)\n- **Access to resources**: the consumer uses something the provider keeps owning and running (cloud storage, a hosted platform)\n- **Service actions**: work the provider does, or provider and consumer do together (monitoring, support, upgrades)\n\nThe syllabus (v5.1) lists only service offering, service actions, transfer of goods and access to resources, so learn those.\n\n## Output vs outcome\n- **Output**: a deliverable that an activity or service produces. It can be tangible or intangible. It is what you made.\n- **Outcome**: the result a stakeholder gets because of one or more outputs. It is what changed for them.\n\nOnline banking: outputs are login, balance display, payments working. Outcomes are the customer managing money more easily and making better decisions.\n\nHow to tell them apart in a question: if it counts something the provider produced (incidents closed, releases shipped, uptime), it is an output. If it describes a benefit for the consumer (faster decisions, higher productivity), it is an outcome.\n\n## Cost and risk\n- **Cost**: money spent on an activity or resource.\n- **Risk**: something that might happen and cause damage or loss, or get in the way of reaching an objective.\n\nA service moves some of both to the provider. The consumer still carries some: subscription fees, training, how the data is used. Clear agreements say who carries what. This is often called shared responsibility: for example the provider secures the platform and the consumer manages who has access.\n\n## Utility and warranty (and sustainability)\n| | Question it answers | Short form | Covers |\n|---|---|---|---|\n| **Utility** | What does it do? | Fit for purpose | The functionality that meets a need |\n| **Warranty** | How well does it perform? | Fit for use | Availability, capacity, continuity, security |\n\nA service needs both. A payment system with all the features (utility) and frequent outages (no warranty) delivers no value.\n\n**Sustainability** is assurance that the product or service keeps meeting its requirements for looking after the environment, social progress and economic growth. In V5 it sits next to utility and warranty as something to balance.\n\n## UX and CX\n- **User experience (UX)**: how a user experiences the interaction with the product or service (usability, accessibility, responsiveness).\n- **Customer experience (CX)**: the customer's overall perception across every touchpoint: portal, support, communication, reliability.\n\nUX is part of CX, and bad UX can drag CX down even when the service works.\n\n## People and roles\n- **Organization**: a person or group with its own functions, responsibilities, authorities and relationships, working toward its objectives\n- **Service provider**: the organization responsible for delivering services and supporting them\n- **Service consumer**: the organization that procures and uses services\n- **Digital product vendor**: the organization that creates and continually improves digital products and related service offerings\n\nInside the consumer organization:\n| Role | Does |\n|---|---|\n| **Customer** | Defines the requirements and is responsible for the outcomes |\n| **User** | Uses the service |\n| **Sponsor** | Authorizes the budget |\n\n### The role of each organization in a service relationship\n| Organization | Its role |\n|---|---|\n| **Service provider** | Responsible for delivering services and supporting them: designs, builds, operates and maintains the products and resources that make the service possible, keeps it reliable and secure, monitors performance, and provides support. It can be internal (an IT department serving the business) or external (a third-party supplier) |\n| **Service consumer** | The organization that procures and uses the services to reach its own outcomes. It is a collective term: the customer, the user and the sponsor all sit inside the consumer organization |\n| **Digital product vendor** | Creates and continually improves digital products and related service offerings that others build services on |\n\nOne person or team can hold several roles, and an organization can be a provider to one party and a consumer of another. Example: an executive is the sponsor, a department manager the customer, and the employees the users.\n\n## Types of service relationship\nLearn these three for the exam:\n| Type | Interaction level |\n|---|---|\n| **Basic** | Limited: the provider delivers, the consumer uses it, little joint activity |\n| **Cooperative** | They coordinate and share information, and work together to improve outcomes |\n| **Collaborative** | Deeper: they jointly plan, improve and co-create value |\n\nDo not confuse these three types with other uses of the word, such as internal or external providers.\n\n## Service journey (extra detail, not in the syllabus)\nThe **service journey** is all the activities and interactions of the organizations in a service relationship, as each fulfills its role. Some study guides split it into seven stages (explore, engage, offer, agree, onboard, co-create, reflect) that can overlap and loop. The syllabus (v5.1) only asks you to define the service journey, so do not memorize the stages for the exam.\n\n## Service quality, service level and SLA\n- **Service quality**: how well a service's characteristics satisfy stated and implied needs\n- **Service level**: a set of metrics for the expected or achieved quality\n- **SLA**: a documented agreement between provider and customer naming the services and the agreed level of each. Typical content: availability target, performance, support response time, resolution time, security requirements.",
  "cards": [
   {
    "id": "M1-c01",
@@ -75,7 +75,7 @@
   },
   {
    "id": "M1-c08",
-   "term": "Good",
+   "term": "Goods",
    "meaning": "Tangible resources passed from provider to consumer, with ownership and the related rights and responsibilities.",
    "group": "Qualities of a service",
    "source": {
@@ -160,7 +160,7 @@
   {
    "id": "M1-c15",
    "term": "Transfer of goods",
-   "meaning": "One part of a service offering: goods are handed over to the consumer, who then owns and manages them (a laptop, a licence).",
+   "meaning": "One part of a service offering: goods are handed over to the consumer, who then owns and manages them (a laptop, a license).",
    "group": "Service offerings",
    "source": {
     "file": "syllabus.pdf",
@@ -340,7 +340,7 @@
   {
    "id": "M1-c30",
    "term": "Service journey",
-   "meaning": "All the activities and interactions of the organizations in a service relationship, as each fulfils its role.",
+   "meaning": "All the activities and interactions of the organizations in a service relationship, as each fulfills its role.",
    "group": "Relationships and journey",
    "source": {
     "file": "syllabus.pdf",
@@ -487,7 +487,7 @@
     "They mean the same thing"
    ],
    "answer": 0,
-   "why": "Outcome: A result for a stakeholder that one or more outputs help achieve. What the output makes happen.",
+   "why": "An output is what an activity produces. An outcome is the result for a stakeholder that one or more outputs help achieve.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "1.3.3",
@@ -559,7 +559,7 @@
     "3 and 4"
    ],
    "answer": 1,
-   "why": "Service consumer: The organization responsible for procuring and using services.",
+   "why": "The consumer organization contains three roles: customer, user and sponsor. An auditor and an architect are not roles in it.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "1.4.1",
@@ -577,7 +577,7 @@
     "How well the features of a service satisfy stated and implied needs"
    ],
    "answer": 2,
-   "why": "Product: What an organization builds from its resources so that a consumer can get value from it.",
+   "why": "Utility is what the product or service does, its functionality (fit for purpose). Warranty covers how well it performs (fit for use).",
    "source": {
     "file": "syllabus.pdf",
     "ref": "1.1.2",
@@ -765,12 +765,12 @@
    "q": "A service helps consumers reach the outcomes they want without having to manage particular ______ themselves.",
    "options": [
     "costs and risks",
-    "tools and licences",
+    "tools and licenses",
     "suppliers and contracts",
     "skills and roles"
    ],
    "answer": 0,
-   "why": "That is the idea of value co-creation: the provider carries specific costs and risks so the consumer does not have to.",
+   "why": "That is what makes it a service: the provider carries specific costs and risks so the consumer does not have to.",
    "source": {
     "file": "glossary.pdf",
     "ref": "costs and risks",
@@ -950,7 +950,7 @@
   },
   {
    "id": "U014",
-   "q": "Utility is often summarised as fit for purpose; warranty is often summarised as fit for ______.",
+   "q": "Utility is often summarized as fit for purpose; warranty is often summarized as fit for ______.",
    "options": [
     "use",
     "design",
@@ -958,7 +958,7 @@
     "value"
    ],
    "answer": 0,
-   "why": "Utility: What the product or service does: the functionality that meets a need (fit for purpose).",
+   "why": "Utility is fit for purpose, meaning what it does. Warranty is fit for use, meaning how well it performs.",
    "independent": true
   },
   {
@@ -1118,7 +1118,7 @@
   },
   {
    "id": "N103",
-   "q": "A provider moves its data centres to renewable power and cuts paper use so the service keeps meeting environmental and social expectations. Which concept is this?",
+   "q": "A provider moves its data centers to renewable power and cuts paper use so the service keeps meeting environmental and social expectations. Which concept is this?",
    "options": [
     "Utility",
     "Warranty",

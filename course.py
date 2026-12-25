@@ -334,6 +334,19 @@ def schedule(c):
     return plan
 
 
+def extra_meta(c):
+    """Canonical address, social preview image and site name, when the course has a public address."""
+    ab = c["about"]; url = (ab.get("url") or "").strip()
+    brand = html.escape(ab.get("brand") or c["title"], quote=True)
+    out = f'<meta property="og:site_name" content="{brand}"><meta name="application-name" content="{brand}">'
+    if url and ab.get("public"):
+        u = html.escape(url if url.endswith("/") else url + "/", quote=True)
+        out += (f'<link rel="canonical" href="{u}"><meta property="og:url" content="{u}">'
+                f'<meta property="og:image" content="{u}icon-512.png"><meta property="og:image:alt" content="{brand} logo">'
+                '<meta name="twitter:card" content="summary">')
+    return out
+
+
 def render(c):
     seed = {k: c[k] for k in ("id", "title", "exam", "study", "rules")}
     seed["plan"] = schedule(c)
@@ -353,7 +366,7 @@ def render(c):
     ab = c["about"]
     desc = html.escape(ab.get("description") or c["title"], quote=True)
     page = page.replace("__ROBOTS__", "" if ab.get("public") else '<meta name="robots" content="noindex">')
-    page = page.replace("__DESC__", f'<meta name="description" content="{desc}"><meta property="og:title" content="{html.escape(c["title"], quote=True)}"><meta property="og:description" content="{desc}"><meta property="og:type" content="website">')
+    page = page.replace("__DESC__", f'<meta name="description" content="{desc}"><meta property="og:title" content="{html.escape(c["title"], quote=True)}"><meta property="og:description" content="{desc}"><meta property="og:type" content="website">' + extra_meta(c))
     page = page.replace("__TITLE__", html.escape(c["title"])).replace("__SEED__", blob)
     return page, seed
 
@@ -413,16 +426,28 @@ def build(name, structure=False):
     (dist / "index.html").write_text(page, encoding="utf-8")
     for icon in ("icon-192.png", "icon-512.png", "apple-touch-icon.png"):
         shutil.copy(ROOT / "engine" / icon, dist / icon)
-    short = c["title"][:12]
+    ab = c["about"]
+    short = ab.get("shortName") or ""
+    if not short:  # longest run of whole words that fits the 12 characters phones show
+        for w in (ab.get("brand") or c["title"]).split():
+            if len((short + " " + w).strip()) > 12: break
+            short = (short + " " + w).strip()
+        short = short or c["title"][:12]
     (dist / "manifest.webmanifest").write_text(json.dumps({
         "name": c["title"], "short_name": short, "display": "standalone", "start_url": "./", "scope": "./",
-        "theme_color": "#0a1322", "background_color": "#0a1322",
+        "theme_color": "#f5f5f7", "background_color": "#f5f5f7",
         "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
                   {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}), encoding="utf-8")
     stamp = dt.datetime.now().strftime("%Y%m%d%H%M%S")
     (dist / "sw.js").write_text(
         (ROOT / "engine" / "sw.js").read_text(encoding="utf-8").replace("__CACHE__", f"{name}-{stamp}")
         .replace("__PREFIX__", name + "-"), encoding="utf-8")
+    url = (ab.get("url") or "").strip()
+    if ab.get("public") and url:
+        base = url if url.endswith("/") else url + "/"
+        (dist / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n", encoding="utf-8")
+        (dist / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>'
+                                          + html.escape(base) + "</loc></url></urlset>\n", encoding="utf-8")
     pack(c, seed["plan"], d / "pack")
     print(f"built {dist / 'index.html'}")
 
@@ -519,6 +544,7 @@ jobs:
       - run: python tests/test.py
       - run: python course.py build {name} --structure
       - run: diff courses/{name}/dist/index.html docs/index.html
+      - run: node tests/a11y.js docs/index.html
 """, encoding="utf-8")
     (out / ".gitignore").write_text("tests/node_modules/\n__pycache__/\ncourses/*/dist/\ncourses/*/pack/\ncourses/*/sources/\ncourses/*/text/\n", encoding="utf-8")
     print(f"exported to {out}")

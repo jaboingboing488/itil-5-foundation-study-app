@@ -414,7 +414,7 @@
   },
   {
    "id": "S045",
-   "q": "Extreme weather and carbon targets affect where a data centre can run. Which PESTLE factor is this?",
+   "q": "Extreme weather and carbon targets affect where a data center can run. Which PESTLE factor is this?",
    "options": [
     "Environmental",
     "Political",
@@ -633,7 +633,7 @@
     "2 and 4"
    ],
    "answer": 1,
-   "why": "Information and technology: The dimension that covers technology foundations, AI and automation, and data, information and knowledge.",
+   "why": "Information and technology, and partners and suppliers, are dimensions. Governance and risk, and budget and cost, are not among the four.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "2.1.1",
@@ -651,7 +651,7 @@
     "3 and 4"
    ],
    "answer": 2,
-   "why": "Acquire (lifecycle activity): Obtain the resources, components, products, services or supplier capabilities that are needed.",
+   "why": "Acquire and operate are lifecycle activities. Retire and escalate are not among the eight.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "3.1.1",
@@ -682,7 +682,7 @@
     "2 and 3"
    ],
    "answer": 1,
-   "why": "PESTLE: The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental.",
+   "why": "Legal and environmental are PESTLE factors, which are external. Value streams and suppliers sit inside the organization and its network.",
    "independent": true
   },
   {
@@ -695,7 +695,7 @@
     "Logistics"
    ],
    "answer": 0,
-   "why": "Political, economic, social, technological, legal, environmental.",
+   "why": "PESTLE stands for political, economic, social, technological, legal and environmental, so the L is legal.",
    "independent": true
   },
   {
@@ -734,7 +734,7 @@
     "Confused"
    ],
    "answer": 0,
-   "why": "Ordered: known or knowable. Chaotic: crisis. Confused: not yet understood.",
+   "why": "In a complex context, cause and effect can only be understood afterwards. In an ordered context they are known or knowable, chaotic means a crisis, and confused means the system is not yet understood.",
    "source": {
     "file": "glossary.pdf",
     "ref": "complex",

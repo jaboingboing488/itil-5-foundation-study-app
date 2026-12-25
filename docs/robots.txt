@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jaboingboing488.github.io/itil-5-foundation-study-app/sitemap.xml

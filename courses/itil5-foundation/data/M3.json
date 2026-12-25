@@ -1,5 +1,5 @@
 {
- "lesson": "## Building and releasing\n| Term | Plain words |\n|---|---|\n| **Product specification** | A documented description of the properties, requirements and characteristics of a product, service or configuration item |\n| **Product prototype** | An initial version used to demonstrate form, functionality and operation before full development or release |\n| **Release** (syllabus: \"release and testing\") | A version of a product, service or configuration item, or a collection of them, made available for use |\n| **Test** | The glossary has no entry for test itself (only test environment: a controlled environment set up to test products, services and items). Checking whether a product, service or component does what was required or expected. It can happen repeatedly through development. Testing and validation sit in the **transition** activity: functional, performance, security and user acceptance testing |\n| **Continuous integration (CI)** | Developers merge their code changes into a shared repository often, and each merge triggers automatic builds and tests |\n| **Continuous delivery (CD)** | Updates can be deployed to production at any time, though each deployment is decided case by case (often to keep a slower rate) |\n| **Continuous deployment** | Every change that passes the automated tests is deployed to production automatically, with no extra authorization. It relies on continuous delivery. Compare delivery: changes can be deployed at any time, but a deployment decision is still taken |\n\nOrder of thought: specification, then prototype, then build with CI, then test, then release, then deploy.\n\nDeployment approaches named in the chapter: automated pipelines, blue-green deployments, rolling updates, canary releases.\n\n## Reliability\n| Term | Plain words |\n|---|---|\n| **Reliability** | How well a product, service or item keeps performing its intended function over a set period or number of cycles |\n| **Site reliability engineering (SRE)** | A discipline that applies software engineering to infrastructure and operations problems, to build scalable and highly reliable systems |\n| **Observability** | Being able to understand what is happening inside a complex system by looking at what it outputs, such as metrics, logs and traces |\n\n## Operating model and value chain (link)\nThe **operating model** describes how the organization co-creates value and runs itself. Value chain activities and management practices support it. The **key success metrics of the value chain activities** are the measures linked to each activity (for example resolution time for support, deployment success rate for transition).\n\n## Mix-ups to avoid\n| Looks like | Actually |\n|---|---|\n| Event vs incident | An event is any significant change of state; an incident is an unplanned interruption or quality drop |\n| Incident vs problem | Incident = the interruption; problem = the cause (or potential cause) of incidents |\n| Continuous delivery vs continuous deployment | Delivery: can deploy at any time, decided case by case. Deployment: updates go straight into the live environment |\n| Specification vs prototype | Specification describes requirements; prototype is an early working version |\n| Error vs problem vs known error | Error: a flaw that may cause incidents. Problem: an actual or potential cause of incidents. Known error: an analysed problem not yet resolved |\n\n## Value chain and value streams\n- **Value chain**: the whole set of activities that enables value through a product or service. It turns demand and opportunities into value.\n- **Value stream**: the series of steps followed to create and deliver a product or service to a consumer. It is built by combining value chain activities in a specific order for a specific purpose.\n\nThe chain is the toolbox. A stream is one job done with it.\n\nThe V5 value chain activities are the same eight as the lifecycle: discover, design, acquire, build, transition, operate, deliver, support. Improvement is embedded in all of them. ITIL 4 used six different activities; do not study those for this exam.\n\nKey traits:\n- The activities are **not a fixed sequence**. They can run in parallel, repeat, or happen in a different order for each value stream.\n- Each activity takes inputs and produces outputs that feed the others.\n- **Feedback loops** carry what is learned in operate and support back to discover and design.\n\nValue stream examples: resolving a major incident, launching a new digital product, onboarding a customer.\n\n## The Continual Improvement Model\nA repeating set of seven questions (the wording varies a little between sources):\n| Step | Question |\n|---|---|\n| 1 | What is the vision? |\n| 2 | Where are we now? |\n| 3 | Where do we want to be? |\n| 4 | How do we get there? |\n| 5 | Take action |\n| 6 | Did we get there? (sometimes worded \"Are we getting there?\") |\n| 7 | How do we keep the momentum going? (sometimes worded \"How do we keep the improvements relevant?\") |\n\nMemory hook: vision, now, target, plan, do, check, sustain.\n\n\nRules around it:\n- Align with the vision first, so improvements do not just optimize one corner.\n- Set measurable targets (step 3).\n- Check with data (step 6), and keep going (step 7).\n- It is embedded in value streams and lifecycle activities, not a side project.\n- Culture matters: leaders encourage experimenting, teams keep an improvement backlog, lessons learned are shared.\n\n## Automation and AI in the value chain\nAutomation does repeat tasks with little human effort. AI analyses data, finds patterns, predicts problems and recommends actions (ticket classification, virtual assistants, predicting outages). Both need **governance**: reliable, explainable and in line with policy and ethics. This links to Module 6.",
+ "lesson": "## Building and releasing\n| Term | Plain words |\n|---|---|\n| **Product specification** | A documented description of the properties, requirements and characteristics of a product, service or configuration item |\n| **Product prototype** | An initial version used to demonstrate form, functionality and operation before full development or release |\n| **Release** (syllabus: \"release and testing\") | A version of a product, service or configuration item, or a collection of them, made available for use |\n| **Test** | Checking whether a product, service or component does what was required or expected. It can happen repeatedly through development. Testing and validation sit in the **transition** activity: functional, performance, security and user acceptance testing |\n| **Continuous integration (CI)** | Developers merge their code changes into a shared repository often, and each merge triggers automatic builds and tests |\n| **Continuous delivery (CD)** | Updates can be deployed to production at any time, though each deployment is decided case by case (for example, to release at a slower pace) |\n| **Continuous deployment** | Every change that passes the automated tests is deployed to production automatically, with no extra authorization. It relies on continuous delivery. In delivery, by contrast, changes can be deployed at any time but a deployment decision is still taken |\n\nTypical order: specification, then prototype, then build with CI, then test, then release, then deploy.\n\nCommon deployment approaches include automated pipelines, blue-green deployments, rolling updates and canary releases.\n\n## Reliability\n| Term | Plain words |\n|---|---|\n| **Reliability** | How well a product, service or item keeps performing its intended function over a set period or number of cycles |\n| **Site reliability engineering (SRE)** | A discipline that applies software engineering to infrastructure and operations problems, to build scalable and highly reliable systems |\n| **Observability** | Being able to understand what is happening inside a complex system by looking at what it outputs, such as metrics, logs and traces |\n\n## Operating model and value chain (link)\nThe **operating model** describes how the organization co-creates value and runs itself. Value chain activities and management practices support it. The **key success metrics of the value chain activities** are the measures linked to each activity (for example resolution time for support, deployment success rate for transition).\n\n## Mix-ups to avoid\n| Looks like | Actually |\n|---|---|\n| Event vs incident | An event is any significant change of state; an incident is an unplanned interruption or quality drop |\n| Incident vs problem | Incident = the interruption; problem = the cause (or potential cause) of incidents |\n| Continuous delivery vs continuous deployment | Delivery: can deploy at any time, decided case by case. Deployment: updates go straight into the live environment |\n| Specification vs prototype | Specification describes requirements; prototype is an early working version |\n| Error vs problem vs known error | Error: a flaw that may cause incidents. Problem: an actual or potential cause of incidents. Known error: an analyzed problem not yet resolved |\n\n## Value chain and value streams\n- **Value chain**: the whole set of activities that enables value through a product or service. It turns demand and opportunities into value.\n- **Value stream**: the series of steps followed to create and deliver a product or service to a consumer. It is built by combining value chain activities in a specific order for a specific purpose.\n\nThe chain is the toolbox. A stream is one job done with it.\n\nThe V5 value chain activities are the same eight as the lifecycle: discover, design, acquire, build, transition, operate, deliver, support. Improvement is embedded in all of them. ITIL 4 used six different activities; do not study those for this exam.\n\nKey traits:\n- The activities are **not a fixed sequence**. They can run in parallel, repeat, or happen in a different order for each value stream.\n- Each activity takes inputs and produces outputs that feed the others.\n- **Feedback loops** carry what is learned in operate and support back to discover and design.\n\nValue stream examples: resolving a major incident, launching a new digital product, onboarding a customer.\n\n## The Continual Improvement Model\nA repeating set of seven questions (the wording varies a little between sources):\n| Step | Question |\n|---|---|\n| 1 | What is the vision? |\n| 2 | Where are we now? |\n| 3 | Where do we want to be? |\n| 4 | How do we get there? |\n| 5 | Take action |\n| 6 | Did we get there? (sometimes worded \"Are we getting there?\") |\n| 7 | How do we keep the momentum going? (sometimes worded \"How do we keep the improvements relevant?\") |\n\nMemory hook: vision, now, target, plan, do, check, sustain.\n\n\nRules around it:\n- Align with the vision first, so improvements do not just optimize one corner.\n- Set measurable targets (step 3).\n- Check with data (step 6), and keep going (step 7).\n- It is embedded in value streams and lifecycle activities, not a side project.\n- Culture matters: leaders encourage experimenting, teams keep an improvement backlog, lessons learned are shared.\n\n## Automation and AI in the value chain\nAutomation carries out repeated tasks with little human effort. AI analyzes data, finds patterns, predicts problems and recommends actions (ticket classification, virtual assistants, predicting outages). Both need **governance**: reliable, explainable and in line with policy and ethics. This links to Module 6.",
  "cards": [
   {
    "id": "M3-c01",
@@ -16,7 +16,7 @@
   {
    "id": "M3-c02",
    "term": "Guiding principles (component)",
-   "meaning": "Recommendations that steer decisions and behaviour in any situation. There are seven.",
+   "meaning": "Recommendations that steer decisions and behavior in any situation. There are seven.",
    "group": "The five components",
    "source": {
     "file": "syllabus.pdf",
@@ -112,7 +112,7 @@
   {
    "id": "M3-c10",
    "term": "Test",
-   "meaning": "Checking whether a product, service or component does what was required or expected. The official glossary defines only the environment where this happens.",
+   "meaning": "Checking whether a product, service or component does what was required or expected.",
    "group": "Product and release",
    "source": {
     "file": "syllabus.pdf",
@@ -241,7 +241,7 @@
     "Management practices"
    ],
    "answer": 0,
-   "why": "Guiding principles (component): Recommendations that steer decisions and behaviour in any situation. There are seven.",
+   "why": "Guiding principles (component): Recommendations that steer decisions and behavior in any situation. There are seven.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "4.1.1",
@@ -349,7 +349,7 @@
     "Continuous monitoring, continuous closure and continuous quality"
    ],
    "answer": 0,
-   "why": "Continuous integration: Developers merge their code changes into a shared repository often, and each merge triggers automatic builds and tests.",
+   "why": "Integration merges code often with automatic tests, delivery means updates can be deployed at any time, and deployment sends every change that passes the tests live automatically.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "4.4.5",
@@ -362,7 +362,7 @@
    "q": "What is Site Reliability Engineering (SRE)?",
    "options": [
     "Applying software engineering to infrastructure and operations problems, to build scalable, highly reliable systems",
-    "Analysing and deciding with the recognition that systems and their context have different levels of complexity",
+    "Analyzing and deciding with the recognition that systems and their context have different levels of complexity",
     "The ability to understand what is happening inside a system from the data it produces",
     "The ability to perform the intended function consistently, for a stated time, under stated conditions"
    ],
@@ -439,7 +439,7 @@
     "3 and 4"
    ],
    "answer": 1,
-   "why": "Continual improvement (component): Keeping services and practices improving. It is a recurring activity at every level, driven by feedback, metrics and performance data.",
+   "why": "Governance and continual improvement are components of the ITIL Value System. A service desk is a practice, and a risk register is not a component.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "4.1.1",
@@ -623,7 +623,7 @@
   },
   {
    "id": "U080",
-   "q": "An engineer says the same fault will keep causing outages until it is fixed, and the cause is understood but the fix is not yet applied. Which term fits?",
+   "q": "An engineer says the same fault will keep causing outages until it is fixed. The cause is understood, but the fix has not yet been applied. Which term fits?",
    "options": [
     "Known error",
     "Event",
@@ -631,7 +631,7 @@
     "Disaster"
    ],
    "answer": 0,
-   "why": "A known error is an analysed problem that remains unresolved.",
+   "why": "A known error is an analyzed problem that remains unresolved.",
    "source": {
     "file": "syllabus.pdf",
     "ref": "release",
@@ -643,7 +643,7 @@
    "id": "U081",
    "q": "What is a disaster in ITIL terms?",
    "options": [
-    "A sudden, unplanned event that causes great damage or serious loss, so critical business functions can't be provided for a predetermined minimum period",
+    "A sudden, unplanned event that causes great damage or serious loss, so critical business functions cannot be provided for a predetermined minimum period",
     "Any incident that lasts longer than one day",
     "A change that was not authorized",
     "A failed release"
@@ -799,7 +799,7 @@
   },
   {
    "id": "N304",
-   "q": "An organization states that it must restore critical services within an hour to keep customer trust. In improvement terms, what is this statement?",
+   "q": "An organization states that it must restore critical services within an hour to keep customer trust. In measurement terms, what is this statement?",
    "options": [
     "A metric",
     "A known error",
