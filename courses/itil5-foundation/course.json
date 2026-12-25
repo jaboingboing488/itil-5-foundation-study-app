@@ -25,7 +25,8 @@
   "brand": "ITIL 5 Foundation",
   "headline": "Prepare for ITIL 5 Foundation with a clear plan.",
   "repo": "https://github.com/jaboingboing488/itil-5-foundation-study-app",
-  "shortName": "ITIL 5 Study"
+  "shortName": "ITIL 5 Study",
+  "owner": "jaboingboing488"
  },
  "modules": [
   {

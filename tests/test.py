@@ -135,7 +135,7 @@ with tempfile.TemporaryDirectory() as tmp:
     ok(code == 0, "builds " + ("" if code == 0 else out))
     page = (d / "dist" / "index.html").read_text("utf-8")
     ok('"quote"' not in page and "widget numbered 19 is used" not in page and '"ref"' not in page, "source quotes and references are not shipped in the app")
-    ok("Course notes" in page and 'name="description"' in page and 'name="robots"' not in page, "labels ship, and a public course is indexable")
+    ok("Course notes" in page and 'name="description"' in page and "noindex" not in page and "noai" in page, "labels ship, and a public course is indexable")
     ok("<title>Demo &lt;Course&gt;</title>" in page, "the title is escaped")
     plan = course.schedule(course.load(d))
     last = dt.date.fromisoformat(plan[-1]["end"])

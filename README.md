@@ -24,6 +24,9 @@ A free study app for the ITIL 5 Foundation exam. It gives you one next step at a
 - no repeated question wording, four distinct options, no "all of the above", no answers that give themselves away by length;
 - every module has enough questions that a pass cannot come from remembering one set.
 
+## Use and copyright
+All rights reserved. You may use the hosted app to study and share its link. Copying, scraping or republishing the content, or using it to train or evaluate AI models, is not permitted without written permission. Automated crawlers are asked to stay out in `robots.txt` and `ai.txt`. See `LICENSE`.
+
 ## Build and test
 ```
 python course.py build itil5-foundation

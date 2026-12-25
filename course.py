@@ -334,6 +334,14 @@ def schedule(c):
     return plan
 
 
+AI_BOTS = "".join(f"User-agent: {b}\nDisallow: /\n\n" for b in (
+    "GPTBot", "ChatGPT-User", "OAI-SearchBot", "ClaudeBot", "Claude-Web", "anthropic-ai", "CCBot", "Google-Extended",
+    "Applebot-Extended", "PerplexityBot", "Perplexity-User", "Bytespider", "Amazonbot", "cohere-ai", "Meta-ExternalAgent",
+    "FacebookBot", "Diffbot", "ImagesiftBot", "omgili", "Timpibot", "YouBot", "DuckAssistBot", "MistralAI-User"))
+AI_TXT = ("# Content use policy\nUser-Agent: *\nDisallow: /\n# This site may be read by people who are studying. Automated collection, "
+          "copying and use for AI training are not permitted without written permission.\n")
+
+
 def extra_meta(c):
     """Canonical address, social preview image and site name, when the course has a public address."""
     ab = c["about"]; url = (ab.get("url") or "").strip()
@@ -365,7 +373,7 @@ def render(c):
     page = page.replace("__STYLE__", (eng / "style.css.html").read_text(encoding="utf-8-sig"))
     ab = c["about"]
     desc = html.escape(ab.get("description") or c["title"], quote=True)
-    page = page.replace("__ROBOTS__", "" if ab.get("public") else '<meta name="robots" content="noindex">')
+    page = page.replace("__ROBOTS__", ('<meta name="robots" content="index,follow,noai,noimageai"><meta name="copyright" content="All rights reserved. No scraping, republishing or AI training without written permission.">' if ab.get("public") else '<meta name="robots" content="noindex">'))
     page = page.replace("__DESC__", f'<meta name="description" content="{desc}"><meta property="og:title" content="{html.escape(c["title"], quote=True)}"><meta property="og:description" content="{desc}"><meta property="og:type" content="website">' + extra_meta(c))
     page = page.replace("__TITLE__", html.escape(c["title"])).replace("__SEED__", blob)
     return page, seed
@@ -445,9 +453,11 @@ def build(name, structure=False):
     url = (ab.get("url") or "").strip()
     if ab.get("public") and url:
         base = url if url.endswith("/") else url + "/"
-        (dist / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n", encoding="utf-8")
+        (dist / "robots.txt").write_text(AI_BOTS + f"User-agent: *\nAllow: /\n\nSitemap: {base}sitemap.xml\n", encoding="utf-8")
         (dist / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>'
                                           + html.escape(base) + "</loc></url></urlset>\n", encoding="utf-8")
+    if ab.get("public"):
+        (dist / "ai.txt").write_text(AI_TXT, encoding="utf-8")
     pack(c, seed["plan"], d / "pack")
     print(f"built {dist / 'index.html'}")
 
@@ -474,6 +484,9 @@ README = """# {title}
 - no run of {copy} or more words is copied from a source;
 - no repeated question wording, four distinct options, no "all of the above", no answers that give themselves away by length;
 - every module has enough questions that a pass cannot come from remembering one set.
+
+## Use and copyright
+All rights reserved. You may use the hosted app to study and share its link. Copying, scraping or republishing the content, or using it to train or evaluate AI models, is not permitted without written permission. Automated crawlers are asked to stay out in `robots.txt` and `ai.txt`. See `LICENSE`.
 
 ## Build and test
 ```
@@ -512,6 +525,18 @@ def export(name, dest):
     shutil.copytree(d / "dist", out / "docs", ignore=shutil.ignore_patterns("sw.js"))
     (out / "docs" / "sw.js").write_text((d / "dist" / "sw.js").read_text(encoding="utf-8"), encoding="utf-8")
     (out / "docs" / ".nojekyll").write_text("", encoding="utf-8")
+    if c["about"].get("public"):
+        owner = c["about"].get("owner") or "The owner"
+        (out / "LICENSE").write_text(
+            f"Copyright (c) {dt.date.today().year} {owner}. All rights reserved.\n\n"
+            "This work is published so that people can read it and use the hosted app to study. No license is granted to copy, "
+            "scrape, redistribute, republish or adapt the code, lessons, flashcards or questions, or to use any of it to train, "
+            "tune or evaluate machine-learning or AI models, without written permission from the owner.\n\n"
+            "Viewing the repository and using the hosted app for personal study is permitted. Forking on GitHub is permitted only "
+            "as GitHub's terms of service require.\n", encoding="utf-8")
+        (out / "SECURITY.md").write_text(
+            "# Reporting a problem\n\nTo report a security problem, open a private security advisory on this repository "
+            "(Security tab, Report a vulnerability). Please do not post details publicly.\n", encoding="utf-8")
     shots = d / "screenshots"
     if shots.exists():
         shutil.copytree(shots, out / "docs" / "img")

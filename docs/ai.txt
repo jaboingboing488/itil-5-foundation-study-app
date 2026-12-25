@@ -1,0 +1,4 @@
+# Content use policy
+User-Agent: *
+Disallow: /
+# This site may be read by people who are studying. Automated collection, copying and use for AI training are not permitted without written permission.
