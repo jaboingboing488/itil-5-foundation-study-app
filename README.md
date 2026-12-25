@@ -5,6 +5,9 @@ A free study app for the ITIL 5 Foundation exam. It gives you one next step at a
 **Live:** https://jaboingboing488.github.io/itil-5-foundation-study-app/
 ![desktop dark module](docs/img/desktop_dark_module.png)
 ![desktop light](docs/img/desktop_light.png)
+![home dark](docs/img/home_dark.png)
+![home light](docs/img/home_light.png)
+![home phone](docs/img/home_phone.png)
 ![phone quiz](docs/img/phone_quiz.png)
 
 ## How it works

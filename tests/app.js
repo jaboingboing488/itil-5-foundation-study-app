@@ -37,6 +37,15 @@ const srv = http.createServer((q, r) => { let p = q.url.split("?")[0]; if (p.end
     throw new Error("FAIL: quiz never ends");
   }
 
+  // public site: front page, legal pages, deep links
+  ok(await has(".h1x") === 1 && await has(".sh .cta") === 1 && await has(".sf") === 1, "a public course opens on a front page with header and footer");
+  ok(await has("aside .si") === 0 && await has("#nav button") === 0, "the front page has no app chrome");
+  ok(await pg.locator("details").count() >= 3, "the FAQ is present");
+  await pg.click(".sf [data-v=privacy]"); ok((await text()).includes("collects nothing") && pg.url().endsWith("#/privacy"), "privacy page opens at its own address");
+  await pg.click(".sf [data-v=terms]"); ok((await text()).includes("No guarantee"), "terms page opens");
+  await pg.goBack(); ok(pg.url().endsWith("#/privacy"), "Back returns to the previous page");
+  await pg.goto(url + "#/modules"); await pg.waitForSelector("#app *"); ok(await has(".list .cell") > 0, "a deep link opens the right screen");
+  await pg.goto(url); await pg.click(".hero2 .cta"); await pg.waitForSelector(".hero button");
   ok(await hero() === "Read the introduction" && await has(".hero button") === 1, "starts with exactly one next step");
   await goNext(); await pg.click("[data-a=read]");
   ok(await hero() === "Read the lesson", "the introduction leads to the first lesson");

@@ -20,7 +20,10 @@
   "description": "A free study app for the ITIL 5 Foundation exam. It gives you one next step at a time, grades every card and question itself, and moves you on only at 100% on each module quiz.",
   "notice": "This is an independent study aid. It is not affiliated with, endorsed by or sponsored by PeopleCert or the owners of the ITIL name. ITIL is a registered trademark of its owner. The lessons, definitions and questions are written in original wording from the published syllabus and glossary and are not a substitute for them. Check the current syllabus before you sit the exam.",
   "public": true,
-  "url": "https://jaboingboing488.github.io/itil-5-foundation-study-app/"
+  "url": "https://jaboingboing488.github.io/itil-5-foundation-study-app/",
+  "brand": "ITIL 5 Foundation",
+  "headline": "Pass ITIL 5 Foundation with a clear plan.",
+  "repo": "https://github.com/jaboingboing488/itil-5-foundation-study-app"
  },
  "modules": [
   {

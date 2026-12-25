@@ -514,6 +514,7 @@ jobs:
         with: {{python-version: "3.12"}}
       - uses: actions/setup-node@v4
         with: {{node-version: 22}}
+      - run: pip install pypdf
       - run: cd tests && npm install --no-audit --no-fund
       - run: python tests/test.py
       - run: python course.py build {name} --structure
